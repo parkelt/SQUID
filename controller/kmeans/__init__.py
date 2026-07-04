@@ -9,6 +9,7 @@ from .storage import (
     load_current_partitions,
     load_tenant_routes,
 )
+from .update import apply_kmeans_update_batch
 
 __all__ = [
     "build_and_materialize_kmeans_plan",
@@ -20,4 +21,5 @@ __all__ = [
     "list_materialized_partition_tables",
     "load_current_partitions",
     "load_tenant_routes",
+    "apply_kmeans_update_batch",
 ]

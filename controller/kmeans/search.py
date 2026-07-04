@@ -9,7 +9,7 @@ from psycopg2 import sql
 
 from services.config import get_db_connection
 
-from .common import TenantRoute
+from .common import TenantRoute, UPDATE_TOMBSTONE_TABLE
 from .storage import load_tenant_routes
 
 
@@ -184,13 +184,20 @@ def _build_authorized_query(
                        p.vector <-> %s::vector AS distance
                 FROM {} p
                 WHERE p.pattern_id = ANY(%s)
+                  AND NOT EXISTS (
+                      SELECT 1
+                      FROM {} ts
+                      WHERE ts.partition_id = %s
+                        AND ts.block_id = p.block_id
+                        AND ts.document_id = p.document_id
+                  )
                 ORDER BY p.vector <-> %s::vector
                 LIMIT %s
             ) candidates
             ORDER BY distance;
             """
-        ).format(sql.Identifier(route.table_name)),
-        [query_vector, list(int(pattern_id) for pattern_id in route.pattern_ids), query_vector, int(limit)],
+        ).format(sql.Identifier(route.table_name), sql.Identifier(UPDATE_TOMBSTONE_TABLE)),
+        [query_vector, list(int(pattern_id) for pattern_id in route.pattern_ids), str(route.partition_id), query_vector, int(limit)],
     )
 
 
@@ -279,13 +286,20 @@ def _build_candidate_query(
                 SELECT p.block_id, p.document_id, p.block_content, p.pattern_id,
                        p.vector <-> %s::vector AS distance
                 FROM {} p
+                WHERE NOT EXISTS (
+                    SELECT 1
+                    FROM {} ts
+                    WHERE ts.partition_id = %s
+                      AND ts.block_id = p.block_id
+                      AND ts.document_id = p.document_id
+                )
                 ORDER BY p.vector <-> %s::vector
                 LIMIT %s
             ) candidates
             ORDER BY distance;
             """
-        ).format(sql.Identifier(route.table_name)),
-        [query_vector, query_vector, int(candidate_limit)],
+        ).format(sql.Identifier(route.table_name), sql.Identifier(UPDATE_TOMBSTONE_TABLE)),
+        [query_vector, str(route.partition_id), query_vector, int(candidate_limit)],
     )
 
 

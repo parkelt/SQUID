@@ -1,0 +1,53 @@
+{
+  "total": 600,
+  "batch_size": 200,
+  "batches": 3,
+  "seed": 20260703,
+  "start_document_count": 10000,
+  "start_next_document_id": 10001,
+  "end_next_document_id": 10301,
+  "operation_counts": {
+    "acl_update": 114,
+    "delete": 150,
+    "insert": 300,
+    "vector_update": 36
+  },
+  "subtype_counts": {
+    "acl_clear": 39,
+    "acl_narrow": 39,
+    "acl_widen": 36,
+    "delete_hot_pattern": 51,
+    "delete_random": 67,
+    "delete_recent": 32,
+    "insert_acl_sample": 102,
+    "insert_acl_union": 99,
+    "insert_existing_acl": 99,
+    "vector_update": 36
+  },
+  "fallback_counts": {
+    "delete_recent->delete_random": 16
+  },
+  "ratios": {
+    "insert": 0.5,
+    "update": 0.25,
+    "delete": 0.25
+  },
+  "insert_subtypes": {
+    "insert_existing_acl": 1.0,
+    "insert_acl_union": 1.0,
+    "insert_acl_sample": 1.0
+  },
+  "update_subtypes": {
+    "acl_widen": 1.0,
+    "acl_narrow": 1.0,
+    "acl_clear": 1.0,
+    "vector_update": 1.0
+  },
+  "delete_subtypes": {
+    "delete_random": 1.0,
+    "delete_hot_pattern": 1.0,
+    "delete_recent": 1.0
+  },
+  "source_document_max_id": 10000,
+  "allow_delete_recent": true
+}

@@ -25,6 +25,9 @@ from .common import (
     PLAN_TABLE,
     ROUTE_TABLE,
     TenantRoute,
+    UPDATE_ACL_ROLE_TABLE,
+    UPDATE_BATCH_TABLE,
+    UPDATE_TOMBSTONE_TABLE,
 )
 from .hybrid_planner import HybridACLKMeansPlanner
 from .repository import KMeansRepository
@@ -211,6 +214,47 @@ def initialize_schema(*, db_connection_factory=_default_db_connection_factory) -
             cur.execute(sql.SQL("CREATE INDEX IF NOT EXISTS {} ON {} USING GIN (tenant_ids);").format(
                 sql.Identifier(f"idx_{PATTERN_TABLE}_tenant_ids"),
                 sql.Identifier(PATTERN_TABLE),
+            ))
+            cur.execute(
+                f"""
+                CREATE TABLE IF NOT EXISTS {UPDATE_BATCH_TABLE} (
+                    batch_id BIGSERIAL PRIMARY KEY,
+                    update_count INTEGER NOT NULL,
+                    metadata JSONB NOT NULL DEFAULT '{{}}'::jsonb,
+                    created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+                );
+                """
+            )
+            cur.execute(
+                f"""
+                CREATE TABLE IF NOT EXISTS {UPDATE_TOMBSTONE_TABLE} (
+                    partition_id TEXT NOT NULL,
+                    block_id BIGINT NOT NULL,
+                    document_id BIGINT NOT NULL,
+                    pattern_id BIGINT NOT NULL,
+                    batch_id BIGINT REFERENCES {UPDATE_BATCH_TABLE}(batch_id) ON DELETE SET NULL,
+                    created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+                    PRIMARY KEY (partition_id, block_id, document_id)
+                );
+                """
+            )
+            cur.execute(
+                f"""
+                CREATE TABLE IF NOT EXISTS {UPDATE_ACL_ROLE_TABLE} (
+                    acl_key TEXT PRIMARY KEY,
+                    tenant_ids BIGINT[] NOT NULL,
+                    role_id BIGINT NOT NULL UNIQUE,
+                    created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+                );
+                """
+            )
+            cur.execute(sql.SQL("CREATE INDEX IF NOT EXISTS {} ON {} (document_id);").format(
+                sql.Identifier(f"idx_{UPDATE_TOMBSTONE_TABLE}_document"),
+                sql.Identifier(UPDATE_TOMBSTONE_TABLE),
+            ))
+            cur.execute(sql.SQL("CREATE INDEX IF NOT EXISTS {} ON {} (partition_id);").format(
+                sql.Identifier(f"idx_{UPDATE_TOMBSTONE_TABLE}_partition"),
+                sql.Identifier(UPDATE_TOMBSTONE_TABLE),
             ))
         conn.commit()
     finally:

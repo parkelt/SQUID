@@ -14,6 +14,9 @@ PLAN_TABLE = "kmeans_current_plan"
 PARTITION_TABLE = "kmeans_current_partitions"
 ROUTE_TABLE = "kmeans_current_routes"
 PATTERN_TABLE = "kmeans_current_patterns"
+UPDATE_BATCH_TABLE = "kmeans_update_batches"
+UPDATE_TOMBSTONE_TABLE = "kmeans_update_tombstones"
+UPDATE_ACL_ROLE_TABLE = "kmeans_update_acl_roles"
 
 
 def _parse_vector(raw_value) -> np.ndarray:

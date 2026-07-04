@@ -1,0 +1,9282 @@
+[
+  {
+    "operation": "insert",
+    "document_id": 10001,
+    "source_document_id": 1,
+    "role_ids": [
+      19,
+      23,
+      29,
+      30,
+      38,
+      41,
+      55,
+      80,
+      81,
+      84,
+      91,
+      96,
+      98,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10001",
+    "source_tenant_count": 273
+  },
+  {
+    "operation": "insert",
+    "document_id": 10002,
+    "source_document_id": 17,
+    "role_ids": [
+      12,
+      16,
+      95
+    ],
+    "document_name": "kmeans_update_insert_10002",
+    "source_tenant_count": 62
+  },
+  {
+    "operation": "insert",
+    "document_id": 10003,
+    "source_document_id": 34,
+    "role_ids": [
+      56,
+      64,
+      100
+    ],
+    "document_name": "kmeans_update_insert_10003",
+    "source_tenant_count": 58
+  },
+  {
+    "operation": "insert",
+    "document_id": 10004,
+    "source_document_id": 50,
+    "role_ids": [
+      21,
+      24,
+      57,
+      92,
+      95
+    ],
+    "document_name": "kmeans_update_insert_10004",
+    "source_tenant_count": 101
+  },
+  {
+    "operation": "insert",
+    "document_id": 10005,
+    "source_document_id": 66,
+    "role_ids": [
+      4,
+      10,
+      46,
+      47,
+      60,
+      62,
+      67,
+      86,
+      91
+    ],
+    "document_name": "kmeans_update_insert_10005",
+    "source_tenant_count": 161
+  },
+  {
+    "operation": "insert",
+    "document_id": 10006,
+    "source_document_id": 83,
+    "role_ids": [
+      1,
+      51,
+      63,
+      78
+    ],
+    "document_name": "kmeans_update_insert_10006",
+    "source_tenant_count": 84
+  },
+  {
+    "operation": "insert",
+    "document_id": 10007,
+    "source_document_id": 100,
+    "role_ids": [
+      10,
+      21,
+      23,
+      26,
+      28,
+      45
+    ],
+    "document_name": "kmeans_update_insert_10007",
+    "source_tenant_count": 107
+  },
+  {
+    "operation": "insert",
+    "document_id": 10008,
+    "source_document_id": 116,
+    "role_ids": [
+      7,
+      8,
+      18,
+      53,
+      54,
+      58,
+      60,
+      61,
+      70,
+      75,
+      76
+    ],
+    "document_name": "kmeans_update_insert_10008",
+    "source_tenant_count": 212
+  },
+  {
+    "operation": "insert",
+    "document_id": 10009,
+    "source_document_id": 132,
+    "role_ids": [
+      1,
+      35,
+      39,
+      63
+    ],
+    "document_name": "kmeans_update_insert_10009",
+    "source_tenant_count": 64
+  },
+  {
+    "operation": "insert",
+    "document_id": 10010,
+    "source_document_id": 149,
+    "role_ids": [
+      8,
+      54,
+      58,
+      75
+    ],
+    "document_name": "kmeans_update_insert_10010",
+    "source_tenant_count": 87
+  },
+  {
+    "operation": "insert",
+    "document_id": 10011,
+    "source_document_id": 166,
+    "role_ids": [
+      2,
+      14,
+      75
+    ],
+    "document_name": "kmeans_update_insert_10011",
+    "source_tenant_count": 70
+  },
+  {
+    "operation": "insert",
+    "document_id": 10012,
+    "source_document_id": 182,
+    "role_ids": [
+      12,
+      16,
+      95
+    ],
+    "document_name": "kmeans_update_insert_10012",
+    "source_tenant_count": 62
+  },
+  {
+    "operation": "insert",
+    "document_id": 10013,
+    "source_document_id": 199,
+    "role_ids": [
+      30,
+      49,
+      83
+    ],
+    "document_name": "kmeans_update_insert_10013",
+    "source_tenant_count": 60
+  },
+  {
+    "operation": "insert",
+    "document_id": 10014,
+    "source_document_id": 215,
+    "role_ids": [
+      20,
+      24,
+      29,
+      42,
+      49,
+      59,
+      66,
+      73,
+      94
+    ],
+    "document_name": "kmeans_update_insert_10014",
+    "source_tenant_count": 176
+  },
+  {
+    "operation": "insert",
+    "document_id": 10015,
+    "source_document_id": 231,
+    "role_ids": [
+      10,
+      21,
+      23,
+      26,
+      28,
+      45
+    ],
+    "document_name": "kmeans_update_insert_10015",
+    "source_tenant_count": 107
+  },
+  {
+    "operation": "insert",
+    "document_id": 10016,
+    "source_document_id": 249,
+    "role_ids": [
+      56,
+      64,
+      100
+    ],
+    "document_name": "kmeans_update_insert_10016",
+    "source_tenant_count": 58
+  },
+  {
+    "operation": "insert",
+    "document_id": 10017,
+    "source_document_id": 265,
+    "role_ids": [
+      7,
+      25,
+      33,
+      46,
+      81
+    ],
+    "document_name": "kmeans_update_insert_10017",
+    "source_tenant_count": 93
+  },
+  {
+    "operation": "insert",
+    "document_id": 10018,
+    "source_document_id": 281,
+    "role_ids": [
+      18,
+      23,
+      30,
+      37,
+      38,
+      80,
+      81,
+      84,
+      87,
+      91,
+      98,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10018",
+    "source_tenant_count": 243
+  },
+  {
+    "operation": "insert",
+    "document_id": 10019,
+    "source_document_id": 297,
+    "role_ids": [
+      23,
+      30,
+      38,
+      80,
+      81,
+      84,
+      91,
+      98,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10019",
+    "source_tenant_count": 179
+  },
+  {
+    "operation": "insert",
+    "document_id": 10020,
+    "source_document_id": 313,
+    "role_ids": [
+      12,
+      16,
+      95
+    ],
+    "document_name": "kmeans_update_insert_10020",
+    "source_tenant_count": 62
+  },
+  {
+    "operation": "insert",
+    "document_id": 10021,
+    "source_document_id": 329,
+    "role_ids": [
+      48,
+      77,
+      89,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10021",
+    "source_tenant_count": 70
+  },
+  {
+    "operation": "insert",
+    "document_id": 10022,
+    "source_document_id": 345,
+    "role_ids": [
+      8,
+      54,
+      58,
+      75
+    ],
+    "document_name": "kmeans_update_insert_10022",
+    "source_tenant_count": 87
+  },
+  {
+    "operation": "insert",
+    "document_id": 10023,
+    "source_document_id": 361,
+    "role_ids": [
+      43,
+      46,
+      59,
+      79,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10023",
+    "source_tenant_count": 102
+  },
+  {
+    "operation": "insert",
+    "document_id": 10024,
+    "source_document_id": 378,
+    "role_ids": [
+      4,
+      10,
+      19,
+      29,
+      41,
+      47,
+      55,
+      60,
+      67,
+      81,
+      86,
+      91,
+      96
+    ],
+    "document_name": "kmeans_update_insert_10024",
+    "source_tenant_count": 237
+  },
+  {
+    "operation": "insert",
+    "document_id": 10025,
+    "source_document_id": 394,
+    "role_ids": [
+      1,
+      35,
+      39,
+      63
+    ],
+    "document_name": "kmeans_update_insert_10025",
+    "source_tenant_count": 64
+  },
+  {
+    "operation": "insert",
+    "document_id": 10026,
+    "source_document_id": 410,
+    "role_ids": [
+      17,
+      49,
+      69,
+      71,
+      72,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10026",
+    "source_tenant_count": 125
+  },
+  {
+    "operation": "insert",
+    "document_id": 10027,
+    "source_document_id": 426,
+    "role_ids": [
+      23,
+      30,
+      38,
+      80,
+      81,
+      84,
+      91,
+      98,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10027",
+    "source_tenant_count": 179
+  },
+  {
+    "operation": "insert",
+    "document_id": 10028,
+    "source_document_id": 443,
+    "role_ids": [
+      17,
+      76,
+      93
+    ],
+    "document_name": "kmeans_update_insert_10028",
+    "source_tenant_count": 72
+  },
+  {
+    "operation": "insert",
+    "document_id": 10029,
+    "source_document_id": 459,
+    "role_ids": [
+      6,
+      20,
+      41,
+      61,
+      65,
+      67,
+      74,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10029",
+    "source_tenant_count": 142
+  },
+  {
+    "operation": "insert",
+    "document_id": 10030,
+    "source_document_id": 476,
+    "role_ids": [
+      2,
+      14,
+      75
+    ],
+    "document_name": "kmeans_update_insert_10030",
+    "source_tenant_count": 70
+  },
+  {
+    "operation": "insert",
+    "document_id": 10031,
+    "source_document_id": 492,
+    "role_ids": [
+      8,
+      54,
+      58,
+      75
+    ],
+    "document_name": "kmeans_update_insert_10031",
+    "source_tenant_count": 87
+  },
+  {
+    "operation": "insert",
+    "document_id": 10032,
+    "source_document_id": 508,
+    "role_ids": [
+      9,
+      15,
+      18,
+      53,
+      63,
+      85,
+      89
+    ],
+    "document_name": "kmeans_update_insert_10032",
+    "source_tenant_count": 136
+  },
+  {
+    "operation": "insert",
+    "document_id": 10033,
+    "source_document_id": 524,
+    "role_ids": [
+      2,
+      9,
+      17,
+      46,
+      62,
+      68,
+      80,
+      88,
+      91
+    ],
+    "document_name": "kmeans_update_insert_10033",
+    "source_tenant_count": 201
+  },
+  {
+    "operation": "insert",
+    "document_id": 10034,
+    "source_document_id": 540,
+    "role_ids": [
+      28,
+      36,
+      38,
+      54,
+      68,
+      70,
+      89
+    ],
+    "document_name": "kmeans_update_insert_10034",
+    "source_tenant_count": 128
+  },
+  {
+    "operation": "insert",
+    "document_id": 10035,
+    "source_document_id": 557,
+    "role_ids": [
+      32,
+      33,
+      50,
+      64,
+      92
+    ],
+    "document_name": "kmeans_update_insert_10035",
+    "source_tenant_count": 106
+  },
+  {
+    "operation": "insert",
+    "document_id": 10036,
+    "source_document_id": 573,
+    "role_ids": [
+      43,
+      46,
+      59,
+      79,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10036",
+    "source_tenant_count": 102
+  },
+  {
+    "operation": "insert",
+    "document_id": 10037,
+    "source_document_id": 590,
+    "role_ids": [
+      44,
+      45,
+      72
+    ],
+    "document_name": "kmeans_update_insert_10037",
+    "source_tenant_count": 52
+  },
+  {
+    "operation": "insert",
+    "document_id": 10038,
+    "source_document_id": 624,
+    "role_ids": [
+      6,
+      26,
+      27,
+      30,
+      38,
+      47,
+      56,
+      65
+    ],
+    "document_name": "kmeans_update_insert_10038",
+    "source_tenant_count": 153
+  },
+  {
+    "operation": "insert",
+    "document_id": 10039,
+    "source_document_id": 640,
+    "role_ids": [
+      19,
+      29,
+      65,
+      90
+    ],
+    "document_name": "kmeans_update_insert_10039",
+    "source_tenant_count": 81
+  },
+  {
+    "operation": "insert",
+    "document_id": 10040,
+    "source_document_id": 656,
+    "role_ids": [
+      6,
+      34,
+      40,
+      51,
+      73,
+      76,
+      84
+    ],
+    "document_name": "kmeans_update_insert_10040",
+    "source_tenant_count": 165
+  },
+  {
+    "operation": "insert",
+    "document_id": 10041,
+    "source_document_id": 674,
+    "role_ids": [
+      10,
+      61,
+      79,
+      87
+    ],
+    "document_name": "kmeans_update_insert_10041",
+    "source_tenant_count": 67
+  },
+  {
+    "operation": "insert",
+    "document_id": 10042,
+    "source_document_id": 690,
+    "role_ids": [
+      4,
+      10,
+      47,
+      60,
+      67,
+      86
+    ],
+    "document_name": "kmeans_update_insert_10042",
+    "source_tenant_count": 106
+  },
+  {
+    "operation": "insert",
+    "document_id": 10043,
+    "source_document_id": 706,
+    "role_ids": [
+      7,
+      25,
+      33,
+      46,
+      81
+    ],
+    "document_name": "kmeans_update_insert_10043",
+    "source_tenant_count": 93
+  },
+  {
+    "operation": "insert",
+    "document_id": 10044,
+    "source_document_id": 723,
+    "role_ids": [
+      10,
+      61,
+      79,
+      87
+    ],
+    "document_name": "kmeans_update_insert_10044",
+    "source_tenant_count": 67
+  },
+  {
+    "operation": "insert",
+    "document_id": 10045,
+    "source_document_id": 739,
+    "role_ids": [
+      30,
+      49,
+      83
+    ],
+    "document_name": "kmeans_update_insert_10045",
+    "source_tenant_count": 60
+  },
+  {
+    "operation": "insert",
+    "document_id": 10046,
+    "source_document_id": 756,
+    "role_ids": [
+      32,
+      33,
+      50,
+      64,
+      92
+    ],
+    "document_name": "kmeans_update_insert_10046",
+    "source_tenant_count": 106
+  },
+  {
+    "operation": "insert",
+    "document_id": 10047,
+    "source_document_id": 772,
+    "role_ids": [
+      23,
+      30,
+      38,
+      80,
+      81,
+      84,
+      91,
+      98,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10047",
+    "source_tenant_count": 179
+  },
+  {
+    "operation": "insert",
+    "document_id": 10048,
+    "source_document_id": 788,
+    "role_ids": [
+      8,
+      39,
+      53,
+      68,
+      80,
+      83,
+      94,
+      100
+    ],
+    "document_name": "kmeans_update_insert_10048",
+    "source_tenant_count": 144
+  },
+  {
+    "operation": "insert",
+    "document_id": 10049,
+    "source_document_id": 804,
+    "role_ids": [
+      1,
+      35,
+      39,
+      63
+    ],
+    "document_name": "kmeans_update_insert_10049",
+    "source_tenant_count": 64
+  },
+  {
+    "operation": "insert",
+    "document_id": 10050,
+    "source_document_id": 820,
+    "role_ids": [
+      56,
+      64,
+      100
+    ],
+    "document_name": "kmeans_update_insert_10050",
+    "source_tenant_count": 58
+  },
+  {
+    "operation": "insert",
+    "document_id": 10051,
+    "source_document_id": 837,
+    "role_ids": [
+      77,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10051",
+    "source_tenant_count": 36
+  },
+  {
+    "operation": "insert",
+    "document_id": 10052,
+    "source_document_id": 853,
+    "role_ids": [
+      77,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10052",
+    "source_tenant_count": 36
+  },
+  {
+    "operation": "insert",
+    "document_id": 10053,
+    "source_document_id": 869,
+    "role_ids": [
+      2,
+      3,
+      6,
+      9,
+      26,
+      27,
+      30,
+      38,
+      43,
+      45,
+      47,
+      56,
+      57,
+      65,
+      66,
+      75,
+      82,
+      90,
+      96
+    ],
+    "document_name": "kmeans_update_insert_10053",
+    "source_tenant_count": 352
+  },
+  {
+    "operation": "insert",
+    "document_id": 10054,
+    "source_document_id": 886,
+    "role_ids": [
+      20,
+      24,
+      29,
+      42,
+      49,
+      59,
+      66,
+      73,
+      94
+    ],
+    "document_name": "kmeans_update_insert_10054",
+    "source_tenant_count": 176
+  },
+  {
+    "operation": "insert",
+    "document_id": 10055,
+    "source_document_id": 903,
+    "role_ids": [
+      7,
+      19,
+      25,
+      29,
+      30,
+      33,
+      46,
+      49,
+      65,
+      81,
+      83,
+      90
+    ],
+    "document_name": "kmeans_update_insert_10055",
+    "source_tenant_count": 221
+  },
+  {
+    "operation": "insert",
+    "document_id": 10056,
+    "source_document_id": 919,
+    "role_ids": [
+      6,
+      26,
+      27,
+      30,
+      38,
+      47,
+      56,
+      65
+    ],
+    "document_name": "kmeans_update_insert_10056",
+    "source_tenant_count": 153
+  },
+  {
+    "operation": "insert",
+    "document_id": 10057,
+    "source_document_id": 936,
+    "role_ids": [
+      2,
+      9,
+      17,
+      19,
+      29,
+      41,
+      55,
+      68,
+      80,
+      81,
+      88,
+      91,
+      96
+    ],
+    "document_name": "kmeans_update_insert_10057",
+    "source_tenant_count": 282
+  },
+  {
+    "operation": "insert",
+    "document_id": 10058,
+    "source_document_id": 952,
+    "role_ids": [
+      43,
+      46,
+      59,
+      79,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10058",
+    "source_tenant_count": 102
+  },
+  {
+    "operation": "insert",
+    "document_id": 10059,
+    "source_document_id": 970,
+    "role_ids": [
+      10,
+      21,
+      23,
+      26,
+      28,
+      45
+    ],
+    "document_name": "kmeans_update_insert_10059",
+    "source_tenant_count": 107
+  },
+  {
+    "operation": "insert",
+    "document_id": 10060,
+    "source_document_id": 986,
+    "role_ids": [
+      2,
+      7,
+      14,
+      25,
+      33,
+      46,
+      75,
+      81
+    ],
+    "document_name": "kmeans_update_insert_10060",
+    "source_tenant_count": 159
+  },
+  {
+    "operation": "insert",
+    "document_id": 10061,
+    "source_document_id": 1002,
+    "role_ids": [
+      56,
+      64,
+      100
+    ],
+    "document_name": "kmeans_update_insert_10061",
+    "source_tenant_count": 58
+  },
+  {
+    "operation": "insert",
+    "document_id": 10062,
+    "source_document_id": 1019,
+    "role_ids": [
+      46,
+      62,
+      91
+    ],
+    "document_name": "kmeans_update_insert_10062",
+    "source_tenant_count": 57
+  },
+  {
+    "operation": "insert",
+    "document_id": 10063,
+    "source_document_id": 1035,
+    "role_ids": [
+      6,
+      26,
+      27,
+      30,
+      38,
+      47,
+      56,
+      65
+    ],
+    "document_name": "kmeans_update_insert_10063",
+    "source_tenant_count": 153
+  },
+  {
+    "operation": "insert",
+    "document_id": 10064,
+    "source_document_id": 1052,
+    "role_ids": [
+      56,
+      64,
+      100
+    ],
+    "document_name": "kmeans_update_insert_10064",
+    "source_tenant_count": 58
+  },
+  {
+    "operation": "insert",
+    "document_id": 10065,
+    "source_document_id": 1068,
+    "role_ids": [
+      56,
+      64,
+      100
+    ],
+    "document_name": "kmeans_update_insert_10065",
+    "source_tenant_count": 58
+  },
+  {
+    "operation": "insert",
+    "document_id": 10066,
+    "source_document_id": 1084,
+    "role_ids": [
+      8,
+      54,
+      56,
+      58,
+      64,
+      75,
+      100
+    ],
+    "document_name": "kmeans_update_insert_10066",
+    "source_tenant_count": 141
+  },
+  {
+    "operation": "insert",
+    "document_id": 10067,
+    "source_document_id": 1100,
+    "role_ids": [
+      6,
+      20,
+      41,
+      61,
+      65,
+      67,
+      74,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10067",
+    "source_tenant_count": 142
+  },
+  {
+    "operation": "insert",
+    "document_id": 10068,
+    "source_document_id": 1116,
+    "role_ids": [
+      7,
+      18,
+      53,
+      60,
+      61,
+      70,
+      76
+    ],
+    "document_name": "kmeans_update_insert_10068",
+    "source_tenant_count": 131
+  },
+  {
+    "operation": "insert",
+    "document_id": 10069,
+    "source_document_id": 1133,
+    "role_ids": [
+      17,
+      76,
+      93
+    ],
+    "document_name": "kmeans_update_insert_10069",
+    "source_tenant_count": 72
+  },
+  {
+    "operation": "insert",
+    "document_id": 10070,
+    "source_document_id": 1149,
+    "role_ids": [
+      5,
+      12,
+      16,
+      22,
+      34,
+      95,
+      96
+    ],
+    "document_name": "kmeans_update_insert_10070",
+    "source_tenant_count": 149
+  },
+  {
+    "operation": "insert",
+    "document_id": 10071,
+    "source_document_id": 1166,
+    "role_ids": [
+      6,
+      10,
+      20,
+      21,
+      23,
+      26,
+      28,
+      41,
+      45,
+      61,
+      65,
+      67,
+      74,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10071",
+    "source_tenant_count": 241
+  },
+  {
+    "operation": "insert",
+    "document_id": 10072,
+    "source_document_id": 1182,
+    "role_ids": [
+      77,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10072",
+    "source_tenant_count": 36
+  },
+  {
+    "operation": "insert",
+    "document_id": 10073,
+    "source_document_id": 1198,
+    "role_ids": [
+      6,
+      20,
+      41,
+      61,
+      65,
+      67,
+      74,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10073",
+    "source_tenant_count": 142
+  },
+  {
+    "operation": "insert",
+    "document_id": 10074,
+    "source_document_id": 1214,
+    "role_ids": [
+      30,
+      49,
+      83
+    ],
+    "document_name": "kmeans_update_insert_10074",
+    "source_tenant_count": 60
+  },
+  {
+    "operation": "insert",
+    "document_id": 10075,
+    "source_document_id": 1248,
+    "role_ids": [
+      20,
+      24,
+      29,
+      42,
+      49,
+      59,
+      66,
+      73,
+      94
+    ],
+    "document_name": "kmeans_update_insert_10075",
+    "source_tenant_count": 176
+  },
+  {
+    "operation": "insert",
+    "document_id": 10076,
+    "source_document_id": 1264,
+    "role_ids": [
+      7,
+      25,
+      33,
+      46,
+      81
+    ],
+    "document_name": "kmeans_update_insert_10076",
+    "source_tenant_count": 93
+  },
+  {
+    "operation": "insert",
+    "document_id": 10077,
+    "source_document_id": 1281,
+    "role_ids": [
+      19,
+      29,
+      65,
+      90
+    ],
+    "document_name": "kmeans_update_insert_10077",
+    "source_tenant_count": 81
+  },
+  {
+    "operation": "insert",
+    "document_id": 10078,
+    "source_document_id": 1297,
+    "role_ids": [
+      17,
+      49,
+      69,
+      71,
+      72,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10078",
+    "source_tenant_count": 125
+  },
+  {
+    "operation": "insert",
+    "document_id": 10079,
+    "source_document_id": 1314,
+    "role_ids": [
+      4,
+      7,
+      10,
+      19,
+      25,
+      29,
+      33,
+      41,
+      46,
+      47,
+      55,
+      60,
+      67,
+      81,
+      86,
+      91,
+      96
+    ],
+    "document_name": "kmeans_update_insert_10079",
+    "source_tenant_count": 302
+  },
+  {
+    "operation": "insert",
+    "document_id": 10080,
+    "source_document_id": 1330,
+    "role_ids": [
+      77,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10080",
+    "source_tenant_count": 36
+  },
+  {
+    "operation": "insert",
+    "document_id": 10081,
+    "source_document_id": 1346,
+    "role_ids": [
+      6,
+      20,
+      41,
+      61,
+      65,
+      67,
+      74,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10081",
+    "source_tenant_count": 142
+  },
+  {
+    "operation": "insert",
+    "document_id": 10082,
+    "source_document_id": 1364,
+    "role_ids": [
+      23,
+      30,
+      38,
+      49,
+      80,
+      81,
+      83,
+      84,
+      91,
+      98,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10082",
+    "source_tenant_count": 214
+  },
+  {
+    "operation": "insert",
+    "document_id": 10083,
+    "source_document_id": 1380,
+    "role_ids": [
+      48,
+      89,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10083",
+    "source_tenant_count": 56
+  },
+  {
+    "operation": "insert",
+    "document_id": 10084,
+    "source_document_id": 1398,
+    "role_ids": [
+      16,
+      22,
+      28,
+      31,
+      33,
+      41,
+      52,
+      55,
+      71,
+      85,
+      93,
+      95
+    ],
+    "document_name": "kmeans_update_insert_10084",
+    "source_tenant_count": 218
+  },
+  {
+    "operation": "insert",
+    "document_id": 10085,
+    "source_document_id": 1415,
+    "role_ids": [
+      7,
+      18,
+      53,
+      60,
+      61,
+      70,
+      76
+    ],
+    "document_name": "kmeans_update_insert_10085",
+    "source_tenant_count": 131
+  },
+  {
+    "operation": "insert",
+    "document_id": 10086,
+    "source_document_id": 1433,
+    "role_ids": [
+      7,
+      10,
+      18,
+      53,
+      60,
+      61,
+      70,
+      76,
+      79,
+      87
+    ],
+    "document_name": "kmeans_update_insert_10086",
+    "source_tenant_count": 175
+  },
+  {
+    "operation": "insert",
+    "document_id": 10087,
+    "source_document_id": 1449,
+    "role_ids": [
+      6,
+      20,
+      41,
+      61,
+      65,
+      67,
+      74,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10087",
+    "source_tenant_count": 142
+  },
+  {
+    "operation": "insert",
+    "document_id": 10088,
+    "source_document_id": 1466,
+    "role_ids": [
+      5,
+      22,
+      34,
+      96
+    ],
+    "document_name": "kmeans_update_insert_10088",
+    "source_tenant_count": 93
+  },
+  {
+    "operation": "insert",
+    "document_id": 10089,
+    "source_document_id": 1482,
+    "role_ids": [
+      18,
+      37,
+      87
+    ],
+    "document_name": "kmeans_update_insert_10089",
+    "source_tenant_count": 69
+  },
+  {
+    "operation": "insert",
+    "document_id": 10090,
+    "source_document_id": 1499,
+    "role_ids": [
+      11,
+      21,
+      31,
+      50,
+      60
+    ],
+    "document_name": "kmeans_update_insert_10090",
+    "source_tenant_count": 100
+  },
+  {
+    "operation": "insert",
+    "document_id": 10091,
+    "source_document_id": 1516,
+    "role_ids": [
+      48,
+      89,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10091",
+    "source_tenant_count": 56
+  },
+  {
+    "operation": "insert",
+    "document_id": 10092,
+    "source_document_id": 1532,
+    "role_ids": [
+      8,
+      39,
+      53,
+      68,
+      80,
+      83,
+      94,
+      100
+    ],
+    "document_name": "kmeans_update_insert_10092",
+    "source_tenant_count": 144
+  },
+  {
+    "operation": "insert",
+    "document_id": 10093,
+    "source_document_id": 1548,
+    "role_ids": [
+      10,
+      61,
+      79,
+      87
+    ],
+    "document_name": "kmeans_update_insert_10093",
+    "source_tenant_count": 67
+  },
+  {
+    "operation": "insert",
+    "document_id": 10094,
+    "source_document_id": 1564,
+    "role_ids": [
+      11,
+      21,
+      31,
+      50,
+      60
+    ],
+    "document_name": "kmeans_update_insert_10094",
+    "source_tenant_count": 100
+  },
+  {
+    "operation": "insert",
+    "document_id": 10095,
+    "source_document_id": 1581,
+    "role_ids": [
+      20,
+      24,
+      29,
+      42,
+      49,
+      59,
+      66,
+      73,
+      94
+    ],
+    "document_name": "kmeans_update_insert_10095",
+    "source_tenant_count": 176
+  },
+  {
+    "operation": "insert",
+    "document_id": 10096,
+    "source_document_id": 1597,
+    "role_ids": [
+      13,
+      19,
+      24,
+      31,
+      69,
+      93,
+      98
+    ],
+    "document_name": "kmeans_update_insert_10096",
+    "source_tenant_count": 133
+  },
+  {
+    "operation": "insert",
+    "document_id": 10097,
+    "source_document_id": 1614,
+    "role_ids": [
+      19,
+      29,
+      65,
+      90
+    ],
+    "document_name": "kmeans_update_insert_10097",
+    "source_tenant_count": 81
+  },
+  {
+    "operation": "insert",
+    "document_id": 10098,
+    "source_document_id": 1630,
+    "role_ids": [
+      6,
+      26,
+      27,
+      30,
+      38,
+      47,
+      56,
+      65
+    ],
+    "document_name": "kmeans_update_insert_10098",
+    "source_tenant_count": 153
+  },
+  {
+    "operation": "insert",
+    "document_id": 10099,
+    "source_document_id": 1647,
+    "role_ids": [
+      12,
+      16,
+      44,
+      45,
+      72,
+      95
+    ],
+    "document_name": "kmeans_update_insert_10099",
+    "source_tenant_count": 113
+  },
+  {
+    "operation": "insert",
+    "document_id": 10100,
+    "source_document_id": 1663,
+    "role_ids": [
+      4,
+      10,
+      47,
+      60,
+      67,
+      86
+    ],
+    "document_name": "kmeans_update_insert_10100",
+    "source_tenant_count": 106
+  },
+  {
+    "operation": "insert",
+    "document_id": 10101,
+    "source_document_id": 1679,
+    "role_ids": [
+      2,
+      9,
+      17,
+      68,
+      80,
+      88
+    ],
+    "document_name": "kmeans_update_insert_10101",
+    "source_tenant_count": 149
+  },
+  {
+    "operation": "insert",
+    "document_id": 10102,
+    "source_document_id": 1696,
+    "role_ids": [
+      7,
+      25,
+      33,
+      46,
+      81
+    ],
+    "document_name": "kmeans_update_insert_10102",
+    "source_tenant_count": 93
+  },
+  {
+    "operation": "insert",
+    "document_id": 10103,
+    "source_document_id": 1713,
+    "role_ids": [
+      17,
+      49,
+      69,
+      71,
+      72,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10103",
+    "source_tenant_count": 125
+  },
+  {
+    "operation": "insert",
+    "document_id": 10104,
+    "source_document_id": 1729,
+    "role_ids": [
+      8,
+      19,
+      29,
+      41,
+      54,
+      55,
+      58,
+      75,
+      81,
+      91,
+      96
+    ],
+    "document_name": "kmeans_update_insert_10104",
+    "source_tenant_count": 219
+  },
+  {
+    "operation": "insert",
+    "document_id": 10105,
+    "source_document_id": 1746,
+    "role_ids": [
+      13,
+      19,
+      24,
+      31,
+      69,
+      93,
+      98
+    ],
+    "document_name": "kmeans_update_insert_10105",
+    "source_tenant_count": 133
+  },
+  {
+    "operation": "insert",
+    "document_id": 10106,
+    "source_document_id": 1762,
+    "role_ids": [
+      7,
+      18,
+      53,
+      60,
+      61,
+      70,
+      76
+    ],
+    "document_name": "kmeans_update_insert_10106",
+    "source_tenant_count": 131
+  },
+  {
+    "operation": "insert",
+    "document_id": 10107,
+    "source_document_id": 1778,
+    "role_ids": [
+      10,
+      21,
+      23,
+      26,
+      28,
+      45
+    ],
+    "document_name": "kmeans_update_insert_10107",
+    "source_tenant_count": 107
+  },
+  {
+    "operation": "insert",
+    "document_id": 10108,
+    "source_document_id": 1795,
+    "role_ids": [
+      46,
+      62,
+      91
+    ],
+    "document_name": "kmeans_update_insert_10108",
+    "source_tenant_count": 57
+  },
+  {
+    "operation": "insert",
+    "document_id": 10109,
+    "source_document_id": 1811,
+    "role_ids": [
+      56,
+      64,
+      100
+    ],
+    "document_name": "kmeans_update_insert_10109",
+    "source_tenant_count": 58
+  },
+  {
+    "operation": "insert",
+    "document_id": 10110,
+    "source_document_id": 1827,
+    "role_ids": [
+      18,
+      37,
+      87
+    ],
+    "document_name": "kmeans_update_insert_10110",
+    "source_tenant_count": 69
+  },
+  {
+    "operation": "insert",
+    "document_id": 10111,
+    "source_document_id": 1844,
+    "role_ids": [
+      32,
+      33,
+      50,
+      64,
+      92
+    ],
+    "document_name": "kmeans_update_insert_10111",
+    "source_tenant_count": 106
+  },
+  {
+    "operation": "insert",
+    "document_id": 10112,
+    "source_document_id": 1878,
+    "role_ids": [
+      43,
+      46,
+      59,
+      79,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10112",
+    "source_tenant_count": 102
+  },
+  {
+    "operation": "insert",
+    "document_id": 10113,
+    "source_document_id": 1894,
+    "role_ids": [
+      25,
+      34,
+      57,
+      82,
+      86
+    ],
+    "document_name": "kmeans_update_insert_10113",
+    "source_tenant_count": 109
+  },
+  {
+    "operation": "insert",
+    "document_id": 10114,
+    "source_document_id": 1911,
+    "role_ids": [
+      1,
+      51,
+      63,
+      78
+    ],
+    "document_name": "kmeans_update_insert_10114",
+    "source_tenant_count": 84
+  },
+  {
+    "operation": "insert",
+    "document_id": 10115,
+    "source_document_id": 1927,
+    "role_ids": [
+      2,
+      3,
+      9,
+      43,
+      45,
+      47,
+      57,
+      66,
+      75,
+      82,
+      90,
+      96
+    ],
+    "document_name": "kmeans_update_insert_10115",
+    "source_tenant_count": 237
+  },
+  {
+    "operation": "insert",
+    "document_id": 10116,
+    "source_document_id": 1943,
+    "role_ids": [
+      56,
+      64,
+      100
+    ],
+    "document_name": "kmeans_update_insert_10116",
+    "source_tenant_count": 58
+  },
+  {
+    "operation": "insert",
+    "document_id": 10117,
+    "source_document_id": 1960,
+    "role_ids": [
+      7,
+      25,
+      33,
+      46,
+      81
+    ],
+    "document_name": "kmeans_update_insert_10117",
+    "source_tenant_count": 93
+  },
+  {
+    "operation": "insert",
+    "document_id": 10118,
+    "source_document_id": 1976,
+    "role_ids": [
+      20,
+      24,
+      29,
+      42,
+      49,
+      59,
+      66,
+      73,
+      94
+    ],
+    "document_name": "kmeans_update_insert_10118",
+    "source_tenant_count": 176
+  },
+  {
+    "operation": "insert",
+    "document_id": 10119,
+    "source_document_id": 1993,
+    "role_ids": [
+      7,
+      18,
+      53,
+      60,
+      61,
+      70,
+      76
+    ],
+    "document_name": "kmeans_update_insert_10119",
+    "source_tenant_count": 131
+  },
+  {
+    "operation": "insert",
+    "document_id": 10120,
+    "source_document_id": 2009,
+    "role_ids": [
+      19,
+      29,
+      41,
+      55,
+      81,
+      91,
+      96
+    ],
+    "document_name": "kmeans_update_insert_10120",
+    "source_tenant_count": 141
+  },
+  {
+    "operation": "insert",
+    "document_id": 10121,
+    "source_document_id": 2025,
+    "role_ids": [
+      10,
+      44,
+      45,
+      61,
+      72,
+      79,
+      87
+    ],
+    "document_name": "kmeans_update_insert_10121",
+    "source_tenant_count": 116
+  },
+  {
+    "operation": "insert",
+    "document_id": 10122,
+    "source_document_id": 2043,
+    "role_ids": [
+      46,
+      62,
+      91
+    ],
+    "document_name": "kmeans_update_insert_10122",
+    "source_tenant_count": 57
+  },
+  {
+    "operation": "insert",
+    "document_id": 10123,
+    "source_document_id": 2059,
+    "role_ids": [
+      77,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10123",
+    "source_tenant_count": 36
+  },
+  {
+    "operation": "insert",
+    "document_id": 10124,
+    "source_document_id": 2075,
+    "role_ids": [
+      10,
+      21,
+      23,
+      26,
+      28,
+      45
+    ],
+    "document_name": "kmeans_update_insert_10124",
+    "source_tenant_count": 107
+  },
+  {
+    "operation": "insert",
+    "document_id": 10125,
+    "source_document_id": 2091,
+    "role_ids": [
+      2,
+      14,
+      56,
+      64,
+      75,
+      100
+    ],
+    "document_name": "kmeans_update_insert_10125",
+    "source_tenant_count": 123
+  },
+  {
+    "operation": "insert",
+    "document_id": 10126,
+    "source_document_id": 2108,
+    "role_ids": [
+      7,
+      11,
+      21,
+      25,
+      31,
+      33,
+      46,
+      50,
+      60,
+      81
+    ],
+    "document_name": "kmeans_update_insert_10126",
+    "source_tenant_count": 183
+  },
+  {
+    "operation": "insert",
+    "document_id": 10127,
+    "source_document_id": 2124,
+    "role_ids": [
+      43,
+      46,
+      59,
+      79,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10127",
+    "source_tenant_count": 102
+  },
+  {
+    "operation": "insert",
+    "document_id": 10128,
+    "source_document_id": 2140,
+    "role_ids": [
+      17,
+      76,
+      93
+    ],
+    "document_name": "kmeans_update_insert_10128",
+    "source_tenant_count": 72
+  },
+  {
+    "operation": "insert",
+    "document_id": 10129,
+    "source_document_id": 2156,
+    "role_ids": [
+      30,
+      49,
+      83
+    ],
+    "document_name": "kmeans_update_insert_10129",
+    "source_tenant_count": 60
+  },
+  {
+    "operation": "insert",
+    "document_id": 10130,
+    "source_document_id": 2172,
+    "role_ids": [
+      23,
+      30,
+      38,
+      80,
+      81,
+      84,
+      91,
+      98,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10130",
+    "source_tenant_count": 179
+  },
+  {
+    "operation": "insert",
+    "document_id": 10131,
+    "source_document_id": 2189,
+    "role_ids": [
+      12,
+      16,
+      19,
+      29,
+      65,
+      90,
+      95
+    ],
+    "document_name": "kmeans_update_insert_10131",
+    "source_tenant_count": 139
+  },
+  {
+    "operation": "insert",
+    "document_id": 10132,
+    "source_document_id": 2205,
+    "role_ids": [
+      2,
+      14,
+      75
+    ],
+    "document_name": "kmeans_update_insert_10132",
+    "source_tenant_count": 70
+  },
+  {
+    "operation": "insert",
+    "document_id": 10133,
+    "source_document_id": 2222,
+    "role_ids": [
+      77,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10133",
+    "source_tenant_count": 36
+  },
+  {
+    "operation": "insert",
+    "document_id": 10134,
+    "source_document_id": 2238,
+    "role_ids": [
+      19,
+      29,
+      41,
+      55,
+      81,
+      91,
+      96
+    ],
+    "document_name": "kmeans_update_insert_10134",
+    "source_tenant_count": 141
+  },
+  {
+    "operation": "insert",
+    "document_id": 10135,
+    "source_document_id": 2254,
+    "role_ids": [
+      28,
+      36,
+      38,
+      54,
+      68,
+      70,
+      89
+    ],
+    "document_name": "kmeans_update_insert_10135",
+    "source_tenant_count": 128
+  },
+  {
+    "operation": "insert",
+    "document_id": 10136,
+    "source_document_id": 2272,
+    "role_ids": [
+      17,
+      49,
+      69,
+      71,
+      72,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10136",
+    "source_tenant_count": 125
+  },
+  {
+    "operation": "insert",
+    "document_id": 10137,
+    "source_document_id": 2288,
+    "role_ids": [
+      11,
+      21,
+      31,
+      50,
+      60
+    ],
+    "document_name": "kmeans_update_insert_10137",
+    "source_tenant_count": 100
+  },
+  {
+    "operation": "insert",
+    "document_id": 10138,
+    "source_document_id": 2304,
+    "role_ids": [
+      25,
+      34,
+      57,
+      82,
+      86
+    ],
+    "document_name": "kmeans_update_insert_10138",
+    "source_tenant_count": 109
+  },
+  {
+    "operation": "insert",
+    "document_id": 10139,
+    "source_document_id": 2320,
+    "role_ids": [
+      2,
+      6,
+      9,
+      17,
+      26,
+      27,
+      30,
+      38,
+      47,
+      56,
+      65,
+      68,
+      80,
+      88
+    ],
+    "document_name": "kmeans_update_insert_10139",
+    "source_tenant_count": 289
+  },
+  {
+    "operation": "insert",
+    "document_id": 10140,
+    "source_document_id": 2336,
+    "role_ids": [
+      8,
+      54,
+      58,
+      75
+    ],
+    "document_name": "kmeans_update_insert_10140",
+    "source_tenant_count": 87
+  },
+  {
+    "operation": "insert",
+    "document_id": 10141,
+    "source_document_id": 2353,
+    "role_ids": [
+      6,
+      26,
+      27,
+      30,
+      38,
+      44,
+      45,
+      47,
+      56,
+      65,
+      72
+    ],
+    "document_name": "kmeans_update_insert_10141",
+    "source_tenant_count": 199
+  },
+  {
+    "operation": "insert",
+    "document_id": 10142,
+    "source_document_id": 2369,
+    "role_ids": [
+      46,
+      62,
+      91
+    ],
+    "document_name": "kmeans_update_insert_10142",
+    "source_tenant_count": 57
+  },
+  {
+    "operation": "insert",
+    "document_id": 10143,
+    "source_document_id": 2386,
+    "role_ids": [
+      48,
+      89,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10143",
+    "source_tenant_count": 56
+  },
+  {
+    "operation": "insert",
+    "document_id": 10144,
+    "source_document_id": 2402,
+    "role_ids": [
+      30,
+      49,
+      83
+    ],
+    "document_name": "kmeans_update_insert_10144",
+    "source_tenant_count": 60
+  },
+  {
+    "operation": "insert",
+    "document_id": 10145,
+    "source_document_id": 2419,
+    "role_ids": [
+      2,
+      3,
+      9,
+      43,
+      45,
+      47,
+      57,
+      66,
+      75,
+      82,
+      90,
+      96
+    ],
+    "document_name": "kmeans_update_insert_10145",
+    "source_tenant_count": 237
+  },
+  {
+    "operation": "insert",
+    "document_id": 10146,
+    "source_document_id": 2435,
+    "role_ids": [
+      2,
+      9,
+      17,
+      68,
+      80,
+      88
+    ],
+    "document_name": "kmeans_update_insert_10146",
+    "source_tenant_count": 149
+  },
+  {
+    "operation": "insert",
+    "document_id": 10147,
+    "source_document_id": 2451,
+    "role_ids": [
+      2,
+      9,
+      17,
+      68,
+      80,
+      88
+    ],
+    "document_name": "kmeans_update_insert_10147",
+    "source_tenant_count": 149
+  },
+  {
+    "operation": "insert",
+    "document_id": 10148,
+    "source_document_id": 2467,
+    "role_ids": [
+      10,
+      21,
+      23,
+      26,
+      28,
+      45
+    ],
+    "document_name": "kmeans_update_insert_10148",
+    "source_tenant_count": 107
+  },
+  {
+    "operation": "insert",
+    "document_id": 10149,
+    "source_document_id": 2503,
+    "role_ids": [
+      7,
+      25,
+      33,
+      46,
+      48,
+      81,
+      89,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10149",
+    "source_tenant_count": 145
+  },
+  {
+    "operation": "insert",
+    "document_id": 10150,
+    "source_document_id": 2522,
+    "role_ids": [
+      23,
+      30,
+      38,
+      80,
+      81,
+      84,
+      91,
+      98,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10150",
+    "source_tenant_count": 179
+  },
+  {
+    "operation": "insert",
+    "document_id": 10151,
+    "source_document_id": 2538,
+    "role_ids": [
+      21,
+      24,
+      57,
+      92,
+      95
+    ],
+    "document_name": "kmeans_update_insert_10151",
+    "source_tenant_count": 101
+  },
+  {
+    "operation": "insert",
+    "document_id": 10152,
+    "source_document_id": 2554,
+    "role_ids": [
+      6,
+      26,
+      27,
+      30,
+      38,
+      47,
+      56,
+      65
+    ],
+    "document_name": "kmeans_update_insert_10152",
+    "source_tenant_count": 153
+  },
+  {
+    "operation": "insert",
+    "document_id": 10153,
+    "source_document_id": 2571,
+    "role_ids": [
+      16,
+      22,
+      28,
+      31,
+      33,
+      41,
+      52,
+      55,
+      71,
+      85,
+      93,
+      95
+    ],
+    "document_name": "kmeans_update_insert_10153",
+    "source_tenant_count": 218
+  },
+  {
+    "operation": "insert",
+    "document_id": 10154,
+    "source_document_id": 2587,
+    "role_ids": [
+      1,
+      51,
+      63,
+      78
+    ],
+    "document_name": "kmeans_update_insert_10154",
+    "source_tenant_count": 84
+  },
+  {
+    "operation": "insert",
+    "document_id": 10155,
+    "source_document_id": 2603,
+    "role_ids": [
+      7,
+      18,
+      53,
+      60,
+      61,
+      70,
+      76
+    ],
+    "document_name": "kmeans_update_insert_10155",
+    "source_tenant_count": 131
+  },
+  {
+    "operation": "insert",
+    "document_id": 10156,
+    "source_document_id": 2619,
+    "role_ids": [
+      6,
+      20,
+      41,
+      61,
+      65,
+      67,
+      74,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10156",
+    "source_tenant_count": 142
+  },
+  {
+    "operation": "insert",
+    "document_id": 10157,
+    "source_document_id": 2636,
+    "role_ids": [
+      16,
+      22,
+      28,
+      31,
+      33,
+      41,
+      52,
+      55,
+      71,
+      85,
+      93,
+      95
+    ],
+    "document_name": "kmeans_update_insert_10157",
+    "source_tenant_count": 218
+  },
+  {
+    "operation": "insert",
+    "document_id": 10158,
+    "source_document_id": 2652,
+    "role_ids": [
+      25,
+      34,
+      57,
+      82,
+      86
+    ],
+    "document_name": "kmeans_update_insert_10158",
+    "source_tenant_count": 109
+  },
+  {
+    "operation": "insert",
+    "document_id": 10159,
+    "source_document_id": 2668,
+    "role_ids": [
+      17,
+      76,
+      93
+    ],
+    "document_name": "kmeans_update_insert_10159",
+    "source_tenant_count": 72
+  },
+  {
+    "operation": "insert",
+    "document_id": 10160,
+    "source_document_id": 2684,
+    "role_ids": [
+      2,
+      3,
+      9,
+      10,
+      43,
+      44,
+      45,
+      46,
+      47,
+      57,
+      59,
+      61,
+      66,
+      72,
+      75,
+      79,
+      82,
+      87,
+      90,
+      96,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10160",
+    "source_tenant_count": 369
+  },
+  {
+    "operation": "insert",
+    "document_id": 10161,
+    "source_document_id": 2701,
+    "role_ids": [
+      44,
+      45,
+      72
+    ],
+    "document_name": "kmeans_update_insert_10161",
+    "source_tenant_count": 52
+  },
+  {
+    "operation": "insert",
+    "document_id": 10162,
+    "source_document_id": 2717,
+    "role_ids": [
+      20,
+      24,
+      29,
+      42,
+      49,
+      59,
+      66,
+      73,
+      94
+    ],
+    "document_name": "kmeans_update_insert_10162",
+    "source_tenant_count": 176
+  },
+  {
+    "operation": "insert",
+    "document_id": 10163,
+    "source_document_id": 2733,
+    "role_ids": [
+      21,
+      24,
+      57,
+      92,
+      95
+    ],
+    "document_name": "kmeans_update_insert_10163",
+    "source_tenant_count": 101
+  },
+  {
+    "operation": "insert",
+    "document_id": 10164,
+    "source_document_id": 2749,
+    "role_ids": [
+      7,
+      18,
+      53,
+      60,
+      61,
+      70,
+      76
+    ],
+    "document_name": "kmeans_update_insert_10164",
+    "source_tenant_count": 131
+  },
+  {
+    "operation": "insert",
+    "document_id": 10165,
+    "source_document_id": 2765,
+    "role_ids": [
+      8,
+      39,
+      53,
+      68,
+      80,
+      83,
+      94,
+      100
+    ],
+    "document_name": "kmeans_update_insert_10165",
+    "source_tenant_count": 144
+  },
+  {
+    "operation": "insert",
+    "document_id": 10166,
+    "source_document_id": 2782,
+    "role_ids": [
+      6,
+      20,
+      41,
+      61,
+      65,
+      67,
+      74,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10166",
+    "source_tenant_count": 142
+  },
+  {
+    "operation": "insert",
+    "document_id": 10167,
+    "source_document_id": 2799,
+    "role_ids": [
+      10,
+      61,
+      79,
+      87
+    ],
+    "document_name": "kmeans_update_insert_10167",
+    "source_tenant_count": 67
+  },
+  {
+    "operation": "insert",
+    "document_id": 10168,
+    "source_document_id": 2816,
+    "role_ids": [
+      21,
+      24,
+      46,
+      57,
+      62,
+      91,
+      92,
+      95
+    ],
+    "document_name": "kmeans_update_insert_10168",
+    "source_tenant_count": 155
+  },
+  {
+    "operation": "insert",
+    "document_id": 10169,
+    "source_document_id": 2832,
+    "role_ids": [
+      2,
+      14,
+      75
+    ],
+    "document_name": "kmeans_update_insert_10169",
+    "source_tenant_count": 70
+  },
+  {
+    "operation": "insert",
+    "document_id": 10170,
+    "source_document_id": 2849,
+    "role_ids": [
+      4,
+      10,
+      47,
+      60,
+      67,
+      86
+    ],
+    "document_name": "kmeans_update_insert_10170",
+    "source_tenant_count": 106
+  },
+  {
+    "operation": "insert",
+    "document_id": 10171,
+    "source_document_id": 2866,
+    "role_ids": [
+      2,
+      14,
+      75
+    ],
+    "document_name": "kmeans_update_insert_10171",
+    "source_tenant_count": 70
+  },
+  {
+    "operation": "insert",
+    "document_id": 10172,
+    "source_document_id": 2882,
+    "role_ids": [
+      2,
+      3,
+      9,
+      43,
+      45,
+      47,
+      57,
+      66,
+      75,
+      82,
+      90,
+      96
+    ],
+    "document_name": "kmeans_update_insert_10172",
+    "source_tenant_count": 237
+  },
+  {
+    "operation": "insert",
+    "document_id": 10173,
+    "source_document_id": 2899,
+    "role_ids": [
+      8,
+      39,
+      53,
+      68,
+      80,
+      83,
+      94,
+      100
+    ],
+    "document_name": "kmeans_update_insert_10173",
+    "source_tenant_count": 144
+  },
+  {
+    "operation": "insert",
+    "document_id": 10174,
+    "source_document_id": 2915,
+    "role_ids": [
+      20,
+      24,
+      29,
+      42,
+      49,
+      59,
+      66,
+      73,
+      94
+    ],
+    "document_name": "kmeans_update_insert_10174",
+    "source_tenant_count": 176
+  },
+  {
+    "operation": "insert",
+    "document_id": 10175,
+    "source_document_id": 2932,
+    "role_ids": [
+      8,
+      39,
+      53,
+      68,
+      80,
+      83,
+      94,
+      100
+    ],
+    "document_name": "kmeans_update_insert_10175",
+    "source_tenant_count": 144
+  },
+  {
+    "operation": "insert",
+    "document_id": 10176,
+    "source_document_id": 2948,
+    "role_ids": [
+      10,
+      61,
+      79,
+      87
+    ],
+    "document_name": "kmeans_update_insert_10176",
+    "source_tenant_count": 67
+  },
+  {
+    "operation": "insert",
+    "document_id": 10177,
+    "source_document_id": 2964,
+    "role_ids": [
+      19,
+      29,
+      41,
+      55,
+      81,
+      91,
+      96
+    ],
+    "document_name": "kmeans_update_insert_10177",
+    "source_tenant_count": 141
+  },
+  {
+    "operation": "insert",
+    "document_id": 10178,
+    "source_document_id": 2980,
+    "role_ids": [
+      28,
+      36,
+      38,
+      54,
+      68,
+      70,
+      89
+    ],
+    "document_name": "kmeans_update_insert_10178",
+    "source_tenant_count": 128
+  },
+  {
+    "operation": "insert",
+    "document_id": 10179,
+    "source_document_id": 2998,
+    "role_ids": [
+      20,
+      24,
+      29,
+      42,
+      49,
+      59,
+      66,
+      73,
+      94
+    ],
+    "document_name": "kmeans_update_insert_10179",
+    "source_tenant_count": 176
+  },
+  {
+    "operation": "insert",
+    "document_id": 10180,
+    "source_document_id": 3015,
+    "role_ids": [
+      20,
+      24,
+      29,
+      42,
+      49,
+      59,
+      66,
+      73,
+      94
+    ],
+    "document_name": "kmeans_update_insert_10180",
+    "source_tenant_count": 176
+  },
+  {
+    "operation": "insert",
+    "document_id": 10181,
+    "source_document_id": 3031,
+    "role_ids": [
+      17,
+      49,
+      69,
+      71,
+      72,
+      76,
+      93,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10181",
+    "source_tenant_count": 164
+  },
+  {
+    "operation": "insert",
+    "document_id": 10182,
+    "source_document_id": 3047,
+    "role_ids": [
+      12,
+      16,
+      77,
+      95,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10182",
+    "source_tenant_count": 95
+  },
+  {
+    "operation": "insert",
+    "document_id": 10183,
+    "source_document_id": 3066,
+    "role_ids": [
+      9,
+      15,
+      18,
+      53,
+      63,
+      85,
+      89
+    ],
+    "document_name": "kmeans_update_insert_10183",
+    "source_tenant_count": 136
+  },
+  {
+    "operation": "insert",
+    "document_id": 10184,
+    "source_document_id": 3082,
+    "role_ids": [
+      6,
+      26,
+      27,
+      30,
+      38,
+      47,
+      56,
+      65
+    ],
+    "document_name": "kmeans_update_insert_10184",
+    "source_tenant_count": 153
+  },
+  {
+    "operation": "insert",
+    "document_id": 10185,
+    "source_document_id": 3099,
+    "role_ids": [
+      12,
+      16,
+      95
+    ],
+    "document_name": "kmeans_update_insert_10185",
+    "source_tenant_count": 62
+  },
+  {
+    "operation": "insert",
+    "document_id": 10186,
+    "source_document_id": 3135,
+    "role_ids": [
+      7,
+      18,
+      53,
+      60,
+      61,
+      70,
+      76
+    ],
+    "document_name": "kmeans_update_insert_10186",
+    "source_tenant_count": 131
+  },
+  {
+    "operation": "insert",
+    "document_id": 10187,
+    "source_document_id": 3151,
+    "role_ids": [
+      46,
+      62,
+      91
+    ],
+    "document_name": "kmeans_update_insert_10187",
+    "source_tenant_count": 57
+  },
+  {
+    "operation": "insert",
+    "document_id": 10188,
+    "source_document_id": 3167,
+    "role_ids": [
+      21,
+      24,
+      57,
+      92,
+      95
+    ],
+    "document_name": "kmeans_update_insert_10188",
+    "source_tenant_count": 101
+  },
+  {
+    "operation": "insert",
+    "document_id": 10189,
+    "source_document_id": 3183,
+    "role_ids": [
+      10,
+      21,
+      23,
+      26,
+      28,
+      45
+    ],
+    "document_name": "kmeans_update_insert_10189",
+    "source_tenant_count": 107
+  },
+  {
+    "operation": "insert",
+    "document_id": 10190,
+    "source_document_id": 3199,
+    "role_ids": [
+      48,
+      89,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10190",
+    "source_tenant_count": 56
+  },
+  {
+    "operation": "insert",
+    "document_id": 10191,
+    "source_document_id": 3216,
+    "role_ids": [
+      5,
+      22,
+      34,
+      44,
+      45,
+      72,
+      96
+    ],
+    "document_name": "kmeans_update_insert_10191",
+    "source_tenant_count": 142
+  },
+  {
+    "operation": "insert",
+    "document_id": 10192,
+    "source_document_id": 3232,
+    "role_ids": [
+      10,
+      61,
+      79,
+      87
+    ],
+    "document_name": "kmeans_update_insert_10192",
+    "source_tenant_count": 67
+  },
+  {
+    "operation": "insert",
+    "document_id": 10193,
+    "source_document_id": 3248,
+    "role_ids": [
+      6,
+      34,
+      40,
+      51,
+      73,
+      76,
+      84
+    ],
+    "document_name": "kmeans_update_insert_10193",
+    "source_tenant_count": 165
+  },
+  {
+    "operation": "insert",
+    "document_id": 10194,
+    "source_document_id": 3264,
+    "role_ids": [
+      8,
+      39,
+      53,
+      68,
+      80,
+      83,
+      94,
+      100
+    ],
+    "document_name": "kmeans_update_insert_10194",
+    "source_tenant_count": 144
+  },
+  {
+    "operation": "insert",
+    "document_id": 10195,
+    "source_document_id": 3281,
+    "role_ids": [
+      44,
+      45,
+      72
+    ],
+    "document_name": "kmeans_update_insert_10195",
+    "source_tenant_count": 52
+  },
+  {
+    "operation": "insert",
+    "document_id": 10196,
+    "source_document_id": 3297,
+    "role_ids": [
+      11,
+      21,
+      31,
+      50,
+      60
+    ],
+    "document_name": "kmeans_update_insert_10196",
+    "source_tenant_count": 100
+  },
+  {
+    "operation": "insert",
+    "document_id": 10197,
+    "source_document_id": 3314,
+    "role_ids": [
+      4,
+      10,
+      47,
+      60,
+      67,
+      86
+    ],
+    "document_name": "kmeans_update_insert_10197",
+    "source_tenant_count": 106
+  },
+  {
+    "operation": "insert",
+    "document_id": 10198,
+    "source_document_id": 3330,
+    "role_ids": [
+      28,
+      36,
+      38,
+      54,
+      68,
+      70,
+      89
+    ],
+    "document_name": "kmeans_update_insert_10198",
+    "source_tenant_count": 128
+  },
+  {
+    "operation": "insert",
+    "document_id": 10199,
+    "source_document_id": 3347,
+    "role_ids": [
+      11,
+      21,
+      31,
+      50,
+      60
+    ],
+    "document_name": "kmeans_update_insert_10199",
+    "source_tenant_count": 100
+  },
+  {
+    "operation": "insert",
+    "document_id": 10200,
+    "source_document_id": 3364,
+    "role_ids": [
+      77,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10200",
+    "source_tenant_count": 36
+  },
+  {
+    "operation": "insert",
+    "document_id": 10201,
+    "source_document_id": 3381,
+    "role_ids": [
+      4,
+      10,
+      47,
+      60,
+      67,
+      86
+    ],
+    "document_name": "kmeans_update_insert_10201",
+    "source_tenant_count": 106
+  },
+  {
+    "operation": "insert",
+    "document_id": 10202,
+    "source_document_id": 3397,
+    "role_ids": [
+      17,
+      48,
+      49,
+      69,
+      71,
+      72,
+      89,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10202",
+    "source_tenant_count": 154
+  },
+  {
+    "operation": "insert",
+    "document_id": 10203,
+    "source_document_id": 3413,
+    "role_ids": [
+      28,
+      36,
+      38,
+      54,
+      68,
+      70,
+      89
+    ],
+    "document_name": "kmeans_update_insert_10203",
+    "source_tenant_count": 128
+  },
+  {
+    "operation": "insert",
+    "document_id": 10204,
+    "source_document_id": 3430,
+    "role_ids": [
+      23,
+      30,
+      38,
+      80,
+      81,
+      84,
+      91,
+      98,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10204",
+    "source_tenant_count": 179
+  },
+  {
+    "operation": "insert",
+    "document_id": 10205,
+    "source_document_id": 3446,
+    "role_ids": [
+      21,
+      24,
+      57,
+      92,
+      95
+    ],
+    "document_name": "kmeans_update_insert_10205",
+    "source_tenant_count": 101
+  },
+  {
+    "operation": "insert",
+    "document_id": 10206,
+    "source_document_id": 3462,
+    "role_ids": [
+      7,
+      18,
+      53,
+      60,
+      61,
+      70,
+      76
+    ],
+    "document_name": "kmeans_update_insert_10206",
+    "source_tenant_count": 131
+  },
+  {
+    "operation": "insert",
+    "document_id": 10207,
+    "source_document_id": 3478,
+    "role_ids": [
+      23,
+      30,
+      38,
+      80,
+      81,
+      84,
+      91,
+      98,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10207",
+    "source_tenant_count": 179
+  },
+  {
+    "operation": "insert",
+    "document_id": 10208,
+    "source_document_id": 3496,
+    "role_ids": [
+      10,
+      61,
+      79,
+      87
+    ],
+    "document_name": "kmeans_update_insert_10208",
+    "source_tenant_count": 67
+  },
+  {
+    "operation": "insert",
+    "document_id": 10209,
+    "source_document_id": 3512,
+    "role_ids": [
+      46,
+      62,
+      91
+    ],
+    "document_name": "kmeans_update_insert_10209",
+    "source_tenant_count": 57
+  },
+  {
+    "operation": "insert",
+    "document_id": 10210,
+    "source_document_id": 3528,
+    "role_ids": [
+      4,
+      10,
+      47,
+      60,
+      67,
+      86
+    ],
+    "document_name": "kmeans_update_insert_10210",
+    "source_tenant_count": 106
+  },
+  {
+    "operation": "insert",
+    "document_id": 10211,
+    "source_document_id": 3544,
+    "role_ids": [
+      2,
+      7,
+      11,
+      14,
+      21,
+      25,
+      31,
+      33,
+      43,
+      44,
+      45,
+      46,
+      50,
+      59,
+      60,
+      72,
+      75,
+      79,
+      81,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10211",
+    "source_tenant_count": 345
+  },
+  {
+    "operation": "insert",
+    "document_id": 10212,
+    "source_document_id": 3561,
+    "role_ids": [
+      18,
+      37,
+      87
+    ],
+    "document_name": "kmeans_update_insert_10212",
+    "source_tenant_count": 69
+  },
+  {
+    "operation": "insert",
+    "document_id": 10213,
+    "source_document_id": 3577,
+    "role_ids": [
+      19,
+      23,
+      29,
+      30,
+      38,
+      41,
+      55,
+      80,
+      81,
+      84,
+      91,
+      96,
+      98,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10213",
+    "source_tenant_count": 273
+  },
+  {
+    "operation": "insert",
+    "document_id": 10214,
+    "source_document_id": 3593,
+    "role_ids": [
+      1,
+      35,
+      39,
+      63
+    ],
+    "document_name": "kmeans_update_insert_10214",
+    "source_tenant_count": 64
+  },
+  {
+    "operation": "insert",
+    "document_id": 10215,
+    "source_document_id": 3609,
+    "role_ids": [
+      46,
+      62,
+      91
+    ],
+    "document_name": "kmeans_update_insert_10215",
+    "source_tenant_count": 57
+  },
+  {
+    "operation": "insert",
+    "document_id": 10216,
+    "source_document_id": 3625,
+    "role_ids": [
+      5,
+      22,
+      34,
+      96
+    ],
+    "document_name": "kmeans_update_insert_10216",
+    "source_tenant_count": 93
+  },
+  {
+    "operation": "insert",
+    "document_id": 10217,
+    "source_document_id": 3642,
+    "role_ids": [
+      23,
+      30,
+      38,
+      80,
+      81,
+      84,
+      91,
+      98,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10217",
+    "source_tenant_count": 179
+  },
+  {
+    "operation": "insert",
+    "document_id": 10218,
+    "source_document_id": 3658,
+    "role_ids": [
+      44,
+      45,
+      72,
+      77,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10218",
+    "source_tenant_count": 88
+  },
+  {
+    "operation": "insert",
+    "document_id": 10219,
+    "source_document_id": 3675,
+    "role_ids": [
+      18,
+      37,
+      87
+    ],
+    "document_name": "kmeans_update_insert_10219",
+    "source_tenant_count": 69
+  },
+  {
+    "operation": "insert",
+    "document_id": 10220,
+    "source_document_id": 3691,
+    "role_ids": [
+      17,
+      49,
+      69,
+      71,
+      72,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10220",
+    "source_tenant_count": 125
+  },
+  {
+    "operation": "insert",
+    "document_id": 10221,
+    "source_document_id": 3707,
+    "role_ids": [
+      28,
+      36,
+      38,
+      54,
+      68,
+      70,
+      89
+    ],
+    "document_name": "kmeans_update_insert_10221",
+    "source_tenant_count": 128
+  },
+  {
+    "operation": "insert",
+    "document_id": 10222,
+    "source_document_id": 3724,
+    "role_ids": [
+      1,
+      51,
+      63,
+      78
+    ],
+    "document_name": "kmeans_update_insert_10222",
+    "source_tenant_count": 84
+  },
+  {
+    "operation": "insert",
+    "document_id": 10223,
+    "source_document_id": 3758,
+    "role_ids": [
+      23,
+      30,
+      38,
+      80,
+      81,
+      84,
+      91,
+      98,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10223",
+    "source_tenant_count": 179
+  },
+  {
+    "operation": "insert",
+    "document_id": 10224,
+    "source_document_id": 3774,
+    "role_ids": [
+      11,
+      21,
+      31,
+      50,
+      56,
+      60,
+      64,
+      100
+    ],
+    "document_name": "kmeans_update_insert_10224",
+    "source_tenant_count": 154
+  },
+  {
+    "operation": "insert",
+    "document_id": 10225,
+    "source_document_id": 3791,
+    "role_ids": [
+      6,
+      20,
+      41,
+      61,
+      65,
+      67,
+      74,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10225",
+    "source_tenant_count": 142
+  },
+  {
+    "operation": "insert",
+    "document_id": 10226,
+    "source_document_id": 3807,
+    "role_ids": [
+      19,
+      29,
+      65,
+      90
+    ],
+    "document_name": "kmeans_update_insert_10226",
+    "source_tenant_count": 81
+  },
+  {
+    "operation": "insert",
+    "document_id": 10227,
+    "source_document_id": 3823,
+    "role_ids": [
+      6,
+      26,
+      27,
+      28,
+      30,
+      36,
+      38,
+      47,
+      54,
+      56,
+      65,
+      68,
+      70,
+      89
+    ],
+    "document_name": "kmeans_update_insert_10227",
+    "source_tenant_count": 254
+  },
+  {
+    "operation": "insert",
+    "document_id": 10228,
+    "source_document_id": 3839,
+    "role_ids": [
+      7,
+      25,
+      33,
+      46,
+      62,
+      81,
+      91
+    ],
+    "document_name": "kmeans_update_insert_10228",
+    "source_tenant_count": 126
+  },
+  {
+    "operation": "insert",
+    "document_id": 10229,
+    "source_document_id": 3855,
+    "role_ids": [
+      56,
+      64,
+      100
+    ],
+    "document_name": "kmeans_update_insert_10229",
+    "source_tenant_count": 58
+  },
+  {
+    "operation": "insert",
+    "document_id": 10230,
+    "source_document_id": 3871,
+    "role_ids": [
+      6,
+      20,
+      41,
+      61,
+      65,
+      67,
+      74,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10230",
+    "source_tenant_count": 142
+  },
+  {
+    "operation": "insert",
+    "document_id": 10231,
+    "source_document_id": 3888,
+    "role_ids": [
+      7,
+      17,
+      18,
+      49,
+      53,
+      60,
+      61,
+      69,
+      70,
+      71,
+      72,
+      76,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10231",
+    "source_tenant_count": 247
+  },
+  {
+    "operation": "insert",
+    "document_id": 10232,
+    "source_document_id": 3904,
+    "role_ids": [
+      19,
+      29,
+      43,
+      46,
+      59,
+      65,
+      79,
+      90,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10232",
+    "source_tenant_count": 175
+  },
+  {
+    "operation": "insert",
+    "document_id": 10233,
+    "source_document_id": 3920,
+    "role_ids": [
+      21,
+      24,
+      57,
+      92,
+      95
+    ],
+    "document_name": "kmeans_update_insert_10233",
+    "source_tenant_count": 101
+  },
+  {
+    "operation": "insert",
+    "document_id": 10234,
+    "source_document_id": 3936,
+    "role_ids": [
+      30,
+      49,
+      83
+    ],
+    "document_name": "kmeans_update_insert_10234",
+    "source_tenant_count": 60
+  },
+  {
+    "operation": "insert",
+    "document_id": 10235,
+    "source_document_id": 3953,
+    "role_ids": [
+      6,
+      20,
+      41,
+      61,
+      65,
+      67,
+      74,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10235",
+    "source_tenant_count": 142
+  },
+  {
+    "operation": "insert",
+    "document_id": 10236,
+    "source_document_id": 3970,
+    "role_ids": [
+      19,
+      29,
+      65,
+      90
+    ],
+    "document_name": "kmeans_update_insert_10236",
+    "source_tenant_count": 81
+  },
+  {
+    "operation": "insert",
+    "document_id": 10237,
+    "source_document_id": 3986,
+    "role_ids": [
+      17,
+      49,
+      69,
+      71,
+      72,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10237",
+    "source_tenant_count": 125
+  },
+  {
+    "operation": "insert",
+    "document_id": 10238,
+    "source_document_id": 4002,
+    "role_ids": [
+      44,
+      45,
+      72
+    ],
+    "document_name": "kmeans_update_insert_10238",
+    "source_tenant_count": 52
+  },
+  {
+    "operation": "insert",
+    "document_id": 10239,
+    "source_document_id": 4019,
+    "role_ids": [
+      11,
+      21,
+      31,
+      50,
+      60
+    ],
+    "document_name": "kmeans_update_insert_10239",
+    "source_tenant_count": 100
+  },
+  {
+    "operation": "insert",
+    "document_id": 10240,
+    "source_document_id": 4035,
+    "role_ids": [
+      43,
+      46,
+      59,
+      79,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10240",
+    "source_tenant_count": 102
+  },
+  {
+    "operation": "insert",
+    "document_id": 10241,
+    "source_document_id": 4051,
+    "role_ids": [
+      25,
+      34,
+      57,
+      82,
+      86
+    ],
+    "document_name": "kmeans_update_insert_10241",
+    "source_tenant_count": 109
+  },
+  {
+    "operation": "insert",
+    "document_id": 10242,
+    "source_document_id": 4068,
+    "role_ids": [
+      8,
+      54,
+      58,
+      75
+    ],
+    "document_name": "kmeans_update_insert_10242",
+    "source_tenant_count": 87
+  },
+  {
+    "operation": "insert",
+    "document_id": 10243,
+    "source_document_id": 4084,
+    "role_ids": [
+      8,
+      39,
+      53,
+      68,
+      80,
+      83,
+      94,
+      100
+    ],
+    "document_name": "kmeans_update_insert_10243",
+    "source_tenant_count": 144
+  },
+  {
+    "operation": "insert",
+    "document_id": 10244,
+    "source_document_id": 4101,
+    "role_ids": [
+      19,
+      29,
+      65,
+      90
+    ],
+    "document_name": "kmeans_update_insert_10244",
+    "source_tenant_count": 81
+  },
+  {
+    "operation": "insert",
+    "document_id": 10245,
+    "source_document_id": 4117,
+    "role_ids": [
+      6,
+      17,
+      26,
+      27,
+      30,
+      38,
+      47,
+      49,
+      56,
+      65,
+      69,
+      71,
+      72,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10245",
+    "source_tenant_count": 267
+  },
+  {
+    "operation": "insert",
+    "document_id": 10246,
+    "source_document_id": 4133,
+    "role_ids": [
+      44,
+      45,
+      72,
+      77,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10246",
+    "source_tenant_count": 88
+  },
+  {
+    "operation": "insert",
+    "document_id": 10247,
+    "source_document_id": 4149,
+    "role_ids": [
+      46,
+      62,
+      91
+    ],
+    "document_name": "kmeans_update_insert_10247",
+    "source_tenant_count": 57
+  },
+  {
+    "operation": "insert",
+    "document_id": 10248,
+    "source_document_id": 4166,
+    "role_ids": [
+      17,
+      49,
+      69,
+      71,
+      72,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10248",
+    "source_tenant_count": 125
+  },
+  {
+    "operation": "insert",
+    "document_id": 10249,
+    "source_document_id": 4182,
+    "role_ids": [
+      8,
+      54,
+      58,
+      75
+    ],
+    "document_name": "kmeans_update_insert_10249",
+    "source_tenant_count": 87
+  },
+  {
+    "operation": "insert",
+    "document_id": 10250,
+    "source_document_id": 4198,
+    "role_ids": [
+      21,
+      24,
+      57,
+      92,
+      95
+    ],
+    "document_name": "kmeans_update_insert_10250",
+    "source_tenant_count": 101
+  },
+  {
+    "operation": "insert",
+    "document_id": 10251,
+    "source_document_id": 4214,
+    "role_ids": [
+      23,
+      30,
+      38,
+      80,
+      81,
+      84,
+      91,
+      98,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10251",
+    "source_tenant_count": 179
+  },
+  {
+    "operation": "insert",
+    "document_id": 10252,
+    "source_document_id": 4230,
+    "role_ids": [
+      8,
+      39,
+      53,
+      68,
+      80,
+      83,
+      94,
+      100
+    ],
+    "document_name": "kmeans_update_insert_10252",
+    "source_tenant_count": 144
+  },
+  {
+    "operation": "insert",
+    "document_id": 10253,
+    "source_document_id": 4247,
+    "role_ids": [
+      6,
+      26,
+      27,
+      30,
+      38,
+      47,
+      49,
+      56,
+      65,
+      83
+    ],
+    "document_name": "kmeans_update_insert_10253",
+    "source_tenant_count": 191
+  },
+  {
+    "operation": "insert",
+    "document_id": 10254,
+    "source_document_id": 4265,
+    "role_ids": [
+      25,
+      34,
+      57,
+      82,
+      86
+    ],
+    "document_name": "kmeans_update_insert_10254",
+    "source_tenant_count": 109
+  },
+  {
+    "operation": "insert",
+    "document_id": 10255,
+    "source_document_id": 4282,
+    "role_ids": [
+      6,
+      34,
+      40,
+      51,
+      73,
+      76,
+      84
+    ],
+    "document_name": "kmeans_update_insert_10255",
+    "source_tenant_count": 165
+  },
+  {
+    "operation": "insert",
+    "document_id": 10256,
+    "source_document_id": 4298,
+    "role_ids": [
+      17,
+      49,
+      69,
+      71,
+      72,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10256",
+    "source_tenant_count": 125
+  },
+  {
+    "operation": "insert",
+    "document_id": 10257,
+    "source_document_id": 4315,
+    "role_ids": [
+      7,
+      18,
+      53,
+      60,
+      61,
+      70,
+      76
+    ],
+    "document_name": "kmeans_update_insert_10257",
+    "source_tenant_count": 131
+  },
+  {
+    "operation": "insert",
+    "document_id": 10258,
+    "source_document_id": 4331,
+    "role_ids": [
+      8,
+      10,
+      12,
+      16,
+      21,
+      23,
+      26,
+      28,
+      45,
+      54,
+      58,
+      75,
+      95
+    ],
+    "document_name": "kmeans_update_insert_10258",
+    "source_tenant_count": 241
+  },
+  {
+    "operation": "insert",
+    "document_id": 10259,
+    "source_document_id": 4347,
+    "role_ids": [
+      6,
+      8,
+      17,
+      26,
+      27,
+      30,
+      38,
+      39,
+      47,
+      49,
+      53,
+      56,
+      65,
+      68,
+      69,
+      71,
+      72,
+      80,
+      83,
+      94,
+      97,
+      100
+    ],
+    "document_name": "kmeans_update_insert_10259",
+    "source_tenant_count": 384
+  },
+  {
+    "operation": "insert",
+    "document_id": 10260,
+    "source_document_id": 4380,
+    "role_ids": [
+      6,
+      26,
+      27,
+      30,
+      38,
+      47,
+      56,
+      65
+    ],
+    "document_name": "kmeans_update_insert_10260",
+    "source_tenant_count": 153
+  },
+  {
+    "operation": "insert",
+    "document_id": 10261,
+    "source_document_id": 4397,
+    "role_ids": [
+      8,
+      39,
+      53,
+      68,
+      80,
+      83,
+      94,
+      100
+    ],
+    "document_name": "kmeans_update_insert_10261",
+    "source_tenant_count": 144
+  },
+  {
+    "operation": "insert",
+    "document_id": 10262,
+    "source_document_id": 4413,
+    "role_ids": [
+      56,
+      64,
+      100
+    ],
+    "document_name": "kmeans_update_insert_10262",
+    "source_tenant_count": 58
+  },
+  {
+    "operation": "insert",
+    "document_id": 10263,
+    "source_document_id": 4429,
+    "role_ids": [
+      7,
+      23,
+      25,
+      30,
+      33,
+      38,
+      46,
+      80,
+      81,
+      84,
+      91,
+      98,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10263",
+    "source_tenant_count": 250
+  },
+  {
+    "operation": "insert",
+    "document_id": 10264,
+    "source_document_id": 4445,
+    "role_ids": [
+      48,
+      89,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10264",
+    "source_tenant_count": 56
+  },
+  {
+    "operation": "insert",
+    "document_id": 10265,
+    "source_document_id": 4461,
+    "role_ids": [
+      6,
+      20,
+      41,
+      61,
+      65,
+      67,
+      74,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10265",
+    "source_tenant_count": 142
+  },
+  {
+    "operation": "insert",
+    "document_id": 10266,
+    "source_document_id": 4478,
+    "role_ids": [
+      8,
+      44,
+      45,
+      54,
+      58,
+      72,
+      75
+    ],
+    "document_name": "kmeans_update_insert_10266",
+    "source_tenant_count": 135
+  },
+  {
+    "operation": "insert",
+    "document_id": 10267,
+    "source_document_id": 4494,
+    "role_ids": [
+      46,
+      62,
+      91
+    ],
+    "document_name": "kmeans_update_insert_10267",
+    "source_tenant_count": 57
+  },
+  {
+    "operation": "insert",
+    "document_id": 10268,
+    "source_document_id": 4510,
+    "role_ids": [
+      23,
+      30,
+      38,
+      80,
+      81,
+      84,
+      91,
+      98,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10268",
+    "source_tenant_count": 179
+  },
+  {
+    "operation": "insert",
+    "document_id": 10269,
+    "source_document_id": 4526,
+    "role_ids": [
+      30,
+      49,
+      83
+    ],
+    "document_name": "kmeans_update_insert_10269",
+    "source_tenant_count": 60
+  },
+  {
+    "operation": "insert",
+    "document_id": 10270,
+    "source_document_id": 4542,
+    "role_ids": [
+      8,
+      39,
+      53,
+      68,
+      80,
+      83,
+      94,
+      100
+    ],
+    "document_name": "kmeans_update_insert_10270",
+    "source_tenant_count": 144
+  },
+  {
+    "operation": "insert",
+    "document_id": 10271,
+    "source_document_id": 4559,
+    "role_ids": [
+      8,
+      17,
+      54,
+      58,
+      75,
+      76,
+      93
+    ],
+    "document_name": "kmeans_update_insert_10271",
+    "source_tenant_count": 153
+  },
+  {
+    "operation": "insert",
+    "document_id": 10272,
+    "source_document_id": 4575,
+    "role_ids": [
+      2,
+      9,
+      17,
+      68,
+      80,
+      88
+    ],
+    "document_name": "kmeans_update_insert_10272",
+    "source_tenant_count": 149
+  },
+  {
+    "operation": "insert",
+    "document_id": 10273,
+    "source_document_id": 4591,
+    "role_ids": [
+      6,
+      34,
+      40,
+      51,
+      73,
+      76,
+      84
+    ],
+    "document_name": "kmeans_update_insert_10273",
+    "source_tenant_count": 165
+  },
+  {
+    "operation": "insert",
+    "document_id": 10274,
+    "source_document_id": 4607,
+    "role_ids": [
+      43,
+      46,
+      59,
+      79,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10274",
+    "source_tenant_count": 102
+  },
+  {
+    "operation": "insert",
+    "document_id": 10275,
+    "source_document_id": 4624,
+    "role_ids": [
+      5,
+      22,
+      34,
+      96
+    ],
+    "document_name": "kmeans_update_insert_10275",
+    "source_tenant_count": 93
+  },
+  {
+    "operation": "insert",
+    "document_id": 10276,
+    "source_document_id": 4640,
+    "role_ids": [
+      10,
+      61,
+      79,
+      87
+    ],
+    "document_name": "kmeans_update_insert_10276",
+    "source_tenant_count": 67
+  },
+  {
+    "operation": "insert",
+    "document_id": 10277,
+    "source_document_id": 4657,
+    "role_ids": [
+      12,
+      16,
+      95
+    ],
+    "document_name": "kmeans_update_insert_10277",
+    "source_tenant_count": 62
+  },
+  {
+    "operation": "insert",
+    "document_id": 10278,
+    "source_document_id": 4673,
+    "role_ids": [
+      17,
+      49,
+      69,
+      71,
+      72,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10278",
+    "source_tenant_count": 125
+  },
+  {
+    "operation": "insert",
+    "document_id": 10279,
+    "source_document_id": 4691,
+    "role_ids": [
+      4,
+      10,
+      46,
+      47,
+      60,
+      62,
+      67,
+      86,
+      91
+    ],
+    "document_name": "kmeans_update_insert_10279",
+    "source_tenant_count": 161
+  },
+  {
+    "operation": "insert",
+    "document_id": 10280,
+    "source_document_id": 4708,
+    "role_ids": [
+      11,
+      21,
+      31,
+      50,
+      60
+    ],
+    "document_name": "kmeans_update_insert_10280",
+    "source_tenant_count": 100
+  },
+  {
+    "operation": "insert",
+    "document_id": 10281,
+    "source_document_id": 4724,
+    "role_ids": [
+      2,
+      9,
+      17,
+      68,
+      80,
+      88
+    ],
+    "document_name": "kmeans_update_insert_10281",
+    "source_tenant_count": 149
+  },
+  {
+    "operation": "insert",
+    "document_id": 10282,
+    "source_document_id": 4740,
+    "role_ids": [
+      6,
+      20,
+      41,
+      61,
+      65,
+      67,
+      74,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10282",
+    "source_tenant_count": 142
+  },
+  {
+    "operation": "insert",
+    "document_id": 10283,
+    "source_document_id": 4758,
+    "role_ids": [
+      46,
+      62,
+      91
+    ],
+    "document_name": "kmeans_update_insert_10283",
+    "source_tenant_count": 57
+  },
+  {
+    "operation": "insert",
+    "document_id": 10284,
+    "source_document_id": 4774,
+    "role_ids": [
+      19,
+      29,
+      65,
+      90
+    ],
+    "document_name": "kmeans_update_insert_10284",
+    "source_tenant_count": 81
+  },
+  {
+    "operation": "insert",
+    "document_id": 10285,
+    "source_document_id": 4790,
+    "role_ids": [
+      7,
+      25,
+      33,
+      46,
+      81
+    ],
+    "document_name": "kmeans_update_insert_10285",
+    "source_tenant_count": 93
+  },
+  {
+    "operation": "insert",
+    "document_id": 10286,
+    "source_document_id": 4806,
+    "role_ids": [
+      2,
+      9,
+      17,
+      68,
+      80,
+      88
+    ],
+    "document_name": "kmeans_update_insert_10286",
+    "source_tenant_count": 149
+  },
+  {
+    "operation": "insert",
+    "document_id": 10287,
+    "source_document_id": 4823,
+    "role_ids": [
+      6,
+      26,
+      27,
+      30,
+      38,
+      47,
+      56,
+      65
+    ],
+    "document_name": "kmeans_update_insert_10287",
+    "source_tenant_count": 153
+  },
+  {
+    "operation": "insert",
+    "document_id": 10288,
+    "source_document_id": 4840,
+    "role_ids": [
+      4,
+      10,
+      47,
+      60,
+      67,
+      86
+    ],
+    "document_name": "kmeans_update_insert_10288",
+    "source_tenant_count": 106
+  },
+  {
+    "operation": "insert",
+    "document_id": 10289,
+    "source_document_id": 4856,
+    "role_ids": [
+      7,
+      18,
+      53,
+      60,
+      61,
+      70,
+      76
+    ],
+    "document_name": "kmeans_update_insert_10289",
+    "source_tenant_count": 131
+  },
+  {
+    "operation": "insert",
+    "document_id": 10290,
+    "source_document_id": 4873,
+    "role_ids": [
+      21,
+      24,
+      57,
+      92,
+      95
+    ],
+    "document_name": "kmeans_update_insert_10290",
+    "source_tenant_count": 101
+  },
+  {
+    "operation": "insert",
+    "document_id": 10291,
+    "source_document_id": 4889,
+    "role_ids": [
+      6,
+      34,
+      40,
+      51,
+      73,
+      76,
+      84
+    ],
+    "document_name": "kmeans_update_insert_10291",
+    "source_tenant_count": 165
+  },
+  {
+    "operation": "insert",
+    "document_id": 10292,
+    "source_document_id": 4905,
+    "role_ids": [
+      48,
+      89,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10292",
+    "source_tenant_count": 56
+  },
+  {
+    "operation": "insert",
+    "document_id": 10293,
+    "source_document_id": 4922,
+    "role_ids": [
+      5,
+      22,
+      34,
+      96
+    ],
+    "document_name": "kmeans_update_insert_10293",
+    "source_tenant_count": 93
+  },
+  {
+    "operation": "insert",
+    "document_id": 10294,
+    "source_document_id": 4938,
+    "role_ids": [
+      46,
+      56,
+      62,
+      64,
+      91,
+      100
+    ],
+    "document_name": "kmeans_update_insert_10294",
+    "source_tenant_count": 112
+  },
+  {
+    "operation": "insert",
+    "document_id": 10295,
+    "source_document_id": 4954,
+    "role_ids": [
+      21,
+      24,
+      57,
+      92,
+      95
+    ],
+    "document_name": "kmeans_update_insert_10295",
+    "source_tenant_count": 101
+  },
+  {
+    "operation": "insert",
+    "document_id": 10296,
+    "source_document_id": 4970,
+    "role_ids": [
+      6,
+      19,
+      26,
+      27,
+      29,
+      30,
+      38,
+      41,
+      44,
+      45,
+      47,
+      55,
+      56,
+      65,
+      72,
+      81,
+      91,
+      96
+    ],
+    "document_name": "kmeans_update_insert_10296",
+    "source_tenant_count": 321
+  },
+  {
+    "operation": "insert",
+    "document_id": 10297,
+    "source_document_id": 5004,
+    "role_ids": [
+      1,
+      7,
+      10,
+      18,
+      21,
+      23,
+      26,
+      28,
+      45,
+      51,
+      53,
+      60,
+      61,
+      63,
+      70,
+      76,
+      78
+    ],
+    "document_name": "kmeans_update_insert_10297",
+    "source_tenant_count": 297
+  },
+  {
+    "operation": "insert",
+    "document_id": 10298,
+    "source_document_id": 5021,
+    "role_ids": [
+      4,
+      10,
+      47,
+      60,
+      67,
+      86
+    ],
+    "document_name": "kmeans_update_insert_10298",
+    "source_tenant_count": 106
+  },
+  {
+    "operation": "insert",
+    "document_id": 10299,
+    "source_document_id": 5037,
+    "role_ids": [
+      23,
+      30,
+      38,
+      80,
+      81,
+      84,
+      91,
+      98,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10299",
+    "source_tenant_count": 179
+  },
+  {
+    "operation": "insert",
+    "document_id": 10300,
+    "source_document_id": 5053,
+    "role_ids": [
+      2,
+      14,
+      75
+    ],
+    "document_name": "kmeans_update_insert_10300",
+    "source_tenant_count": 70
+  },
+  {
+    "operation": "insert",
+    "document_id": 10301,
+    "source_document_id": 5070,
+    "role_ids": [
+      10,
+      21,
+      23,
+      26,
+      28,
+      45
+    ],
+    "document_name": "kmeans_update_insert_10301",
+    "source_tenant_count": 107
+  },
+  {
+    "operation": "insert",
+    "document_id": 10302,
+    "source_document_id": 5086,
+    "role_ids": [
+      17,
+      49,
+      69,
+      71,
+      72,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10302",
+    "source_tenant_count": 125
+  },
+  {
+    "operation": "insert",
+    "document_id": 10303,
+    "source_document_id": 5102,
+    "role_ids": [
+      4,
+      10,
+      47,
+      60,
+      67,
+      86
+    ],
+    "document_name": "kmeans_update_insert_10303",
+    "source_tenant_count": 106
+  },
+  {
+    "operation": "insert",
+    "document_id": 10304,
+    "source_document_id": 5118,
+    "role_ids": [
+      19,
+      29,
+      41,
+      55,
+      81,
+      91,
+      96
+    ],
+    "document_name": "kmeans_update_insert_10304",
+    "source_tenant_count": 141
+  },
+  {
+    "operation": "insert",
+    "document_id": 10305,
+    "source_document_id": 5135,
+    "role_ids": [
+      7,
+      25,
+      33,
+      46,
+      81
+    ],
+    "document_name": "kmeans_update_insert_10305",
+    "source_tenant_count": 93
+  },
+  {
+    "operation": "insert",
+    "document_id": 10306,
+    "source_document_id": 5152,
+    "role_ids": [
+      2,
+      14,
+      75
+    ],
+    "document_name": "kmeans_update_insert_10306",
+    "source_tenant_count": 70
+  },
+  {
+    "operation": "insert",
+    "document_id": 10307,
+    "source_document_id": 5168,
+    "role_ids": [
+      4,
+      10,
+      47,
+      60,
+      67,
+      86
+    ],
+    "document_name": "kmeans_update_insert_10307",
+    "source_tenant_count": 106
+  },
+  {
+    "operation": "insert",
+    "document_id": 10308,
+    "source_document_id": 5185,
+    "role_ids": [
+      13,
+      19,
+      24,
+      31,
+      69,
+      93,
+      98
+    ],
+    "document_name": "kmeans_update_insert_10308",
+    "source_tenant_count": 133
+  },
+  {
+    "operation": "insert",
+    "document_id": 10309,
+    "source_document_id": 5202,
+    "role_ids": [
+      8,
+      54,
+      56,
+      58,
+      64,
+      75,
+      100
+    ],
+    "document_name": "kmeans_update_insert_10309",
+    "source_tenant_count": 141
+  },
+  {
+    "operation": "insert",
+    "document_id": 10310,
+    "source_document_id": 5218,
+    "role_ids": [
+      32,
+      33,
+      50,
+      64,
+      92
+    ],
+    "document_name": "kmeans_update_insert_10310",
+    "source_tenant_count": 106
+  },
+  {
+    "operation": "insert",
+    "document_id": 10311,
+    "source_document_id": 5234,
+    "role_ids": [
+      12,
+      16,
+      95
+    ],
+    "document_name": "kmeans_update_insert_10311",
+    "source_tenant_count": 62
+  },
+  {
+    "operation": "insert",
+    "document_id": 10312,
+    "source_document_id": 5250,
+    "role_ids": [
+      6,
+      34,
+      40,
+      51,
+      73,
+      76,
+      84
+    ],
+    "document_name": "kmeans_update_insert_10312",
+    "source_tenant_count": 165
+  },
+  {
+    "operation": "insert",
+    "document_id": 10313,
+    "source_document_id": 5267,
+    "role_ids": [
+      7,
+      18,
+      53,
+      60,
+      61,
+      70,
+      76
+    ],
+    "document_name": "kmeans_update_insert_10313",
+    "source_tenant_count": 131
+  },
+  {
+    "operation": "insert",
+    "document_id": 10314,
+    "source_document_id": 5284,
+    "role_ids": [
+      44,
+      45,
+      72
+    ],
+    "document_name": "kmeans_update_insert_10314",
+    "source_tenant_count": 52
+  },
+  {
+    "operation": "insert",
+    "document_id": 10315,
+    "source_document_id": 5300,
+    "role_ids": [
+      8,
+      54,
+      58,
+      75
+    ],
+    "document_name": "kmeans_update_insert_10315",
+    "source_tenant_count": 87
+  },
+  {
+    "operation": "insert",
+    "document_id": 10316,
+    "source_document_id": 5316,
+    "role_ids": [
+      18,
+      37,
+      87
+    ],
+    "document_name": "kmeans_update_insert_10316",
+    "source_tenant_count": 69
+  },
+  {
+    "operation": "insert",
+    "document_id": 10317,
+    "source_document_id": 5332,
+    "role_ids": [
+      7,
+      18,
+      53,
+      60,
+      61,
+      70,
+      76
+    ],
+    "document_name": "kmeans_update_insert_10317",
+    "source_tenant_count": 131
+  },
+  {
+    "operation": "insert",
+    "document_id": 10318,
+    "source_document_id": 5349,
+    "role_ids": [
+      4,
+      10,
+      44,
+      45,
+      47,
+      48,
+      60,
+      67,
+      72,
+      86,
+      89,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10318",
+    "source_tenant_count": 208
+  },
+  {
+    "operation": "insert",
+    "document_id": 10319,
+    "source_document_id": 5365,
+    "role_ids": [
+      2,
+      14,
+      75
+    ],
+    "document_name": "kmeans_update_insert_10319",
+    "source_tenant_count": 70
+  },
+  {
+    "operation": "insert",
+    "document_id": 10320,
+    "source_document_id": 5381,
+    "role_ids": [
+      21,
+      24,
+      57,
+      92,
+      95
+    ],
+    "document_name": "kmeans_update_insert_10320",
+    "source_tenant_count": 101
+  },
+  {
+    "operation": "insert",
+    "document_id": 10321,
+    "source_document_id": 5398,
+    "role_ids": [
+      17,
+      76,
+      93
+    ],
+    "document_name": "kmeans_update_insert_10321",
+    "source_tenant_count": 72
+  },
+  {
+    "operation": "insert",
+    "document_id": 10322,
+    "source_document_id": 5414,
+    "role_ids": [
+      6,
+      20,
+      41,
+      61,
+      65,
+      67,
+      74,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10322",
+    "source_tenant_count": 142
+  },
+  {
+    "operation": "insert",
+    "document_id": 10323,
+    "source_document_id": 5431,
+    "role_ids": [
+      30,
+      44,
+      45,
+      49,
+      72,
+      83
+    ],
+    "document_name": "kmeans_update_insert_10323",
+    "source_tenant_count": 111
+  },
+  {
+    "operation": "insert",
+    "document_id": 10324,
+    "source_document_id": 5447,
+    "role_ids": [
+      6,
+      26,
+      27,
+      30,
+      38,
+      47,
+      56,
+      65
+    ],
+    "document_name": "kmeans_update_insert_10324",
+    "source_tenant_count": 153
+  },
+  {
+    "operation": "insert",
+    "document_id": 10325,
+    "source_document_id": 5463,
+    "role_ids": [
+      18,
+      37,
+      87
+    ],
+    "document_name": "kmeans_update_insert_10325",
+    "source_tenant_count": 69
+  },
+  {
+    "operation": "insert",
+    "document_id": 10326,
+    "source_document_id": 5479,
+    "role_ids": [
+      17,
+      49,
+      69,
+      71,
+      72,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10326",
+    "source_tenant_count": 125
+  },
+  {
+    "operation": "insert",
+    "document_id": 10327,
+    "source_document_id": 5496,
+    "role_ids": [
+      56,
+      64,
+      100
+    ],
+    "document_name": "kmeans_update_insert_10327",
+    "source_tenant_count": 58
+  },
+  {
+    "operation": "insert",
+    "document_id": 10328,
+    "source_document_id": 5512,
+    "role_ids": [
+      44,
+      45,
+      72
+    ],
+    "document_name": "kmeans_update_insert_10328",
+    "source_tenant_count": 52
+  },
+  {
+    "operation": "insert",
+    "document_id": 10329,
+    "source_document_id": 5528,
+    "role_ids": [
+      12,
+      16,
+      95
+    ],
+    "document_name": "kmeans_update_insert_10329",
+    "source_tenant_count": 62
+  },
+  {
+    "operation": "insert",
+    "document_id": 10330,
+    "source_document_id": 5544,
+    "role_ids": [
+      19,
+      29,
+      41,
+      55,
+      81,
+      91,
+      96
+    ],
+    "document_name": "kmeans_update_insert_10330",
+    "source_tenant_count": 141
+  },
+  {
+    "operation": "insert",
+    "document_id": 10331,
+    "source_document_id": 5561,
+    "role_ids": [
+      9,
+      15,
+      18,
+      53,
+      63,
+      85,
+      89
+    ],
+    "document_name": "kmeans_update_insert_10331",
+    "source_tenant_count": 136
+  },
+  {
+    "operation": "insert",
+    "document_id": 10332,
+    "source_document_id": 5578,
+    "role_ids": [
+      25,
+      34,
+      57,
+      82,
+      86
+    ],
+    "document_name": "kmeans_update_insert_10332",
+    "source_tenant_count": 109
+  },
+  {
+    "operation": "insert",
+    "document_id": 10333,
+    "source_document_id": 5594,
+    "role_ids": [
+      6,
+      34,
+      40,
+      51,
+      73,
+      76,
+      84
+    ],
+    "document_name": "kmeans_update_insert_10333",
+    "source_tenant_count": 165
+  },
+  {
+    "operation": "insert",
+    "document_id": 10334,
+    "source_document_id": 5631,
+    "role_ids": [
+      32,
+      33,
+      50,
+      64,
+      92
+    ],
+    "document_name": "kmeans_update_insert_10334",
+    "source_tenant_count": 106
+  },
+  {
+    "operation": "insert",
+    "document_id": 10335,
+    "source_document_id": 5647,
+    "role_ids": [
+      19,
+      29,
+      41,
+      55,
+      56,
+      64,
+      81,
+      91,
+      96,
+      100
+    ],
+    "document_name": "kmeans_update_insert_10335",
+    "source_tenant_count": 195
+  },
+  {
+    "operation": "insert",
+    "document_id": 10336,
+    "source_document_id": 5663,
+    "role_ids": [
+      48,
+      89,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10336",
+    "source_tenant_count": 56
+  },
+  {
+    "operation": "insert",
+    "document_id": 10337,
+    "source_document_id": 5679,
+    "role_ids": [
+      17,
+      49,
+      69,
+      71,
+      72,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10337",
+    "source_tenant_count": 125
+  },
+  {
+    "operation": "insert",
+    "document_id": 10338,
+    "source_document_id": 5696,
+    "role_ids": [
+      2,
+      14,
+      75
+    ],
+    "document_name": "kmeans_update_insert_10338",
+    "source_tenant_count": 70
+  },
+  {
+    "operation": "insert",
+    "document_id": 10339,
+    "source_document_id": 5712,
+    "role_ids": [
+      56,
+      64,
+      100
+    ],
+    "document_name": "kmeans_update_insert_10339",
+    "source_tenant_count": 58
+  },
+  {
+    "operation": "insert",
+    "document_id": 10340,
+    "source_document_id": 5728,
+    "role_ids": [
+      19,
+      29,
+      65,
+      90
+    ],
+    "document_name": "kmeans_update_insert_10340",
+    "source_tenant_count": 81
+  },
+  {
+    "operation": "insert",
+    "document_id": 10341,
+    "source_document_id": 5744,
+    "role_ids": [
+      6,
+      34,
+      40,
+      51,
+      73,
+      76,
+      84
+    ],
+    "document_name": "kmeans_update_insert_10341",
+    "source_tenant_count": 165
+  },
+  {
+    "operation": "insert",
+    "document_id": 10342,
+    "source_document_id": 5760,
+    "role_ids": [
+      56,
+      64,
+      100
+    ],
+    "document_name": "kmeans_update_insert_10342",
+    "source_tenant_count": 58
+  },
+  {
+    "operation": "insert",
+    "document_id": 10343,
+    "source_document_id": 5778,
+    "role_ids": [
+      10,
+      21,
+      23,
+      26,
+      28,
+      45
+    ],
+    "document_name": "kmeans_update_insert_10343",
+    "source_tenant_count": 107
+  },
+  {
+    "operation": "insert",
+    "document_id": 10344,
+    "source_document_id": 5795,
+    "role_ids": [
+      17,
+      19,
+      29,
+      41,
+      55,
+      76,
+      81,
+      91,
+      93,
+      96
+    ],
+    "document_name": "kmeans_update_insert_10344",
+    "source_tenant_count": 208
+  },
+  {
+    "operation": "insert",
+    "document_id": 10345,
+    "source_document_id": 5811,
+    "role_ids": [
+      18,
+      37,
+      87
+    ],
+    "document_name": "kmeans_update_insert_10345",
+    "source_tenant_count": 69
+  },
+  {
+    "operation": "insert",
+    "document_id": 10346,
+    "source_document_id": 5827,
+    "role_ids": [
+      10,
+      21,
+      23,
+      26,
+      28,
+      45
+    ],
+    "document_name": "kmeans_update_insert_10346",
+    "source_tenant_count": 107
+  },
+  {
+    "operation": "insert",
+    "document_id": 10347,
+    "source_document_id": 5843,
+    "role_ids": [
+      7,
+      19,
+      25,
+      29,
+      33,
+      41,
+      46,
+      55,
+      81,
+      91,
+      96
+    ],
+    "document_name": "kmeans_update_insert_10347",
+    "source_tenant_count": 211
+  },
+  {
+    "operation": "insert",
+    "document_id": 10348,
+    "source_document_id": 5860,
+    "role_ids": [
+      28,
+      36,
+      38,
+      54,
+      68,
+      70,
+      89
+    ],
+    "document_name": "kmeans_update_insert_10348",
+    "source_tenant_count": 128
+  },
+  {
+    "operation": "insert",
+    "document_id": 10349,
+    "source_document_id": 5876,
+    "role_ids": [
+      6,
+      17,
+      26,
+      27,
+      30,
+      38,
+      47,
+      56,
+      65,
+      76,
+      93
+    ],
+    "document_name": "kmeans_update_insert_10349",
+    "source_tenant_count": 215
+  },
+  {
+    "operation": "insert",
+    "document_id": 10350,
+    "source_document_id": 5892,
+    "role_ids": [
+      7,
+      25,
+      33,
+      46,
+      81
+    ],
+    "document_name": "kmeans_update_insert_10350",
+    "source_tenant_count": 93
+  },
+  {
+    "operation": "insert",
+    "document_id": 10351,
+    "source_document_id": 5908,
+    "role_ids": [
+      19,
+      29,
+      65,
+      90
+    ],
+    "document_name": "kmeans_update_insert_10351",
+    "source_tenant_count": 81
+  },
+  {
+    "operation": "insert",
+    "document_id": 10352,
+    "source_document_id": 5925,
+    "role_ids": [
+      11,
+      21,
+      31,
+      50,
+      60
+    ],
+    "document_name": "kmeans_update_insert_10352",
+    "source_tenant_count": 100
+  },
+  {
+    "operation": "insert",
+    "document_id": 10353,
+    "source_document_id": 5941,
+    "role_ids": [
+      4,
+      10,
+      43,
+      46,
+      47,
+      59,
+      60,
+      67,
+      79,
+      86,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10353",
+    "source_tenant_count": 201
+  },
+  {
+    "operation": "insert",
+    "document_id": 10354,
+    "source_document_id": 5957,
+    "role_ids": [
+      21,
+      24,
+      57,
+      92,
+      95
+    ],
+    "document_name": "kmeans_update_insert_10354",
+    "source_tenant_count": 101
+  },
+  {
+    "operation": "insert",
+    "document_id": 10355,
+    "source_document_id": 5974,
+    "role_ids": [
+      43,
+      46,
+      59,
+      79,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10355",
+    "source_tenant_count": 102
+  },
+  {
+    "operation": "insert",
+    "document_id": 10356,
+    "source_document_id": 5991,
+    "role_ids": [
+      19,
+      29,
+      65,
+      90
+    ],
+    "document_name": "kmeans_update_insert_10356",
+    "source_tenant_count": 81
+  },
+  {
+    "operation": "insert",
+    "document_id": 10357,
+    "source_document_id": 6009,
+    "role_ids": [
+      4,
+      10,
+      47,
+      60,
+      67,
+      77,
+      86,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10357",
+    "source_tenant_count": 142
+  },
+  {
+    "operation": "insert",
+    "document_id": 10358,
+    "source_document_id": 6025,
+    "role_ids": [
+      6,
+      20,
+      41,
+      61,
+      65,
+      67,
+      74,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10358",
+    "source_tenant_count": 142
+  },
+  {
+    "operation": "insert",
+    "document_id": 10359,
+    "source_document_id": 6042,
+    "role_ids": [
+      5,
+      22,
+      34,
+      96
+    ],
+    "document_name": "kmeans_update_insert_10359",
+    "source_tenant_count": 93
+  },
+  {
+    "operation": "insert",
+    "document_id": 10360,
+    "source_document_id": 6058,
+    "role_ids": [
+      20,
+      24,
+      29,
+      42,
+      49,
+      59,
+      66,
+      73,
+      94
+    ],
+    "document_name": "kmeans_update_insert_10360",
+    "source_tenant_count": 176
+  },
+  {
+    "operation": "insert",
+    "document_id": 10361,
+    "source_document_id": 6074,
+    "role_ids": [
+      17,
+      76,
+      93
+    ],
+    "document_name": "kmeans_update_insert_10361",
+    "source_tenant_count": 72
+  },
+  {
+    "operation": "insert",
+    "document_id": 10362,
+    "source_document_id": 6090,
+    "role_ids": [
+      28,
+      36,
+      38,
+      54,
+      68,
+      70,
+      89
+    ],
+    "document_name": "kmeans_update_insert_10362",
+    "source_tenant_count": 128
+  },
+  {
+    "operation": "insert",
+    "document_id": 10363,
+    "source_document_id": 6107,
+    "role_ids": [
+      30,
+      49,
+      83
+    ],
+    "document_name": "kmeans_update_insert_10363",
+    "source_tenant_count": 60
+  },
+  {
+    "operation": "insert",
+    "document_id": 10364,
+    "source_document_id": 6123,
+    "role_ids": [
+      8,
+      54,
+      56,
+      58,
+      64,
+      75,
+      100
+    ],
+    "document_name": "kmeans_update_insert_10364",
+    "source_tenant_count": 141
+  },
+  {
+    "operation": "insert",
+    "document_id": 10365,
+    "source_document_id": 6141,
+    "role_ids": [
+      2,
+      3,
+      9,
+      43,
+      45,
+      47,
+      57,
+      66,
+      75,
+      82,
+      90,
+      96
+    ],
+    "document_name": "kmeans_update_insert_10365",
+    "source_tenant_count": 237
+  },
+  {
+    "operation": "insert",
+    "document_id": 10366,
+    "source_document_id": 6157,
+    "role_ids": [
+      6,
+      26,
+      27,
+      30,
+      38,
+      47,
+      56,
+      65
+    ],
+    "document_name": "kmeans_update_insert_10366",
+    "source_tenant_count": 153
+  },
+  {
+    "operation": "insert",
+    "document_id": 10367,
+    "source_document_id": 6175,
+    "role_ids": [
+      11,
+      21,
+      31,
+      50,
+      60
+    ],
+    "document_name": "kmeans_update_insert_10367",
+    "source_tenant_count": 100
+  },
+  {
+    "operation": "insert",
+    "document_id": 10368,
+    "source_document_id": 6191,
+    "role_ids": [
+      46,
+      62,
+      91
+    ],
+    "document_name": "kmeans_update_insert_10368",
+    "source_tenant_count": 57
+  },
+  {
+    "operation": "insert",
+    "document_id": 10369,
+    "source_document_id": 6207,
+    "role_ids": [
+      1,
+      35,
+      39,
+      63
+    ],
+    "document_name": "kmeans_update_insert_10369",
+    "source_tenant_count": 64
+  },
+  {
+    "operation": "insert",
+    "document_id": 10370,
+    "source_document_id": 6223,
+    "role_ids": [
+      19,
+      29,
+      41,
+      55,
+      81,
+      91,
+      96
+    ],
+    "document_name": "kmeans_update_insert_10370",
+    "source_tenant_count": 141
+  },
+  {
+    "operation": "insert",
+    "document_id": 10371,
+    "source_document_id": 6257,
+    "role_ids": [
+      7,
+      25,
+      33,
+      46,
+      81
+    ],
+    "document_name": "kmeans_update_insert_10371",
+    "source_tenant_count": 93
+  },
+  {
+    "operation": "insert",
+    "document_id": 10372,
+    "source_document_id": 6273,
+    "role_ids": [
+      77,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10372",
+    "source_tenant_count": 36
+  },
+  {
+    "operation": "insert",
+    "document_id": 10373,
+    "source_document_id": 6290,
+    "role_ids": [
+      17,
+      76,
+      93
+    ],
+    "document_name": "kmeans_update_insert_10373",
+    "source_tenant_count": 72
+  },
+  {
+    "operation": "insert",
+    "document_id": 10374,
+    "source_document_id": 6307,
+    "role_ids": [
+      10,
+      61,
+      79,
+      87
+    ],
+    "document_name": "kmeans_update_insert_10374",
+    "source_tenant_count": 67
+  },
+  {
+    "operation": "insert",
+    "document_id": 10375,
+    "source_document_id": 6324,
+    "role_ids": [
+      7,
+      25,
+      33,
+      46,
+      81
+    ],
+    "document_name": "kmeans_update_insert_10375",
+    "source_tenant_count": 93
+  },
+  {
+    "operation": "insert",
+    "document_id": 10376,
+    "source_document_id": 6340,
+    "role_ids": [
+      20,
+      24,
+      29,
+      42,
+      49,
+      59,
+      66,
+      73,
+      94
+    ],
+    "document_name": "kmeans_update_insert_10376",
+    "source_tenant_count": 176
+  },
+  {
+    "operation": "insert",
+    "document_id": 10377,
+    "source_document_id": 6357,
+    "role_ids": [
+      18,
+      37,
+      87
+    ],
+    "document_name": "kmeans_update_insert_10377",
+    "source_tenant_count": 69
+  },
+  {
+    "operation": "insert",
+    "document_id": 10378,
+    "source_document_id": 6374,
+    "role_ids": [
+      43,
+      46,
+      59,
+      79,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10378",
+    "source_tenant_count": 102
+  },
+  {
+    "operation": "insert",
+    "document_id": 10379,
+    "source_document_id": 6391,
+    "role_ids": [
+      16,
+      22,
+      28,
+      31,
+      33,
+      41,
+      52,
+      55,
+      71,
+      85,
+      93,
+      95
+    ],
+    "document_name": "kmeans_update_insert_10379",
+    "source_tenant_count": 218
+  },
+  {
+    "operation": "insert",
+    "document_id": 10380,
+    "source_document_id": 6408,
+    "role_ids": [
+      77,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10380",
+    "source_tenant_count": 36
+  },
+  {
+    "operation": "insert",
+    "document_id": 10381,
+    "source_document_id": 6424,
+    "role_ids": [
+      6,
+      34,
+      40,
+      51,
+      73,
+      76,
+      84
+    ],
+    "document_name": "kmeans_update_insert_10381",
+    "source_tenant_count": 165
+  },
+  {
+    "operation": "insert",
+    "document_id": 10382,
+    "source_document_id": 6440,
+    "role_ids": [
+      28,
+      36,
+      38,
+      54,
+      68,
+      70,
+      89
+    ],
+    "document_name": "kmeans_update_insert_10382",
+    "source_tenant_count": 128
+  },
+  {
+    "operation": "insert",
+    "document_id": 10383,
+    "source_document_id": 6457,
+    "role_ids": [
+      46,
+      62,
+      91
+    ],
+    "document_name": "kmeans_update_insert_10383",
+    "source_tenant_count": 57
+  },
+  {
+    "operation": "insert",
+    "document_id": 10384,
+    "source_document_id": 6473,
+    "role_ids": [
+      4,
+      10,
+      47,
+      60,
+      67,
+      86
+    ],
+    "document_name": "kmeans_update_insert_10384",
+    "source_tenant_count": 106
+  },
+  {
+    "operation": "insert",
+    "document_id": 10385,
+    "source_document_id": 6489,
+    "role_ids": [
+      2,
+      6,
+      14,
+      26,
+      27,
+      30,
+      38,
+      47,
+      56,
+      65,
+      75
+    ],
+    "document_name": "kmeans_update_insert_10385",
+    "source_tenant_count": 219
+  },
+  {
+    "operation": "insert",
+    "document_id": 10386,
+    "source_document_id": 6506,
+    "role_ids": [
+      19,
+      29,
+      65,
+      90
+    ],
+    "document_name": "kmeans_update_insert_10386",
+    "source_tenant_count": 81
+  },
+  {
+    "operation": "insert",
+    "document_id": 10387,
+    "source_document_id": 6523,
+    "role_ids": [
+      5,
+      22,
+      34,
+      96
+    ],
+    "document_name": "kmeans_update_insert_10387",
+    "source_tenant_count": 93
+  },
+  {
+    "operation": "insert",
+    "document_id": 10388,
+    "source_document_id": 6539,
+    "role_ids": [
+      6,
+      17,
+      26,
+      27,
+      30,
+      38,
+      44,
+      45,
+      47,
+      49,
+      56,
+      65,
+      69,
+      71,
+      72,
+      77,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10388",
+    "source_tenant_count": 305
+  },
+  {
+    "operation": "insert",
+    "document_id": 10389,
+    "source_document_id": 6555,
+    "role_ids": [
+      4,
+      10,
+      47,
+      60,
+      67,
+      86
+    ],
+    "document_name": "kmeans_update_insert_10389",
+    "source_tenant_count": 106
+  },
+  {
+    "operation": "insert",
+    "document_id": 10390,
+    "source_document_id": 6571,
+    "role_ids": [
+      13,
+      19,
+      24,
+      31,
+      69,
+      93,
+      98
+    ],
+    "document_name": "kmeans_update_insert_10390",
+    "source_tenant_count": 133
+  },
+  {
+    "operation": "insert",
+    "document_id": 10391,
+    "source_document_id": 6587,
+    "role_ids": [
+      2,
+      3,
+      9,
+      43,
+      45,
+      47,
+      57,
+      66,
+      75,
+      82,
+      90,
+      96
+    ],
+    "document_name": "kmeans_update_insert_10391",
+    "source_tenant_count": 237
+  },
+  {
+    "operation": "insert",
+    "document_id": 10392,
+    "source_document_id": 6604,
+    "role_ids": [
+      2,
+      14,
+      75
+    ],
+    "document_name": "kmeans_update_insert_10392",
+    "source_tenant_count": 70
+  },
+  {
+    "operation": "insert",
+    "document_id": 10393,
+    "source_document_id": 6620,
+    "role_ids": [
+      1,
+      35,
+      39,
+      63
+    ],
+    "document_name": "kmeans_update_insert_10393",
+    "source_tenant_count": 64
+  },
+  {
+    "operation": "insert",
+    "document_id": 10394,
+    "source_document_id": 6636,
+    "role_ids": [
+      11,
+      21,
+      31,
+      50,
+      60
+    ],
+    "document_name": "kmeans_update_insert_10394",
+    "source_tenant_count": 100
+  },
+  {
+    "operation": "insert",
+    "document_id": 10395,
+    "source_document_id": 6653,
+    "role_ids": [
+      8,
+      39,
+      53,
+      68,
+      80,
+      83,
+      94,
+      100
+    ],
+    "document_name": "kmeans_update_insert_10395",
+    "source_tenant_count": 144
+  },
+  {
+    "operation": "insert",
+    "document_id": 10396,
+    "source_document_id": 6670,
+    "role_ids": [
+      7,
+      18,
+      53,
+      60,
+      61,
+      70,
+      76
+    ],
+    "document_name": "kmeans_update_insert_10396",
+    "source_tenant_count": 131
+  },
+  {
+    "operation": "insert",
+    "document_id": 10397,
+    "source_document_id": 6686,
+    "role_ids": [
+      12,
+      16,
+      95
+    ],
+    "document_name": "kmeans_update_insert_10397",
+    "source_tenant_count": 62
+  },
+  {
+    "operation": "insert",
+    "document_id": 10398,
+    "source_document_id": 6702,
+    "role_ids": [
+      2,
+      3,
+      9,
+      43,
+      45,
+      47,
+      57,
+      66,
+      75,
+      82,
+      90,
+      96
+    ],
+    "document_name": "kmeans_update_insert_10398",
+    "source_tenant_count": 237
+  },
+  {
+    "operation": "insert",
+    "document_id": 10399,
+    "source_document_id": 6720,
+    "role_ids": [
+      44,
+      45,
+      72
+    ],
+    "document_name": "kmeans_update_insert_10399",
+    "source_tenant_count": 52
+  },
+  {
+    "operation": "insert",
+    "document_id": 10400,
+    "source_document_id": 6736,
+    "role_ids": [
+      1,
+      51,
+      63,
+      78
+    ],
+    "document_name": "kmeans_update_insert_10400",
+    "source_tenant_count": 84
+  },
+  {
+    "operation": "insert",
+    "document_id": 10401,
+    "source_document_id": 6752,
+    "role_ids": [
+      19,
+      29,
+      41,
+      55,
+      81,
+      91,
+      96
+    ],
+    "document_name": "kmeans_update_insert_10401",
+    "source_tenant_count": 141
+  },
+  {
+    "operation": "insert",
+    "document_id": 10402,
+    "source_document_id": 6769,
+    "role_ids": [
+      19,
+      29,
+      41,
+      55,
+      81,
+      91,
+      96
+    ],
+    "document_name": "kmeans_update_insert_10402",
+    "source_tenant_count": 141
+  },
+  {
+    "operation": "insert",
+    "document_id": 10403,
+    "source_document_id": 6786,
+    "role_ids": [
+      11,
+      21,
+      31,
+      50,
+      60
+    ],
+    "document_name": "kmeans_update_insert_10403",
+    "source_tenant_count": 100
+  },
+  {
+    "operation": "insert",
+    "document_id": 10404,
+    "source_document_id": 6802,
+    "role_ids": [
+      25,
+      34,
+      57,
+      82,
+      86
+    ],
+    "document_name": "kmeans_update_insert_10404",
+    "source_tenant_count": 109
+  },
+  {
+    "operation": "insert",
+    "document_id": 10405,
+    "source_document_id": 6818,
+    "role_ids": [
+      8,
+      54,
+      58,
+      75
+    ],
+    "document_name": "kmeans_update_insert_10405",
+    "source_tenant_count": 87
+  },
+  {
+    "operation": "insert",
+    "document_id": 10406,
+    "source_document_id": 6834,
+    "role_ids": [
+      28,
+      36,
+      38,
+      54,
+      68,
+      70,
+      89
+    ],
+    "document_name": "kmeans_update_insert_10406",
+    "source_tenant_count": 128
+  },
+  {
+    "operation": "insert",
+    "document_id": 10407,
+    "source_document_id": 6852,
+    "role_ids": [
+      2,
+      7,
+      9,
+      10,
+      17,
+      25,
+      33,
+      46,
+      61,
+      68,
+      79,
+      80,
+      81,
+      87,
+      88
+    ],
+    "document_name": "kmeans_update_insert_10407",
+    "source_tenant_count": 285
+  },
+  {
+    "operation": "insert",
+    "document_id": 10408,
+    "source_document_id": 6885,
+    "role_ids": [
+      11,
+      21,
+      31,
+      50,
+      60
+    ],
+    "document_name": "kmeans_update_insert_10408",
+    "source_tenant_count": 100
+  },
+  {
+    "operation": "insert",
+    "document_id": 10409,
+    "source_document_id": 6901,
+    "role_ids": [
+      8,
+      39,
+      53,
+      68,
+      80,
+      83,
+      94,
+      100
+    ],
+    "document_name": "kmeans_update_insert_10409",
+    "source_tenant_count": 144
+  },
+  {
+    "operation": "insert",
+    "document_id": 10410,
+    "source_document_id": 6918,
+    "role_ids": [
+      2,
+      14,
+      75
+    ],
+    "document_name": "kmeans_update_insert_10410",
+    "source_tenant_count": 70
+  },
+  {
+    "operation": "insert",
+    "document_id": 10411,
+    "source_document_id": 6934,
+    "role_ids": [
+      2,
+      3,
+      9,
+      43,
+      45,
+      47,
+      48,
+      57,
+      66,
+      75,
+      82,
+      89,
+      90,
+      96,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10411",
+    "source_tenant_count": 283
+  },
+  {
+    "operation": "insert",
+    "document_id": 10412,
+    "source_document_id": 6950,
+    "role_ids": [
+      44,
+      45,
+      72
+    ],
+    "document_name": "kmeans_update_insert_10412",
+    "source_tenant_count": 52
+  },
+  {
+    "operation": "insert",
+    "document_id": 10413,
+    "source_document_id": 6967,
+    "role_ids": [
+      8,
+      39,
+      53,
+      68,
+      80,
+      83,
+      94,
+      100
+    ],
+    "document_name": "kmeans_update_insert_10413",
+    "source_tenant_count": 144
+  },
+  {
+    "operation": "insert",
+    "document_id": 10414,
+    "source_document_id": 6983,
+    "role_ids": [
+      7,
+      25,
+      33,
+      46,
+      81
+    ],
+    "document_name": "kmeans_update_insert_10414",
+    "source_tenant_count": 93
+  },
+  {
+    "operation": "insert",
+    "document_id": 10415,
+    "source_document_id": 7000,
+    "role_ids": [
+      1,
+      51,
+      63,
+      78
+    ],
+    "document_name": "kmeans_update_insert_10415",
+    "source_tenant_count": 84
+  },
+  {
+    "operation": "insert",
+    "document_id": 10416,
+    "source_document_id": 7016,
+    "role_ids": [
+      18,
+      37,
+      87
+    ],
+    "document_name": "kmeans_update_insert_10416",
+    "source_tenant_count": 69
+  },
+  {
+    "operation": "insert",
+    "document_id": 10417,
+    "source_document_id": 7032,
+    "role_ids": [
+      2,
+      9,
+      17,
+      68,
+      80,
+      88
+    ],
+    "document_name": "kmeans_update_insert_10417",
+    "source_tenant_count": 149
+  },
+  {
+    "operation": "insert",
+    "document_id": 10418,
+    "source_document_id": 7049,
+    "role_ids": [
+      19,
+      29,
+      41,
+      55,
+      81,
+      91,
+      96
+    ],
+    "document_name": "kmeans_update_insert_10418",
+    "source_tenant_count": 141
+  },
+  {
+    "operation": "insert",
+    "document_id": 10419,
+    "source_document_id": 7065,
+    "role_ids": [
+      20,
+      24,
+      29,
+      42,
+      49,
+      59,
+      66,
+      73,
+      94
+    ],
+    "document_name": "kmeans_update_insert_10419",
+    "source_tenant_count": 176
+  },
+  {
+    "operation": "insert",
+    "document_id": 10420,
+    "source_document_id": 7081,
+    "role_ids": [
+      6,
+      34,
+      40,
+      51,
+      73,
+      76,
+      84
+    ],
+    "document_name": "kmeans_update_insert_10420",
+    "source_tenant_count": 165
+  },
+  {
+    "operation": "insert",
+    "document_id": 10421,
+    "source_document_id": 7098,
+    "role_ids": [
+      77,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10421",
+    "source_tenant_count": 36
+  },
+  {
+    "operation": "insert",
+    "document_id": 10422,
+    "source_document_id": 7114,
+    "role_ids": [
+      2,
+      14,
+      75
+    ],
+    "document_name": "kmeans_update_insert_10422",
+    "source_tenant_count": 70
+  },
+  {
+    "operation": "insert",
+    "document_id": 10423,
+    "source_document_id": 7130,
+    "role_ids": [
+      17,
+      49,
+      69,
+      71,
+      72,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10423",
+    "source_tenant_count": 125
+  },
+  {
+    "operation": "insert",
+    "document_id": 10424,
+    "source_document_id": 7146,
+    "role_ids": [
+      10,
+      21,
+      23,
+      26,
+      28,
+      45
+    ],
+    "document_name": "kmeans_update_insert_10424",
+    "source_tenant_count": 107
+  },
+  {
+    "operation": "insert",
+    "document_id": 10425,
+    "source_document_id": 7162,
+    "role_ids": [
+      6,
+      20,
+      41,
+      61,
+      65,
+      67,
+      74,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10425",
+    "source_tenant_count": 142
+  },
+  {
+    "operation": "insert",
+    "document_id": 10426,
+    "source_document_id": 7178,
+    "role_ids": [
+      2,
+      14,
+      75
+    ],
+    "document_name": "kmeans_update_insert_10426",
+    "source_tenant_count": 70
+  },
+  {
+    "operation": "insert",
+    "document_id": 10427,
+    "source_document_id": 7194,
+    "role_ids": [
+      7,
+      25,
+      33,
+      46,
+      56,
+      64,
+      81,
+      100
+    ],
+    "document_name": "kmeans_update_insert_10427",
+    "source_tenant_count": 148
+  },
+  {
+    "operation": "insert",
+    "document_id": 10428,
+    "source_document_id": 7210,
+    "role_ids": [
+      77,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10428",
+    "source_tenant_count": 36
+  },
+  {
+    "operation": "insert",
+    "document_id": 10429,
+    "source_document_id": 7226,
+    "role_ids": [
+      17,
+      49,
+      69,
+      71,
+      72,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10429",
+    "source_tenant_count": 125
+  },
+  {
+    "operation": "insert",
+    "document_id": 10430,
+    "source_document_id": 7242,
+    "role_ids": [
+      1,
+      35,
+      39,
+      63
+    ],
+    "document_name": "kmeans_update_insert_10430",
+    "source_tenant_count": 64
+  },
+  {
+    "operation": "insert",
+    "document_id": 10431,
+    "source_document_id": 7258,
+    "role_ids": [
+      19,
+      29,
+      41,
+      55,
+      81,
+      91,
+      96
+    ],
+    "document_name": "kmeans_update_insert_10431",
+    "source_tenant_count": 141
+  },
+  {
+    "operation": "insert",
+    "document_id": 10432,
+    "source_document_id": 7274,
+    "role_ids": [
+      9,
+      15,
+      18,
+      53,
+      63,
+      85,
+      89
+    ],
+    "document_name": "kmeans_update_insert_10432",
+    "source_tenant_count": 136
+  },
+  {
+    "operation": "insert",
+    "document_id": 10433,
+    "source_document_id": 7290,
+    "role_ids": [
+      1,
+      35,
+      39,
+      63
+    ],
+    "document_name": "kmeans_update_insert_10433",
+    "source_tenant_count": 64
+  },
+  {
+    "operation": "insert",
+    "document_id": 10434,
+    "source_document_id": 7306,
+    "role_ids": [
+      6,
+      20,
+      26,
+      27,
+      30,
+      38,
+      41,
+      47,
+      49,
+      56,
+      61,
+      65,
+      67,
+      74,
+      83,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10434",
+    "source_tenant_count": 283
+  },
+  {
+    "operation": "insert",
+    "document_id": 10435,
+    "source_document_id": 7322,
+    "role_ids": [
+      13,
+      19,
+      24,
+      31,
+      69,
+      93,
+      98
+    ],
+    "document_name": "kmeans_update_insert_10435",
+    "source_tenant_count": 133
+  },
+  {
+    "operation": "insert",
+    "document_id": 10436,
+    "source_document_id": 7338,
+    "role_ids": [
+      19,
+      29,
+      65,
+      90
+    ],
+    "document_name": "kmeans_update_insert_10436",
+    "source_tenant_count": 81
+  },
+  {
+    "operation": "insert",
+    "document_id": 10437,
+    "source_document_id": 7355,
+    "role_ids": [
+      10,
+      61,
+      79,
+      87
+    ],
+    "document_name": "kmeans_update_insert_10437",
+    "source_tenant_count": 67
+  },
+  {
+    "operation": "insert",
+    "document_id": 10438,
+    "source_document_id": 7373,
+    "role_ids": [
+      30,
+      49,
+      83
+    ],
+    "document_name": "kmeans_update_insert_10438",
+    "source_tenant_count": 60
+  },
+  {
+    "operation": "insert",
+    "document_id": 10439,
+    "source_document_id": 7391,
+    "role_ids": [
+      7,
+      25,
+      33,
+      46,
+      81
+    ],
+    "document_name": "kmeans_update_insert_10439",
+    "source_tenant_count": 93
+  },
+  {
+    "operation": "insert",
+    "document_id": 10440,
+    "source_document_id": 7407,
+    "role_ids": [
+      1,
+      35,
+      39,
+      63
+    ],
+    "document_name": "kmeans_update_insert_10440",
+    "source_tenant_count": 64
+  },
+  {
+    "operation": "insert",
+    "document_id": 10441,
+    "source_document_id": 7423,
+    "role_ids": [
+      11,
+      21,
+      31,
+      50,
+      60
+    ],
+    "document_name": "kmeans_update_insert_10441",
+    "source_tenant_count": 100
+  },
+  {
+    "operation": "insert",
+    "document_id": 10442,
+    "source_document_id": 7439,
+    "role_ids": [
+      11,
+      21,
+      31,
+      50,
+      60
+    ],
+    "document_name": "kmeans_update_insert_10442",
+    "source_tenant_count": 100
+  },
+  {
+    "operation": "insert",
+    "document_id": 10443,
+    "source_document_id": 7455,
+    "role_ids": [
+      20,
+      24,
+      29,
+      42,
+      49,
+      59,
+      66,
+      73,
+      94
+    ],
+    "document_name": "kmeans_update_insert_10443",
+    "source_tenant_count": 176
+  },
+  {
+    "operation": "insert",
+    "document_id": 10444,
+    "source_document_id": 7471,
+    "role_ids": [
+      4,
+      10,
+      47,
+      60,
+      67,
+      86
+    ],
+    "document_name": "kmeans_update_insert_10444",
+    "source_tenant_count": 106
+  },
+  {
+    "operation": "insert",
+    "document_id": 10445,
+    "source_document_id": 7504,
+    "role_ids": [
+      23,
+      30,
+      38,
+      80,
+      81,
+      84,
+      91,
+      98,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10445",
+    "source_tenant_count": 179
+  },
+  {
+    "operation": "insert",
+    "document_id": 10446,
+    "source_document_id": 7520,
+    "role_ids": [
+      6,
+      26,
+      27,
+      30,
+      38,
+      47,
+      56,
+      65
+    ],
+    "document_name": "kmeans_update_insert_10446",
+    "source_tenant_count": 153
+  },
+  {
+    "operation": "insert",
+    "document_id": 10447,
+    "source_document_id": 7537,
+    "role_ids": [
+      2,
+      9,
+      17,
+      18,
+      37,
+      68,
+      80,
+      87,
+      88
+    ],
+    "document_name": "kmeans_update_insert_10447",
+    "source_tenant_count": 208
+  },
+  {
+    "operation": "insert",
+    "document_id": 10448,
+    "source_document_id": 7553,
+    "role_ids": [
+      10,
+      21,
+      23,
+      26,
+      28,
+      45
+    ],
+    "document_name": "kmeans_update_insert_10448",
+    "source_tenant_count": 107
+  },
+  {
+    "operation": "insert",
+    "document_id": 10449,
+    "source_document_id": 7569,
+    "role_ids": [
+      19,
+      29,
+      65,
+      90
+    ],
+    "document_name": "kmeans_update_insert_10449",
+    "source_tenant_count": 81
+  },
+  {
+    "operation": "insert",
+    "document_id": 10450,
+    "source_document_id": 7585,
+    "role_ids": [
+      30,
+      49,
+      83
+    ],
+    "document_name": "kmeans_update_insert_10450",
+    "source_tenant_count": 60
+  },
+  {
+    "operation": "insert",
+    "document_id": 10451,
+    "source_document_id": 7601,
+    "role_ids": [
+      12,
+      16,
+      95
+    ],
+    "document_name": "kmeans_update_insert_10451",
+    "source_tenant_count": 62
+  },
+  {
+    "operation": "insert",
+    "document_id": 10452,
+    "source_document_id": 7618,
+    "role_ids": [
+      7,
+      25,
+      33,
+      44,
+      45,
+      46,
+      72,
+      77,
+      81,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10452",
+    "source_tenant_count": 174
+  },
+  {
+    "operation": "insert",
+    "document_id": 10453,
+    "source_document_id": 7634,
+    "role_ids": [
+      17,
+      49,
+      69,
+      71,
+      72,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10453",
+    "source_tenant_count": 125
+  },
+  {
+    "operation": "insert",
+    "document_id": 10454,
+    "source_document_id": 7650,
+    "role_ids": [
+      48,
+      89,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10454",
+    "source_tenant_count": 56
+  },
+  {
+    "operation": "insert",
+    "document_id": 10455,
+    "source_document_id": 7666,
+    "role_ids": [
+      6,
+      34,
+      40,
+      51,
+      73,
+      76,
+      84
+    ],
+    "document_name": "kmeans_update_insert_10455",
+    "source_tenant_count": 165
+  },
+  {
+    "operation": "insert",
+    "document_id": 10456,
+    "source_document_id": 7683,
+    "role_ids": [
+      2,
+      3,
+      9,
+      19,
+      29,
+      43,
+      45,
+      47,
+      57,
+      65,
+      66,
+      75,
+      82,
+      90,
+      96
+    ],
+    "document_name": "kmeans_update_insert_10456",
+    "source_tenant_count": 295
+  },
+  {
+    "operation": "insert",
+    "document_id": 10457,
+    "source_document_id": 7699,
+    "role_ids": [
+      19,
+      25,
+      29,
+      34,
+      57,
+      65,
+      82,
+      86,
+      90
+    ],
+    "document_name": "kmeans_update_insert_10457",
+    "source_tenant_count": 185
+  },
+  {
+    "operation": "insert",
+    "document_id": 10458,
+    "source_document_id": 7715,
+    "role_ids": [
+      17,
+      76,
+      93
+    ],
+    "document_name": "kmeans_update_insert_10458",
+    "source_tenant_count": 72
+  },
+  {
+    "operation": "insert",
+    "document_id": 10459,
+    "source_document_id": 7731,
+    "role_ids": [
+      48,
+      89,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10459",
+    "source_tenant_count": 56
+  },
+  {
+    "operation": "insert",
+    "document_id": 10460,
+    "source_document_id": 7747,
+    "role_ids": [
+      10,
+      21,
+      23,
+      26,
+      28,
+      45
+    ],
+    "document_name": "kmeans_update_insert_10460",
+    "source_tenant_count": 107
+  },
+  {
+    "operation": "insert",
+    "document_id": 10461,
+    "source_document_id": 7763,
+    "role_ids": [
+      11,
+      19,
+      21,
+      29,
+      31,
+      41,
+      50,
+      55,
+      60,
+      81,
+      91,
+      96
+    ],
+    "document_name": "kmeans_update_insert_10461",
+    "source_tenant_count": 232
+  },
+  {
+    "operation": "insert",
+    "document_id": 10462,
+    "source_document_id": 7780,
+    "role_ids": [
+      7,
+      18,
+      53,
+      60,
+      61,
+      70,
+      76
+    ],
+    "document_name": "kmeans_update_insert_10462",
+    "source_tenant_count": 131
+  },
+  {
+    "operation": "insert",
+    "document_id": 10463,
+    "source_document_id": 7796,
+    "role_ids": [
+      28,
+      36,
+      38,
+      54,
+      68,
+      70,
+      89
+    ],
+    "document_name": "kmeans_update_insert_10463",
+    "source_tenant_count": 128
+  },
+  {
+    "operation": "insert",
+    "document_id": 10464,
+    "source_document_id": 7812,
+    "role_ids": [
+      7,
+      25,
+      33,
+      46,
+      81
+    ],
+    "document_name": "kmeans_update_insert_10464",
+    "source_tenant_count": 93
+  },
+  {
+    "operation": "insert",
+    "document_id": 10465,
+    "source_document_id": 7828,
+    "role_ids": [
+      2,
+      3,
+      9,
+      17,
+      43,
+      45,
+      47,
+      57,
+      66,
+      68,
+      75,
+      80,
+      82,
+      88,
+      90,
+      96
+    ],
+    "document_name": "kmeans_update_insert_10465",
+    "source_tenant_count": 318
+  },
+  {
+    "operation": "insert",
+    "document_id": 10466,
+    "source_document_id": 7844,
+    "role_ids": [
+      48,
+      89,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10466",
+    "source_tenant_count": 56
+  },
+  {
+    "operation": "insert",
+    "document_id": 10467,
+    "source_document_id": 7860,
+    "role_ids": [
+      5,
+      22,
+      34,
+      96
+    ],
+    "document_name": "kmeans_update_insert_10467",
+    "source_tenant_count": 93
+  },
+  {
+    "operation": "insert",
+    "document_id": 10468,
+    "source_document_id": 7876,
+    "role_ids": [
+      19,
+      29,
+      41,
+      55,
+      81,
+      91,
+      96
+    ],
+    "document_name": "kmeans_update_insert_10468",
+    "source_tenant_count": 141
+  },
+  {
+    "operation": "insert",
+    "document_id": 10469,
+    "source_document_id": 7892,
+    "role_ids": [
+      4,
+      10,
+      47,
+      60,
+      67,
+      86
+    ],
+    "document_name": "kmeans_update_insert_10469",
+    "source_tenant_count": 106
+  },
+  {
+    "operation": "insert",
+    "document_id": 10470,
+    "source_document_id": 7908,
+    "role_ids": [
+      1,
+      51,
+      63,
+      78
+    ],
+    "document_name": "kmeans_update_insert_10470",
+    "source_tenant_count": 84
+  },
+  {
+    "operation": "insert",
+    "document_id": 10471,
+    "source_document_id": 7924,
+    "role_ids": [
+      10,
+      12,
+      16,
+      19,
+      21,
+      23,
+      26,
+      28,
+      29,
+      41,
+      45,
+      55,
+      81,
+      91,
+      95,
+      96
+    ],
+    "document_name": "kmeans_update_insert_10471",
+    "source_tenant_count": 293
+  },
+  {
+    "operation": "insert",
+    "document_id": 10472,
+    "source_document_id": 7940,
+    "role_ids": [
+      21,
+      24,
+      57,
+      92,
+      95
+    ],
+    "document_name": "kmeans_update_insert_10472",
+    "source_tenant_count": 101
+  },
+  {
+    "operation": "insert",
+    "document_id": 10473,
+    "source_document_id": 7957,
+    "role_ids": [
+      19,
+      29,
+      65,
+      90
+    ],
+    "document_name": "kmeans_update_insert_10473",
+    "source_tenant_count": 81
+  },
+  {
+    "operation": "insert",
+    "document_id": 10474,
+    "source_document_id": 7973,
+    "role_ids": [
+      43,
+      46,
+      59,
+      79,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10474",
+    "source_tenant_count": 102
+  },
+  {
+    "operation": "insert",
+    "document_id": 10475,
+    "source_document_id": 7990,
+    "role_ids": [
+      7,
+      21,
+      24,
+      25,
+      33,
+      46,
+      57,
+      81,
+      92,
+      95
+    ],
+    "document_name": "kmeans_update_insert_10475",
+    "source_tenant_count": 189
+  },
+  {
+    "operation": "insert",
+    "document_id": 10476,
+    "source_document_id": 8006,
+    "role_ids": [
+      20,
+      24,
+      29,
+      42,
+      49,
+      59,
+      66,
+      73,
+      94
+    ],
+    "document_name": "kmeans_update_insert_10476",
+    "source_tenant_count": 176
+  },
+  {
+    "operation": "insert",
+    "document_id": 10477,
+    "source_document_id": 8022,
+    "role_ids": [
+      2,
+      3,
+      9,
+      23,
+      30,
+      38,
+      43,
+      45,
+      47,
+      57,
+      66,
+      75,
+      80,
+      81,
+      82,
+      84,
+      90,
+      91,
+      96,
+      98,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10477",
+    "source_tenant_count": 389
+  },
+  {
+    "operation": "insert",
+    "document_id": 10478,
+    "source_document_id": 8038,
+    "role_ids": [
+      11,
+      21,
+      31,
+      50,
+      60
+    ],
+    "document_name": "kmeans_update_insert_10478",
+    "source_tenant_count": 100
+  },
+  {
+    "operation": "insert",
+    "document_id": 10479,
+    "source_document_id": 8054,
+    "role_ids": [
+      1,
+      51,
+      63,
+      78
+    ],
+    "document_name": "kmeans_update_insert_10479",
+    "source_tenant_count": 84
+  },
+  {
+    "operation": "insert",
+    "document_id": 10480,
+    "source_document_id": 8070,
+    "role_ids": [
+      6,
+      7,
+      11,
+      21,
+      25,
+      26,
+      27,
+      30,
+      31,
+      33,
+      38,
+      46,
+      47,
+      50,
+      56,
+      60,
+      65,
+      81
+    ],
+    "document_name": "kmeans_update_insert_10480",
+    "source_tenant_count": 317
+  },
+  {
+    "operation": "insert",
+    "document_id": 10481,
+    "source_document_id": 8086,
+    "role_ids": [
+      28,
+      36,
+      38,
+      54,
+      68,
+      70,
+      89
+    ],
+    "document_name": "kmeans_update_insert_10481",
+    "source_tenant_count": 128
+  },
+  {
+    "operation": "insert",
+    "document_id": 10482,
+    "source_document_id": 8119,
+    "role_ids": [
+      7,
+      25,
+      33,
+      46,
+      48,
+      81,
+      89,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10482",
+    "source_tenant_count": 145
+  },
+  {
+    "operation": "insert",
+    "document_id": 10483,
+    "source_document_id": 8135,
+    "role_ids": [
+      10,
+      21,
+      23,
+      26,
+      28,
+      45
+    ],
+    "document_name": "kmeans_update_insert_10483",
+    "source_tenant_count": 107
+  },
+  {
+    "operation": "insert",
+    "document_id": 10484,
+    "source_document_id": 8151,
+    "role_ids": [
+      16,
+      22,
+      28,
+      31,
+      33,
+      41,
+      52,
+      55,
+      71,
+      85,
+      93,
+      95
+    ],
+    "document_name": "kmeans_update_insert_10484",
+    "source_tenant_count": 218
+  },
+  {
+    "operation": "insert",
+    "document_id": 10485,
+    "source_document_id": 8167,
+    "role_ids": [
+      2,
+      9,
+      17,
+      68,
+      80,
+      88
+    ],
+    "document_name": "kmeans_update_insert_10485",
+    "source_tenant_count": 149
+  },
+  {
+    "operation": "insert",
+    "document_id": 10486,
+    "source_document_id": 8184,
+    "role_ids": [
+      19,
+      29,
+      41,
+      55,
+      81,
+      91,
+      96
+    ],
+    "document_name": "kmeans_update_insert_10486",
+    "source_tenant_count": 141
+  },
+  {
+    "operation": "insert",
+    "document_id": 10487,
+    "source_document_id": 8202,
+    "role_ids": [
+      12,
+      16,
+      95
+    ],
+    "document_name": "kmeans_update_insert_10487",
+    "source_tenant_count": 62
+  },
+  {
+    "operation": "insert",
+    "document_id": 10488,
+    "source_document_id": 8218,
+    "role_ids": [
+      7,
+      25,
+      33,
+      46,
+      81
+    ],
+    "document_name": "kmeans_update_insert_10488",
+    "source_tenant_count": 93
+  },
+  {
+    "operation": "insert",
+    "document_id": 10489,
+    "source_document_id": 8234,
+    "role_ids": [
+      2,
+      3,
+      5,
+      9,
+      17,
+      22,
+      34,
+      43,
+      45,
+      47,
+      49,
+      57,
+      66,
+      69,
+      71,
+      72,
+      75,
+      82,
+      90,
+      96,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10489",
+    "source_tenant_count": 384
+  },
+  {
+    "operation": "insert",
+    "document_id": 10490,
+    "source_document_id": 8250,
+    "role_ids": [
+      77,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10490",
+    "source_tenant_count": 36
+  },
+  {
+    "operation": "insert",
+    "document_id": 10491,
+    "source_document_id": 8266,
+    "role_ids": [
+      23,
+      30,
+      38,
+      80,
+      81,
+      84,
+      91,
+      98,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10491",
+    "source_tenant_count": 179
+  },
+  {
+    "operation": "insert",
+    "document_id": 10492,
+    "source_document_id": 8282,
+    "role_ids": [
+      12,
+      16,
+      95
+    ],
+    "document_name": "kmeans_update_insert_10492",
+    "source_tenant_count": 62
+  },
+  {
+    "operation": "insert",
+    "document_id": 10493,
+    "source_document_id": 8298,
+    "role_ids": [
+      7,
+      25,
+      33,
+      46,
+      81
+    ],
+    "document_name": "kmeans_update_insert_10493",
+    "source_tenant_count": 93
+  },
+  {
+    "operation": "insert",
+    "document_id": 10494,
+    "source_document_id": 8316,
+    "role_ids": [
+      2,
+      14,
+      75
+    ],
+    "document_name": "kmeans_update_insert_10494",
+    "source_tenant_count": 70
+  },
+  {
+    "operation": "insert",
+    "document_id": 10495,
+    "source_document_id": 8333,
+    "role_ids": [
+      28,
+      36,
+      38,
+      54,
+      68,
+      70,
+      89
+    ],
+    "document_name": "kmeans_update_insert_10495",
+    "source_tenant_count": 128
+  },
+  {
+    "operation": "insert",
+    "document_id": 10496,
+    "source_document_id": 8349,
+    "role_ids": [
+      7,
+      21,
+      23,
+      24,
+      25,
+      30,
+      33,
+      38,
+      46,
+      57,
+      80,
+      81,
+      84,
+      91,
+      92,
+      95,
+      98,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10496",
+    "source_tenant_count": 337
+  },
+  {
+    "operation": "insert",
+    "document_id": 10497,
+    "source_document_id": 8365,
+    "role_ids": [
+      20,
+      24,
+      29,
+      42,
+      49,
+      59,
+      66,
+      73,
+      94
+    ],
+    "document_name": "kmeans_update_insert_10497",
+    "source_tenant_count": 176
+  },
+  {
+    "operation": "insert",
+    "document_id": 10498,
+    "source_document_id": 8381,
+    "role_ids": [
+      8,
+      17,
+      49,
+      54,
+      58,
+      69,
+      71,
+      72,
+      75,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10498",
+    "source_tenant_count": 202
+  },
+  {
+    "operation": "insert",
+    "document_id": 10499,
+    "source_document_id": 8398,
+    "role_ids": [
+      2,
+      9,
+      17,
+      68,
+      80,
+      88
+    ],
+    "document_name": "kmeans_update_insert_10499",
+    "source_tenant_count": 149
+  },
+  {
+    "operation": "insert",
+    "document_id": 10500,
+    "source_document_id": 8414,
+    "role_ids": [
+      18,
+      37,
+      87
+    ],
+    "document_name": "kmeans_update_insert_10500",
+    "source_tenant_count": 69
+  },
+  {
+    "operation": "insert",
+    "document_id": 10501,
+    "source_document_id": 8430,
+    "role_ids": [
+      56,
+      64,
+      77,
+      97,
+      100
+    ],
+    "document_name": "kmeans_update_insert_10501",
+    "source_tenant_count": 93
+  },
+  {
+    "operation": "insert",
+    "document_id": 10502,
+    "source_document_id": 8446,
+    "role_ids": [
+      5,
+      22,
+      34,
+      96
+    ],
+    "document_name": "kmeans_update_insert_10502",
+    "source_tenant_count": 93
+  },
+  {
+    "operation": "insert",
+    "document_id": 10503,
+    "source_document_id": 8462,
+    "role_ids": [
+      2,
+      9,
+      17,
+      68,
+      80,
+      88
+    ],
+    "document_name": "kmeans_update_insert_10503",
+    "source_tenant_count": 149
+  },
+  {
+    "operation": "insert",
+    "document_id": 10504,
+    "source_document_id": 8478,
+    "role_ids": [
+      6,
+      7,
+      17,
+      25,
+      26,
+      27,
+      30,
+      33,
+      38,
+      46,
+      47,
+      49,
+      56,
+      65,
+      69,
+      71,
+      72,
+      81,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10504",
+    "source_tenant_count": 344
+  },
+  {
+    "operation": "insert",
+    "document_id": 10505,
+    "source_document_id": 8495,
+    "role_ids": [
+      77,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10505",
+    "source_tenant_count": 36
+  },
+  {
+    "operation": "insert",
+    "document_id": 10506,
+    "source_document_id": 8511,
+    "role_ids": [
+      7,
+      25,
+      33,
+      46,
+      81
+    ],
+    "document_name": "kmeans_update_insert_10506",
+    "source_tenant_count": 93
+  },
+  {
+    "operation": "insert",
+    "document_id": 10507,
+    "source_document_id": 8529,
+    "role_ids": [
+      8,
+      39,
+      53,
+      68,
+      80,
+      83,
+      94,
+      100
+    ],
+    "document_name": "kmeans_update_insert_10507",
+    "source_tenant_count": 144
+  },
+  {
+    "operation": "insert",
+    "document_id": 10508,
+    "source_document_id": 8545,
+    "role_ids": [
+      30,
+      49,
+      83
+    ],
+    "document_name": "kmeans_update_insert_10508",
+    "source_tenant_count": 60
+  },
+  {
+    "operation": "insert",
+    "document_id": 10509,
+    "source_document_id": 8561,
+    "role_ids": [
+      2,
+      3,
+      9,
+      43,
+      45,
+      47,
+      57,
+      66,
+      75,
+      82,
+      90,
+      96
+    ],
+    "document_name": "kmeans_update_insert_10509",
+    "source_tenant_count": 237
+  },
+  {
+    "operation": "insert",
+    "document_id": 10510,
+    "source_document_id": 8578,
+    "role_ids": [
+      12,
+      16,
+      95
+    ],
+    "document_name": "kmeans_update_insert_10510",
+    "source_tenant_count": 62
+  },
+  {
+    "operation": "insert",
+    "document_id": 10511,
+    "source_document_id": 8595,
+    "role_ids": [
+      23,
+      30,
+      38,
+      80,
+      81,
+      84,
+      91,
+      98,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10511",
+    "source_tenant_count": 179
+  },
+  {
+    "operation": "insert",
+    "document_id": 10512,
+    "source_document_id": 8614,
+    "role_ids": [
+      8,
+      39,
+      53,
+      68,
+      80,
+      83,
+      94,
+      100
+    ],
+    "document_name": "kmeans_update_insert_10512",
+    "source_tenant_count": 144
+  },
+  {
+    "operation": "insert",
+    "document_id": 10513,
+    "source_document_id": 8630,
+    "role_ids": [
+      8,
+      54,
+      58,
+      75
+    ],
+    "document_name": "kmeans_update_insert_10513",
+    "source_tenant_count": 87
+  },
+  {
+    "operation": "insert",
+    "document_id": 10514,
+    "source_document_id": 8646,
+    "role_ids": [
+      6,
+      26,
+      27,
+      30,
+      38,
+      47,
+      56,
+      65
+    ],
+    "document_name": "kmeans_update_insert_10514",
+    "source_tenant_count": 153
+  },
+  {
+    "operation": "insert",
+    "document_id": 10515,
+    "source_document_id": 8663,
+    "role_ids": [
+      2,
+      3,
+      9,
+      17,
+      43,
+      45,
+      47,
+      57,
+      66,
+      75,
+      76,
+      82,
+      90,
+      93,
+      96
+    ],
+    "document_name": "kmeans_update_insert_10515",
+    "source_tenant_count": 296
+  },
+  {
+    "operation": "insert",
+    "document_id": 10516,
+    "source_document_id": 8679,
+    "role_ids": [
+      10,
+      21,
+      23,
+      26,
+      28,
+      45
+    ],
+    "document_name": "kmeans_update_insert_10516",
+    "source_tenant_count": 107
+  },
+  {
+    "operation": "insert",
+    "document_id": 10517,
+    "source_document_id": 8697,
+    "role_ids": [
+      1,
+      51,
+      63,
+      78
+    ],
+    "document_name": "kmeans_update_insert_10517",
+    "source_tenant_count": 84
+  },
+  {
+    "operation": "insert",
+    "document_id": 10518,
+    "source_document_id": 8713,
+    "role_ids": [
+      23,
+      30,
+      38,
+      80,
+      81,
+      84,
+      91,
+      98,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10518",
+    "source_tenant_count": 179
+  },
+  {
+    "operation": "insert",
+    "document_id": 10519,
+    "source_document_id": 8750,
+    "role_ids": [
+      56,
+      64,
+      100
+    ],
+    "document_name": "kmeans_update_insert_10519",
+    "source_tenant_count": 58
+  },
+  {
+    "operation": "insert",
+    "document_id": 10520,
+    "source_document_id": 8767,
+    "role_ids": [
+      17,
+      21,
+      24,
+      49,
+      56,
+      57,
+      64,
+      69,
+      71,
+      72,
+      92,
+      95,
+      97,
+      100
+    ],
+    "document_name": "kmeans_update_insert_10520",
+    "source_tenant_count": 265
+  },
+  {
+    "operation": "insert",
+    "document_id": 10521,
+    "source_document_id": 8784,
+    "role_ids": [
+      16,
+      22,
+      28,
+      31,
+      33,
+      41,
+      52,
+      55,
+      71,
+      85,
+      93,
+      95
+    ],
+    "document_name": "kmeans_update_insert_10521",
+    "source_tenant_count": 218
+  },
+  {
+    "operation": "insert",
+    "document_id": 10522,
+    "source_document_id": 8800,
+    "role_ids": [
+      77,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10522",
+    "source_tenant_count": 36
+  },
+  {
+    "operation": "insert",
+    "document_id": 10523,
+    "source_document_id": 8816,
+    "role_ids": [
+      10,
+      21,
+      23,
+      26,
+      28,
+      45,
+      46,
+      62,
+      91
+    ],
+    "document_name": "kmeans_update_insert_10523",
+    "source_tenant_count": 162
+  },
+  {
+    "operation": "insert",
+    "document_id": 10524,
+    "source_document_id": 8833,
+    "role_ids": [
+      46,
+      62,
+      91
+    ],
+    "document_name": "kmeans_update_insert_10524",
+    "source_tenant_count": 57
+  },
+  {
+    "operation": "insert",
+    "document_id": 10525,
+    "source_document_id": 8849,
+    "role_ids": [
+      8,
+      39,
+      53,
+      68,
+      80,
+      83,
+      94,
+      100
+    ],
+    "document_name": "kmeans_update_insert_10525",
+    "source_tenant_count": 144
+  },
+  {
+    "operation": "insert",
+    "document_id": 10526,
+    "source_document_id": 8865,
+    "role_ids": [
+      23,
+      30,
+      38,
+      80,
+      81,
+      84,
+      91,
+      98,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10526",
+    "source_tenant_count": 179
+  },
+  {
+    "operation": "insert",
+    "document_id": 10527,
+    "source_document_id": 8881,
+    "role_ids": [
+      21,
+      24,
+      57,
+      92,
+      95
+    ],
+    "document_name": "kmeans_update_insert_10527",
+    "source_tenant_count": 101
+  },
+  {
+    "operation": "insert",
+    "document_id": 10528,
+    "source_document_id": 8898,
+    "role_ids": [
+      44,
+      45,
+      72
+    ],
+    "document_name": "kmeans_update_insert_10528",
+    "source_tenant_count": 52
+  },
+  {
+    "operation": "insert",
+    "document_id": 10529,
+    "source_document_id": 8915,
+    "role_ids": [
+      2,
+      14,
+      75
+    ],
+    "document_name": "kmeans_update_insert_10529",
+    "source_tenant_count": 70
+  },
+  {
+    "operation": "insert",
+    "document_id": 10530,
+    "source_document_id": 8931,
+    "role_ids": [
+      17,
+      76,
+      93
+    ],
+    "document_name": "kmeans_update_insert_10530",
+    "source_tenant_count": 72
+  },
+  {
+    "operation": "insert",
+    "document_id": 10531,
+    "source_document_id": 8947,
+    "role_ids": [
+      46,
+      62,
+      91
+    ],
+    "document_name": "kmeans_update_insert_10531",
+    "source_tenant_count": 57
+  },
+  {
+    "operation": "insert",
+    "document_id": 10532,
+    "source_document_id": 8963,
+    "role_ids": [
+      2,
+      3,
+      7,
+      9,
+      18,
+      43,
+      45,
+      47,
+      53,
+      57,
+      60,
+      61,
+      66,
+      70,
+      75,
+      76,
+      82,
+      90,
+      96
+    ],
+    "document_name": "kmeans_update_insert_10532",
+    "source_tenant_count": 343
+  },
+  {
+    "operation": "insert",
+    "document_id": 10533,
+    "source_document_id": 8980,
+    "role_ids": [
+      17,
+      19,
+      29,
+      49,
+      65,
+      69,
+      71,
+      72,
+      90,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10533",
+    "source_tenant_count": 196
+  },
+  {
+    "operation": "insert",
+    "document_id": 10534,
+    "source_document_id": 8996,
+    "role_ids": [
+      21,
+      24,
+      57,
+      92,
+      95
+    ],
+    "document_name": "kmeans_update_insert_10534",
+    "source_tenant_count": 101
+  },
+  {
+    "operation": "insert",
+    "document_id": 10535,
+    "source_document_id": 9012,
+    "role_ids": [
+      7,
+      25,
+      33,
+      46,
+      81
+    ],
+    "document_name": "kmeans_update_insert_10535",
+    "source_tenant_count": 93
+  },
+  {
+    "operation": "insert",
+    "document_id": 10536,
+    "source_document_id": 9029,
+    "role_ids": [
+      11,
+      21,
+      23,
+      30,
+      31,
+      38,
+      50,
+      60,
+      80,
+      81,
+      84,
+      91,
+      98,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10536",
+    "source_tenant_count": 267
+  },
+  {
+    "operation": "insert",
+    "document_id": 10537,
+    "source_document_id": 9045,
+    "role_ids": [
+      17,
+      76,
+      93
+    ],
+    "document_name": "kmeans_update_insert_10537",
+    "source_tenant_count": 72
+  },
+  {
+    "operation": "insert",
+    "document_id": 10538,
+    "source_document_id": 9061,
+    "role_ids": [
+      23,
+      30,
+      38,
+      44,
+      45,
+      72,
+      77,
+      80,
+      81,
+      84,
+      91,
+      97,
+      98,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10538",
+    "source_tenant_count": 256
+  },
+  {
+    "operation": "insert",
+    "document_id": 10539,
+    "source_document_id": 9078,
+    "role_ids": [
+      77,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10539",
+    "source_tenant_count": 36
+  },
+  {
+    "operation": "insert",
+    "document_id": 10540,
+    "source_document_id": 9095,
+    "role_ids": [
+      2,
+      9,
+      17,
+      68,
+      80,
+      88
+    ],
+    "document_name": "kmeans_update_insert_10540",
+    "source_tenant_count": 149
+  },
+  {
+    "operation": "insert",
+    "document_id": 10541,
+    "source_document_id": 9111,
+    "role_ids": [
+      44,
+      45,
+      72
+    ],
+    "document_name": "kmeans_update_insert_10541",
+    "source_tenant_count": 52
+  },
+  {
+    "operation": "insert",
+    "document_id": 10542,
+    "source_document_id": 9127,
+    "role_ids": [
+      5,
+      22,
+      34,
+      48,
+      89,
+      96,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10542",
+    "source_tenant_count": 146
+  },
+  {
+    "operation": "insert",
+    "document_id": 10543,
+    "source_document_id": 9143,
+    "role_ids": [
+      19,
+      29,
+      65,
+      90
+    ],
+    "document_name": "kmeans_update_insert_10543",
+    "source_tenant_count": 81
+  },
+  {
+    "operation": "insert",
+    "document_id": 10544,
+    "source_document_id": 9159,
+    "role_ids": [
+      9,
+      15,
+      18,
+      53,
+      63,
+      85,
+      89
+    ],
+    "document_name": "kmeans_update_insert_10544",
+    "source_tenant_count": 136
+  },
+  {
+    "operation": "insert",
+    "document_id": 10545,
+    "source_document_id": 9175,
+    "role_ids": [
+      4,
+      10,
+      47,
+      60,
+      67,
+      86
+    ],
+    "document_name": "kmeans_update_insert_10545",
+    "source_tenant_count": 106
+  },
+  {
+    "operation": "insert",
+    "document_id": 10546,
+    "source_document_id": 9191,
+    "role_ids": [
+      11,
+      21,
+      31,
+      50,
+      56,
+      60,
+      64,
+      100
+    ],
+    "document_name": "kmeans_update_insert_10546",
+    "source_tenant_count": 154
+  },
+  {
+    "operation": "insert",
+    "document_id": 10547,
+    "source_document_id": 9207,
+    "role_ids": [
+      7,
+      8,
+      25,
+      33,
+      39,
+      46,
+      53,
+      68,
+      80,
+      81,
+      83,
+      94,
+      100
+    ],
+    "document_name": "kmeans_update_insert_10547",
+    "source_tenant_count": 228
+  },
+  {
+    "operation": "insert",
+    "document_id": 10548,
+    "source_document_id": 9225,
+    "role_ids": [
+      28,
+      36,
+      38,
+      54,
+      68,
+      70,
+      89
+    ],
+    "document_name": "kmeans_update_insert_10548",
+    "source_tenant_count": 128
+  },
+  {
+    "operation": "insert",
+    "document_id": 10549,
+    "source_document_id": 9241,
+    "role_ids": [
+      5,
+      22,
+      34,
+      96
+    ],
+    "document_name": "kmeans_update_insert_10549",
+    "source_tenant_count": 93
+  },
+  {
+    "operation": "insert",
+    "document_id": 10550,
+    "source_document_id": 9257,
+    "role_ids": [
+      7,
+      18,
+      53,
+      60,
+      61,
+      70,
+      76
+    ],
+    "document_name": "kmeans_update_insert_10550",
+    "source_tenant_count": 131
+  },
+  {
+    "operation": "insert",
+    "document_id": 10551,
+    "source_document_id": 9276,
+    "role_ids": [
+      4,
+      7,
+      10,
+      18,
+      19,
+      25,
+      29,
+      33,
+      37,
+      46,
+      47,
+      60,
+      65,
+      67,
+      81,
+      86,
+      87,
+      90
+    ],
+    "document_name": "kmeans_update_insert_10551",
+    "source_tenant_count": 318
+  },
+  {
+    "operation": "insert",
+    "document_id": 10552,
+    "source_document_id": 9292,
+    "role_ids": [
+      11,
+      19,
+      21,
+      29,
+      31,
+      50,
+      60,
+      65,
+      90
+    ],
+    "document_name": "kmeans_update_insert_10552",
+    "source_tenant_count": 177
+  },
+  {
+    "operation": "insert",
+    "document_id": 10553,
+    "source_document_id": 9309,
+    "role_ids": [
+      17,
+      76,
+      93
+    ],
+    "document_name": "kmeans_update_insert_10553",
+    "source_tenant_count": 72
+  },
+  {
+    "operation": "insert",
+    "document_id": 10554,
+    "source_document_id": 9325,
+    "role_ids": [
+      10,
+      21,
+      23,
+      26,
+      28,
+      45
+    ],
+    "document_name": "kmeans_update_insert_10554",
+    "source_tenant_count": 107
+  },
+  {
+    "operation": "insert",
+    "document_id": 10555,
+    "source_document_id": 9341,
+    "role_ids": [
+      48,
+      89,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10555",
+    "source_tenant_count": 56
+  },
+  {
+    "operation": "insert",
+    "document_id": 10556,
+    "source_document_id": 9374,
+    "role_ids": [
+      18,
+      37,
+      87
+    ],
+    "document_name": "kmeans_update_insert_10556",
+    "source_tenant_count": 69
+  },
+  {
+    "operation": "insert",
+    "document_id": 10557,
+    "source_document_id": 9390,
+    "role_ids": [
+      12,
+      16,
+      95
+    ],
+    "document_name": "kmeans_update_insert_10557",
+    "source_tenant_count": 62
+  },
+  {
+    "operation": "insert",
+    "document_id": 10558,
+    "source_document_id": 9409,
+    "role_ids": [
+      6,
+      26,
+      27,
+      30,
+      38,
+      47,
+      56,
+      65
+    ],
+    "document_name": "kmeans_update_insert_10558",
+    "source_tenant_count": 153
+  },
+  {
+    "operation": "insert",
+    "document_id": 10559,
+    "source_document_id": 9425,
+    "role_ids": [
+      8,
+      54,
+      58,
+      75
+    ],
+    "document_name": "kmeans_update_insert_10559",
+    "source_tenant_count": 87
+  },
+  {
+    "operation": "insert",
+    "document_id": 10560,
+    "source_document_id": 9441,
+    "role_ids": [
+      18,
+      37,
+      87
+    ],
+    "document_name": "kmeans_update_insert_10560",
+    "source_tenant_count": 69
+  },
+  {
+    "operation": "insert",
+    "document_id": 10561,
+    "source_document_id": 9457,
+    "role_ids": [
+      28,
+      36,
+      38,
+      54,
+      68,
+      70,
+      89
+    ],
+    "document_name": "kmeans_update_insert_10561",
+    "source_tenant_count": 128
+  },
+  {
+    "operation": "insert",
+    "document_id": 10562,
+    "source_document_id": 9473,
+    "role_ids": [
+      44,
+      45,
+      72
+    ],
+    "document_name": "kmeans_update_insert_10562",
+    "source_tenant_count": 52
+  },
+  {
+    "operation": "insert",
+    "document_id": 10563,
+    "source_document_id": 9489,
+    "role_ids": [
+      7,
+      25,
+      33,
+      46,
+      81
+    ],
+    "document_name": "kmeans_update_insert_10563",
+    "source_tenant_count": 93
+  },
+  {
+    "operation": "insert",
+    "document_id": 10564,
+    "source_document_id": 9505,
+    "role_ids": [
+      44,
+      45,
+      72
+    ],
+    "document_name": "kmeans_update_insert_10564",
+    "source_tenant_count": 52
+  },
+  {
+    "operation": "insert",
+    "document_id": 10565,
+    "source_document_id": 9521,
+    "role_ids": [
+      18,
+      37,
+      87
+    ],
+    "document_name": "kmeans_update_insert_10565",
+    "source_tenant_count": 69
+  },
+  {
+    "operation": "insert",
+    "document_id": 10566,
+    "source_document_id": 9537,
+    "role_ids": [
+      44,
+      45,
+      72
+    ],
+    "document_name": "kmeans_update_insert_10566",
+    "source_tenant_count": 52
+  },
+  {
+    "operation": "insert",
+    "document_id": 10567,
+    "source_document_id": 9553,
+    "role_ids": [
+      10,
+      12,
+      16,
+      21,
+      23,
+      26,
+      28,
+      45,
+      95
+    ],
+    "document_name": "kmeans_update_insert_10567",
+    "source_tenant_count": 168
+  },
+  {
+    "operation": "insert",
+    "document_id": 10568,
+    "source_document_id": 9569,
+    "role_ids": [
+      8,
+      39,
+      53,
+      68,
+      80,
+      83,
+      94,
+      100
+    ],
+    "document_name": "kmeans_update_insert_10568",
+    "source_tenant_count": 144
+  },
+  {
+    "operation": "insert",
+    "document_id": 10569,
+    "source_document_id": 9585,
+    "role_ids": [
+      23,
+      30,
+      38,
+      80,
+      81,
+      84,
+      91,
+      98,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10569",
+    "source_tenant_count": 179
+  },
+  {
+    "operation": "insert",
+    "document_id": 10570,
+    "source_document_id": 9601,
+    "role_ids": [
+      18,
+      37,
+      87
+    ],
+    "document_name": "kmeans_update_insert_10570",
+    "source_tenant_count": 69
+  },
+  {
+    "operation": "insert",
+    "document_id": 10571,
+    "source_document_id": 9617,
+    "role_ids": [
+      21,
+      24,
+      57,
+      92,
+      95
+    ],
+    "document_name": "kmeans_update_insert_10571",
+    "source_tenant_count": 101
+  },
+  {
+    "operation": "insert",
+    "document_id": 10572,
+    "source_document_id": 9633,
+    "role_ids": [
+      1,
+      35,
+      39,
+      63
+    ],
+    "document_name": "kmeans_update_insert_10572",
+    "source_tenant_count": 64
+  },
+  {
+    "operation": "insert",
+    "document_id": 10573,
+    "source_document_id": 9649,
+    "role_ids": [
+      7,
+      25,
+      33,
+      46,
+      81
+    ],
+    "document_name": "kmeans_update_insert_10573",
+    "source_tenant_count": 93
+  },
+  {
+    "operation": "insert",
+    "document_id": 10574,
+    "source_document_id": 9666,
+    "role_ids": [
+      7,
+      25,
+      33,
+      46,
+      81
+    ],
+    "document_name": "kmeans_update_insert_10574",
+    "source_tenant_count": 93
+  },
+  {
+    "operation": "insert",
+    "document_id": 10575,
+    "source_document_id": 9682,
+    "role_ids": [
+      28,
+      36,
+      38,
+      54,
+      68,
+      70,
+      89
+    ],
+    "document_name": "kmeans_update_insert_10575",
+    "source_tenant_count": 128
+  },
+  {
+    "operation": "insert",
+    "document_id": 10576,
+    "source_document_id": 9698,
+    "role_ids": [
+      8,
+      18,
+      37,
+      54,
+      58,
+      75,
+      87
+    ],
+    "document_name": "kmeans_update_insert_10576",
+    "source_tenant_count": 152
+  },
+  {
+    "operation": "insert",
+    "document_id": 10577,
+    "source_document_id": 9714,
+    "role_ids": [
+      10,
+      21,
+      23,
+      26,
+      28,
+      45
+    ],
+    "document_name": "kmeans_update_insert_10577",
+    "source_tenant_count": 107
+  },
+  {
+    "operation": "insert",
+    "document_id": 10578,
+    "source_document_id": 9731,
+    "role_ids": [
+      12,
+      16,
+      95
+    ],
+    "document_name": "kmeans_update_insert_10578",
+    "source_tenant_count": 62
+  },
+  {
+    "operation": "insert",
+    "document_id": 10579,
+    "source_document_id": 9747,
+    "role_ids": [
+      48,
+      89,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10579",
+    "source_tenant_count": 56
+  },
+  {
+    "operation": "insert",
+    "document_id": 10580,
+    "source_document_id": 9765,
+    "role_ids": [
+      44,
+      45,
+      72
+    ],
+    "document_name": "kmeans_update_insert_10580",
+    "source_tenant_count": 52
+  },
+  {
+    "operation": "insert",
+    "document_id": 10581,
+    "source_document_id": 9781,
+    "role_ids": [
+      17,
+      76,
+      93
+    ],
+    "document_name": "kmeans_update_insert_10581",
+    "source_tenant_count": 72
+  },
+  {
+    "operation": "insert",
+    "document_id": 10582,
+    "source_document_id": 9797,
+    "role_ids": [
+      7,
+      18,
+      53,
+      60,
+      61,
+      70,
+      76,
+      77,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10582",
+    "source_tenant_count": 166
+  },
+  {
+    "operation": "insert",
+    "document_id": 10583,
+    "source_document_id": 9813,
+    "role_ids": [
+      2,
+      3,
+      9,
+      43,
+      45,
+      47,
+      57,
+      66,
+      75,
+      82,
+      90,
+      96
+    ],
+    "document_name": "kmeans_update_insert_10583",
+    "source_tenant_count": 237
+  },
+  {
+    "operation": "insert",
+    "document_id": 10584,
+    "source_document_id": 9829,
+    "role_ids": [
+      17,
+      43,
+      46,
+      49,
+      59,
+      69,
+      71,
+      72,
+      79,
+      97,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10584",
+    "source_tenant_count": 221
+  },
+  {
+    "operation": "insert",
+    "document_id": 10585,
+    "source_document_id": 9846,
+    "role_ids": [
+      2,
+      3,
+      9,
+      17,
+      43,
+      45,
+      47,
+      57,
+      66,
+      68,
+      75,
+      80,
+      82,
+      88,
+      90,
+      96
+    ],
+    "document_name": "kmeans_update_insert_10585",
+    "source_tenant_count": 318
+  },
+  {
+    "operation": "insert",
+    "document_id": 10586,
+    "source_document_id": 9862,
+    "role_ids": [
+      30,
+      49,
+      83
+    ],
+    "document_name": "kmeans_update_insert_10586",
+    "source_tenant_count": 60
+  },
+  {
+    "operation": "insert",
+    "document_id": 10587,
+    "source_document_id": 9878,
+    "role_ids": [
+      19,
+      29,
+      65,
+      90
+    ],
+    "document_name": "kmeans_update_insert_10587",
+    "source_tenant_count": 81
+  },
+  {
+    "operation": "insert",
+    "document_id": 10588,
+    "source_document_id": 9894,
+    "role_ids": [
+      17,
+      49,
+      69,
+      71,
+      72,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10588",
+    "source_tenant_count": 125
+  },
+  {
+    "operation": "insert",
+    "document_id": 10589,
+    "source_document_id": 9911,
+    "role_ids": [
+      4,
+      10,
+      19,
+      29,
+      43,
+      46,
+      47,
+      59,
+      60,
+      65,
+      67,
+      79,
+      86,
+      90,
+      99
+    ],
+    "document_name": "kmeans_update_insert_10589",
+    "source_tenant_count": 270
+  },
+  {
+    "operation": "insert",
+    "document_id": 10590,
+    "source_document_id": 9927,
+    "role_ids": [
+      18,
+      37,
+      87
+    ],
+    "document_name": "kmeans_update_insert_10590",
+    "source_tenant_count": 69
+  },
+  {
+    "operation": "insert",
+    "document_id": 10591,
+    "source_document_id": 9944,
+    "role_ids": [
+      16,
+      22,
+      28,
+      31,
+      33,
+      41,
+      52,
+      55,
+      71,
+      85,
+      93,
+      95
+    ],
+    "document_name": "kmeans_update_insert_10591",
+    "source_tenant_count": 218
+  },
+  {
+    "operation": "insert",
+    "document_id": 10592,
+    "source_document_id": 9960,
+    "role_ids": [
+      18,
+      37,
+      87
+    ],
+    "document_name": "kmeans_update_insert_10592",
+    "source_tenant_count": 69
+  },
+  {
+    "operation": "insert",
+    "document_id": 10593,
+    "source_document_id": 9993,
+    "role_ids": [
+      77,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10593",
+    "source_tenant_count": 36
+  },
+  {
+    "operation": "insert",
+    "document_id": 10594,
+    "source_document_id": 9,
+    "role_ids": [
+      8,
+      28,
+      36,
+      38,
+      54,
+      56,
+      58,
+      64,
+      68,
+      70,
+      75,
+      89,
+      100
+    ],
+    "document_name": "kmeans_update_insert_10594",
+    "source_tenant_count": 237
+  },
+  {
+    "operation": "insert",
+    "document_id": 10595,
+    "source_document_id": 25,
+    "role_ids": [
+      8,
+      39,
+      53,
+      68,
+      80,
+      83,
+      94,
+      100
+    ],
+    "document_name": "kmeans_update_insert_10595",
+    "source_tenant_count": 144
+  },
+  {
+    "operation": "insert",
+    "document_id": 10596,
+    "source_document_id": 42,
+    "role_ids": [
+      2,
+      14,
+      75
+    ],
+    "document_name": "kmeans_update_insert_10596",
+    "source_tenant_count": 70
+  },
+  {
+    "operation": "insert",
+    "document_id": 10597,
+    "source_document_id": 58,
+    "role_ids": [
+      16,
+      19,
+      22,
+      28,
+      29,
+      31,
+      33,
+      41,
+      52,
+      55,
+      71,
+      81,
+      85,
+      91,
+      93,
+      95,
+      96
+    ],
+    "document_name": "kmeans_update_insert_10597",
+    "source_tenant_count": 312
+  },
+  {
+    "operation": "insert",
+    "document_id": 10598,
+    "source_document_id": 75,
+    "role_ids": [
+      77,
+      97
+    ],
+    "document_name": "kmeans_update_insert_10598",
+    "source_tenant_count": 36
+  },
+  {
+    "operation": "insert",
+    "document_id": 10599,
+    "source_document_id": 92,
+    "role_ids": [
+      2,
+      9,
+      17,
+      68,
+      80,
+      88
+    ],
+    "document_name": "kmeans_update_insert_10599",
+    "source_tenant_count": 149
+  },
+  {
+    "operation": "insert",
+    "document_id": 10600,
+    "source_document_id": 108,
+    "role_ids": [
+      6,
+      26,
+      27,
+      30,
+      38,
+      47,
+      56,
+      65
+    ],
+    "document_name": "kmeans_update_insert_10600",
+    "source_tenant_count": 153
+  }
+]

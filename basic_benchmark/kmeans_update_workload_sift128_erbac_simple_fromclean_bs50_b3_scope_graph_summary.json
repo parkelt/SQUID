@@ -1,0 +1,60 @@
+{
+  "total": 150,
+  "batch_size": 50,
+  "batches": 3,
+  "seed": 20260703,
+  "start_document_count": 10000,
+  "start_next_document_id": 10001,
+  "end_next_document_id": 10076,
+  "operation_counts": {
+    "acl_update": 24,
+    "delete": 39,
+    "insert": 75,
+    "vector_update": 12
+  },
+  "subtype_counts": {
+    "acl_existing": 12,
+    "acl_widen": 12,
+    "delete_hot_pattern": 15,
+    "delete_random": 16,
+    "delete_recent": 8,
+    "insert_acl_union": 24,
+    "insert_existing_acl": 51,
+    "vector_update": 12
+  },
+  "new_acl_counts": {
+    "insert_new_acl": 24,
+    "insert_total": 75,
+    "insert_new_acl_ratio": 0.32,
+    "update_new_acl": 12,
+    "update_total": 36,
+    "update_new_acl_ratio": 0.3333333333333333
+  },
+  "fallback_counts": {
+    "delete_recent->delete_random": 4
+  },
+  "ratios": {
+    "insert": 0.5,
+    "update": 0.25,
+    "delete": 0.25
+  },
+  "insert_subtypes": {
+    "insert_existing_acl": 2.0,
+    "insert_acl_union": 1.0,
+    "insert_acl_sample": 0.0
+  },
+  "update_subtypes": {
+    "acl_existing": 1.0,
+    "acl_widen": 1.0,
+    "vector_update": 1.0,
+    "acl_narrow": 0.0,
+    "acl_clear": 0.0
+  },
+  "delete_subtypes": {
+    "delete_random": 1.0,
+    "delete_hot_pattern": 1.0,
+    "delete_recent": 1.0
+  },
+  "source_document_max_id": 10000,
+  "allow_delete_recent": true
+}
