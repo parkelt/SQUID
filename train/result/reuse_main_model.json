@@ -1,0 +1,28 @@
+{
+  "global_recall_fit": {
+    "mae": 0.05477685481591896,
+    "r2": 0.826965182940231,
+    "rmse": 0.1465177125029881
+  },
+  "h": 2.2370515290807793,
+  "lambda0": -0.6455832103231818,
+  "lambda1": 0.09611858559372073,
+  "lambda_of_n_fit": {
+    "mae": 0.009992307851416296,
+    "r2": 0.9864266203452091,
+    "rmse": 0.010874547254301597
+  },
+  "model": "Recall = x^h / (lambda(N)^h + x^h), x = ef_search * rho / k, lambda(N)=lambda0+lambda1*log1p(N)",
+  "per_n_count": 3,
+  "per_n_csv": "/data/Multitenanthakes/controller/kmeans/train/result/reuse_main_per_n_fit.csv",
+  "plots": [
+    "/data/Multitenanthakes/controller/kmeans/train/result/reuse_main_N10000_recall_vs_efs.png",
+    "/data/Multitenanthakes/controller/kmeans/train/result/reuse_main_N50000_recall_vs_efs.png",
+    "/data/Multitenanthakes/controller/kmeans/train/result/reuse_main_N100000_recall_vs_efs.png",
+    "/data/Multitenanthakes/controller/kmeans/train/result/reuse_main_hill_by_n.png",
+    "/data/Multitenanthakes/controller/kmeans/train/result/reuse_main_lambda_of_n.png"
+  ],
+  "raw_csv": "/data/Multitenanthakes/controller/kmeans/train/result/reuse_main_raw.csv",
+  "sample_count": 144,
+  "target_recall": 0.99
+}

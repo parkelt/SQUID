@@ -1,0 +1,83 @@
+{
+  "fit_method": "ordinary_least_squares",
+  "fit_quality": {
+    "all": {
+      "mae_ms": 17.84005500598992,
+      "pearson": 0.8336373661440044,
+      "r2": 0.6932061000034035,
+      "rmse_ms": 25.358220840262593,
+      "sample_count": 392
+    },
+    "test": {
+      "mae_ms": 20.866710803178833,
+      "pearson": 0.8635462462117556,
+      "r2": 0.7152992310972304,
+      "rmse_ms": 29.13066828775128,
+      "sample_count": 71
+    },
+    "train": {
+      "mae_ms": 17.17060777358988,
+      "pearson": 0.8257035792102061,
+      "r2": 0.6817864007205453,
+      "rmse_ms": 24.445318626473018,
+      "sample_count": 321
+    }
+  },
+  "model": "T_ms = a*ln(N) + b*(route_ef*ln(N)) + c, route_ef=ceil(base_ef/rho)",
+  "parameters": {
+    "a": 9.602401240471012,
+    "b": 0.0014396648399249727,
+    "c": -110.54481831486275
+  },
+  "prediction_csv": "/data/Multitenanthakes/controller/kmeans/train/result/logefrho_cost_main_predictions.csv",
+  "raw_csv": "/data/Multitenanthakes/controller/kmeans/train/result/logefrho_cost_main_raw.csv",
+  "report": "/data/Multitenanthakes/controller/kmeans/train/result/logefrho_cost_main_report.md",
+  "sample_counts": {
+    "all_rows": 392,
+    "fit_rows": 392,
+    "test_rows": 71,
+    "train_rows": 321
+  },
+  "settings": {
+    "base_ef_values": [
+      5,
+      10,
+      20,
+      40,
+      80,
+      160,
+      320,
+      640
+    ],
+    "ensure_filter_index": true,
+    "hnsw_ef_construction": 64,
+    "hnsw_m": 16,
+    "latency_statistic": "median",
+    "max_ef_search": 5000,
+    "n_values": [
+      10000,
+      20000,
+      50000,
+      100000,
+      200000,
+      500000,
+      1000000
+    ],
+    "query_limit": 2,
+    "repeats": 1,
+    "rho_values": [
+      1.0,
+      0.5,
+      0.2,
+      0.1,
+      0.05,
+      0.02,
+      0.01
+    ],
+    "seed": 17,
+    "source_table": "documentblocks",
+    "table_prefix": "kmeans_train_latency_hnsw",
+    "test_fraction": 0.2,
+    "topk": 10
+  }
+}

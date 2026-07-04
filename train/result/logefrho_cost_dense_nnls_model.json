@@ -1,0 +1,92 @@
+{
+  "fit_method": "nonnegative_least_squares",
+  "fit_quality": {
+    "all": {
+      "mae_ms": 9.68644244157896,
+      "pearson": 0.8274799265170889,
+      "r2": 0.6821677838978055,
+      "rmse_ms": 17.652336697925545,
+      "sample_count": 1001
+    },
+    "test": {
+      "mae_ms": 9.563943214991365,
+      "pearson": 0.8240889072574962,
+      "r2": 0.676256233128129,
+      "rmse_ms": 17.19282769917526,
+      "sample_count": 186
+    },
+    "train": {
+      "mae_ms": 9.71439932028484,
+      "pearson": 0.8281881059617632,
+      "r2": 0.683380727269939,
+      "rmse_ms": 17.755539620115993,
+      "sample_count": 815
+    }
+  },
+  "model": "T_ms = a*ln(N) + b*(route_ef*ln(N)) + c, route_ef=ceil(base_ef/rho)",
+  "parameters": {
+    "a": 0.12182708246220021,
+    "b": 0.001133669401870078,
+    "c": 0.0
+  },
+  "prediction_csv": "/data/Multitenanthakes/controller/kmeans/train/result/logefrho_cost_dense_nnls_predictions.csv",
+  "raw_csv": "/data/Multitenanthakes/controller/kmeans/train/result/logefrho_cost_dense_nnls_raw.csv",
+  "report": "/data/Multitenanthakes/controller/kmeans/train/result/logefrho_cost_dense_nnls_report.md",
+  "sample_counts": {
+    "all_rows": 1001,
+    "fit_rows": 1001,
+    "test_rows": 186,
+    "train_rows": 815
+  },
+  "settings": {
+    "base_ef_values": [
+      5,
+      10,
+      20,
+      30,
+      40,
+      60,
+      80,
+      120,
+      160,
+      240,
+      320,
+      480,
+      640
+    ],
+    "ensure_filter_index": true,
+    "hnsw_ef_construction": 64,
+    "hnsw_m": 16,
+    "latency_statistic": "median",
+    "max_ef_search": 5000,
+    "n_values": [
+      10000,
+      20000,
+      50000,
+      100000,
+      200000,
+      500000,
+      1000000
+    ],
+    "query_limit": 2,
+    "repeats": 1,
+    "rho_values": [
+      1.0,
+      0.8,
+      0.5,
+      0.3,
+      0.2,
+      0.1,
+      0.07,
+      0.05,
+      0.03,
+      0.02,
+      0.01
+    ],
+    "seed": 17,
+    "source_table": "documentblocks",
+    "table_prefix": "kmeans_train_latency_hnsw",
+    "test_fraction": 0.2,
+    "topk": 10
+  }
+}

@@ -5,7 +5,6 @@
 /basic_benchmark/ground_truth_cache.json
 /db_snapshots/
 /sift-*.hdf5
-/train/
 
 # Local config / secrets
 /config.json

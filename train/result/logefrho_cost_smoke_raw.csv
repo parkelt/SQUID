@@ -1,0 +1,9 @@
+table_name,table_vectors,rho,filter_threshold,topk,base_ef,route_ef,query_count,fit_query_count,avg_ms,std_ms,plan_kind_counts,use_in_fit,split,log_n,search_work
+kmeans_train_latency_hnsw_10000,10000,1.0,1000000,10,10,10,1,1,1.095,0.0,"{""hnsw"": 1}",True,train,9.210340371976184,92.10340371976184
+kmeans_train_latency_hnsw_10000,10000,1.0,1000000,10,40,40,1,1,1.339,0.0,"{""hnsw"": 1}",True,train,9.210340371976184,368.4136148790474
+kmeans_train_latency_hnsw_10000,10000,0.1,100000,10,10,100,1,1,1.936,0.0,"{""hnsw"": 1}",True,train,9.210340371976184,921.0340371976183
+kmeans_train_latency_hnsw_10000,10000,0.1,100000,10,40,400,1,1,5.596,0.0,"{""hnsw"": 1}",True,train,9.210340371976184,3684.1361487904733
+kmeans_train_latency_hnsw_100000,100000,1.0,1000000,10,10,10,1,1,1.308,0.0,"{""hnsw"": 1}",True,train,11.512925464970229,115.12925464970229
+kmeans_train_latency_hnsw_100000,100000,1.0,1000000,10,40,40,1,1,3.439,0.0,"{""hnsw"": 1}",True,train,11.512925464970229,460.51701859880916
+kmeans_train_latency_hnsw_100000,100000,0.1,100000,10,10,100,1,1,5.136,0.0,"{""hnsw"": 1}",True,train,11.512925464970229,1151.2925464970228
+kmeans_train_latency_hnsw_100000,100000,0.1,100000,10,40,400,1,1,11.504,0.0,"{""hnsw"": 1}",True,test,11.512925464970229,4605.170185988091

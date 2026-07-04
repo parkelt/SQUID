@@ -1,0 +1,86 @@
+{
+  "efs_model": {
+    "h": 2.22087246219851,
+    "lambda0": 0.07626788754243294,
+    "lambda1": 0.031809305747412114,
+    "required_ef": "ef*=ceil(k/rho * lambda(N) * (R/(1-R))^(1/h)), lambda(N)=lambda0+lambda1*log1p(N)",
+    "source": "/data/Multitenanthakes/controller/kmeans/train/result/hnsw_only_main_model.json",
+    "target_recall": 0.99
+  },
+  "fit_quality": {
+    "entry": {
+      "mae_ms": 0.02526822416260796,
+      "r2": 0.16216859962062635,
+      "rmse_ms": 0.02749920256406178,
+      "sample_count": 3
+    },
+    "hnsw_total_on_search_samples": {
+      "mae_ms": 1.345851949964251,
+      "pearson": 0.9412147325141313,
+      "r2": 0.885885006912391,
+      "rmse_ms": 1.6701829794933933,
+      "sample_count": 18
+    },
+    "scan": {
+      "mae_ms": 0.31129174234424517,
+      "pearson": 0.9580099688667555,
+      "r2": 0.9177831004480818,
+      "rmse_ms": 0.342922116773358,
+      "sample_count": 5
+    },
+    "search_residual": {
+      "mae_ms": 1.345851949964251,
+      "r2": 0.8856556779967232,
+      "rmse_ms": 1.6701829794933931,
+      "sample_count": 18
+    }
+  },
+  "model": "Cost(N,rho)=min(s1*N+s2, a*log2(1+N)+b*min(N,ef*/rho)*log2(1+N)+c)",
+  "parameters": {
+    "a": 0.008694776461862152,
+    "b": 1.2945575253634736e-05,
+    "c": 2.3213333039824526,
+    "c1_entry": 0.11167507830511517,
+    "c2_search": 2.2096582256773374,
+    "s1": 0.0006581653247096093,
+    "s2": 0.41861233500528
+  },
+  "raw_csv": "/data/Multitenanthakes/controller/kmeans/train/result/latency_cost_forced_hnsw_raw.csv",
+  "report": "/data/Multitenanthakes/controller/kmeans/train/result/latency_cost_forced_hnsw_report.md",
+  "sample_counts": {
+    "all_rows": 26,
+    "entry_used": 3,
+    "scan_used": 5,
+    "search_used": 18
+  },
+  "settings": {
+    "force_hnsw_training": true,
+    "hnsw_ef_construction": 64,
+    "hnsw_m": 16,
+    "hnsw_n_values": [
+      10000,
+      50000,
+      100000
+    ],
+    "query_limit": 10,
+    "repeats": 2,
+    "rho_values": [
+      1.0,
+      0.5,
+      0.2,
+      0.1,
+      0.05,
+      0.02
+    ],
+    "scan_n_values": [
+      200,
+      500,
+      1000,
+      2000,
+      5000
+    ],
+    "source_table": "documentblocks",
+    "target_recall": 0.99,
+    "topk": 10
+  }
+}

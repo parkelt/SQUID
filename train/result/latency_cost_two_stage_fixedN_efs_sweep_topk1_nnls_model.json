@@ -1,0 +1,175 @@
+{
+  "candidate_parameters": {
+    "joint_old_same_form": {
+      "a": 0.10556223631633961,
+      "b": 8.5558727375036e-06,
+      "c": -0.28726775974703284
+    },
+    "joint_old_with_inverse_selectivity": {
+      "a": 0.16889369024350326,
+      "b": 4.813839361769272e-06,
+      "c": -1.618468017781052,
+      "d_inverse_selectivity": 0.024568132272389343
+    },
+    "old_two_stage_effective_work": {
+      "a": 0.0,
+      "b": 0.000510722526596539,
+      "c": 1.165524831045744,
+      "c1_entry": 0.32742856853007213,
+      "c2_search_fixed_n": 2.003621093561416,
+      "c_from_fixed_n_sweep": 2.003621093561416,
+      "entry_slope_a_plus_b": 1.7450663864872848e-10
+    },
+    "two_stage_routeef_graph_work": {
+      "a": 0.0,
+      "b_graph": 0.000510722526596539,
+      "c": 1.165524831045744,
+      "c1_entry": 0.32742856853007213,
+      "c2_search_fixed_n": 2.003621093561416,
+      "c_from_fixed_n_sweep": 2.003621093561416,
+      "entry_slope_a_plus_b": 1.7450663864872848e-10
+    }
+  },
+  "efs_model": {
+    "base_ef": "base_ef=ceil(k * lambda(N) * (R/(1-R))^(1/h)), route_ef=ceil(base_ef/rho), lambda(N)=lambda0+lambda1*log1p(N)",
+    "h": 2.22087246219851,
+    "lambda0": 0.07626788754243294,
+    "lambda1": 0.031809305747412114,
+    "source": "/data/Multitenanthakes/controller/kmeans/train/result/hnsw_only_main_model.json",
+    "target_recall": 0.99
+  },
+  "fit_quality": {
+    "entry": {
+      "mae_ms": 0.06361224506358616,
+      "pearson": -0.34770472931514546,
+      "r2": -3.6765523958592894e-09,
+      "rmse_ms": 0.07365044314221801,
+      "sample_count": 7
+    },
+    "joint_old_same_form_on_search_samples": {
+      "mae_ms": 0.7098585590313627,
+      "pearson": 0.9093342302431123,
+      "r2": 0.8268887422918333,
+      "rmse_ms": 0.8183293042245697,
+      "sample_count": 49
+    },
+    "joint_old_with_inverse_selectivity_on_search_samples": {
+      "mae_ms": 0.5928055882097891,
+      "pearson": 0.9284626812204646,
+      "r2": 0.8620429504190941,
+      "rmse_ms": 0.7305288916515815,
+      "sample_count": 49
+    },
+    "old_two_stage_effective_work_on_search_samples": {
+      "mae_ms": 50.76709175609528,
+      "pearson": 0.9016912975141586,
+      "r2": -3326.6598799580784,
+      "rmse_ms": 113.45794494391455,
+      "sample_count": 49
+    },
+    "scan": {
+      "mae_ms": 0.31932106652587117,
+      "pearson": 0.9457768229585093,
+      "r2": 0.8944937988454913,
+      "rmse_ms": 0.376896742150505,
+      "sample_count": 5
+    },
+    "search_residual_effective_work": {
+      "mae_ms": 0.7840977573654654,
+      "pearson": 0.9957398799812243,
+      "r2": 0.9914979085850228,
+      "rmse_ms": 0.9526247217651448,
+      "sample_count": 10
+    },
+    "search_residual_routeef_graph_work": {
+      "mae_ms": 0.7840977573654654,
+      "pearson": 0.9957398799812243,
+      "r2": 0.9914979085850228,
+      "rmse_ms": 0.9526247217651448,
+      "sample_count": 10
+    },
+    "separated_graph_filter_on_search_samples": {
+      "mae_ms": 0.4381270642483967,
+      "pearson": 0.9597716177798452,
+      "r2": 0.9210603436424151,
+      "rmse_ms": 0.5526027774000289,
+      "sample_count": 49
+    },
+    "two_stage_routeef_graph_work_on_search_samples": {
+      "mae_ms": 0.7479572659306587,
+      "pearson": 0.9546066600436993,
+      "r2": 0.708186791986075,
+      "rmse_ms": 1.0624730433622702,
+      "sample_count": 49
+    }
+  },
+  "model": "Cost(N,rho)=min(s1*N+s2, a*log2(1+N)+b*route_ef*log2(1+N)+c)",
+  "parameters": {
+    "a": 0.0,
+    "b_graph": 0.000510722526596539,
+    "c": 1.165524831045744,
+    "d_filter": 0.0,
+    "s1": 0.0006304085269271383,
+    "s2": 0.7105891631467792
+  },
+  "prediction_csv": "/data/Multitenanthakes/controller/kmeans/train/result/latency_cost_two_stage_fixedN_efs_sweep_topk1_nnls_predictions.csv",
+  "raw_csv": "/data/Multitenanthakes/controller/kmeans/train/result/latency_cost_two_stage_fixedN_efs_sweep_topk1_nnls_raw.csv",
+  "report": "/data/Multitenanthakes/controller/kmeans/train/result/latency_cost_two_stage_fixedN_efs_sweep_topk1_nnls_report.md",
+  "sample_counts": {
+    "all_rows": 71,
+    "efs_sweep_used": 10,
+    "entry_used": 7,
+    "pure_search_used": 7,
+    "scan_used": 5,
+    "search_used": 49
+  },
+  "settings": {
+    "efs_sweep_n": 100000,
+    "efs_sweep_values": [
+      10,
+      20,
+      40,
+      80,
+      160,
+      320,
+      640,
+      1000,
+      2000,
+      4000
+    ],
+    "force_hnsw_training": true,
+    "hnsw_ef_construction": 64,
+    "hnsw_m": 16,
+    "hnsw_n_values": [
+      10000,
+      20000,
+      50000,
+      100000,
+      200000,
+      500000,
+      1000000
+    ],
+    "latency_statistic": "median",
+    "query_limit": 10,
+    "repeats": 5,
+    "rho_values": [
+      1.0,
+      0.5,
+      0.2,
+      0.1,
+      0.05,
+      0.02,
+      0.01
+    ],
+    "scan_n_values": [
+      200,
+      500,
+      1000,
+      2000,
+      5000
+    ],
+    "source_table": "documentblocks",
+    "target_recall": 0.99,
+    "topk": 1
+  }
+}

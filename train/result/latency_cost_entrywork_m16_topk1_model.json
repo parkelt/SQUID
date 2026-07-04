@@ -1,0 +1,177 @@
+{
+  "candidate_parameters": {
+    "joint_old_same_form": {
+      "a": 0.17370368617610132,
+      "b": 8.129777534123327e-06,
+      "c": -1.4792029714231414
+    },
+    "joint_old_with_inverse_selectivity": {
+      "a": 0.17223811848812937,
+      "b": 8.21637278597237e-06,
+      "c": -1.4483973612023746,
+      "d_inverse_selectivity": -0.0005685367787962602
+    },
+    "old_two_stage_effective_work": {
+      "a": 1.6291679660216908e-23,
+      "b": 0.0005212659616223213,
+      "c": 0.3126276538749833,
+      "c1_entry": 0.3126276538749833,
+      "c2_search_fixed_n": 1.878894523693441,
+      "c_from_fixed_n_sweep": 1.878894523693441,
+      "entry_slope_a_plus_b": 1.6291679660216908e-23
+    },
+    "two_stage_routeef_graph_work": {
+      "a": 1.6291679660216908e-23,
+      "b_graph": 0.0005212659616223213,
+      "c": 0.3126276538749833,
+      "c1_entry": 0.3126276538749833,
+      "c2_search_fixed_n": 1.878894523693441,
+      "c_from_fixed_n_sweep": 1.878894523693441,
+      "entry_slope_a_plus_b": 1.6291679660216908e-23
+    }
+  },
+  "efs_model": {
+    "base_ef": "base_ef=ceil(k * lambda(N) * (R/(1-R))^(1/h)), route_ef=ceil(base_ef/rho), lambda(N)=lambda0+lambda1*log1p(N)",
+    "h": 2.22087246219851,
+    "lambda0": 0.07626788754243294,
+    "lambda1": 0.031809305747412114,
+    "source": "/data/Multitenanthakes/controller/kmeans/train/result/hnsw_only_main_model.json",
+    "target_recall": 0.99
+  },
+  "fit_quality": {
+    "entry": {
+      "mae_ms": 0.06975510409709339,
+      "pearson": null,
+      "r2": 1.1102230246251565e-16,
+      "rmse_ms": 0.08324601694443064,
+      "sample_count": 7
+    },
+    "joint_old_same_form_on_search_samples": {
+      "mae_ms": 0.7910521545871585,
+      "pearson": 0.8782205110370855,
+      "r2": 0.7712712660062399,
+      "rmse_ms": 0.9570812116126752,
+      "sample_count": 49
+    },
+    "joint_old_with_inverse_selectivity_on_search_samples": {
+      "mae_ms": 0.7928396321445378,
+      "pearson": 0.8782308640814246,
+      "r2": 0.771289450625206,
+      "rmse_ms": 0.9570431654459708,
+      "sample_count": 49
+    },
+    "old_two_stage_effective_work_on_search_samples": {
+      "mae_ms": 51.26541061729982,
+      "pearson": 0.8573614659509977,
+      "r2": -3333.7549933746686,
+      "rmse_ms": 115.56342198304665,
+      "sample_count": 49
+    },
+    "scan": {
+      "mae_ms": 0.36440380147835266,
+      "pearson": 0.9400323092362214,
+      "r2": 0.8836607424079828,
+      "rmse_ms": 0.40702620316392174,
+      "sample_count": 5
+    },
+    "search_residual_effective_work": {
+      "mae_ms": 0.7816664747147761,
+      "pearson": 0.9958336043416953,
+      "r2": 0.9916845675361722,
+      "rmse_ms": 0.9614680558047436,
+      "sample_count": 10
+    },
+    "search_residual_routeef_graph_work": {
+      "mae_ms": 0.7816664747147761,
+      "pearson": 0.9958336043416953,
+      "r2": 0.9916845675361722,
+      "rmse_ms": 0.9614680558047436,
+      "sample_count": 10
+    },
+    "separated_graph_filter_on_search_samples": {
+      "mae_ms": 0.5694258041768966,
+      "pearson": 0.8818479736586279,
+      "r2": 0.7768766920148241,
+      "rmse_ms": 0.9452809323757817,
+      "sample_count": 49
+    },
+    "two_stage_routeef_graph_work_on_search_samples": {
+      "mae_ms": 1.2574469292723585,
+      "pearson": 0.8700995642741967,
+      "r2": 0.3544340526750184,
+      "rmse_ms": 1.6078988869652469,
+      "sample_count": 49
+    }
+  },
+  "model": "Cost(N,rho)=min(s1*N+s2, a*entry_work+b*route_ef*log2(1+N)+c), entry_work=16*ln(N)/ln(16)",
+  "parameters": {
+    "a": 1.6291679660216908e-23,
+    "b_graph": 0.0005212659616223213,
+    "c": 0.3126276538749833,
+    "d_filter": 0.0,
+    "s1": 0.0006443947993664202,
+    "s2": 0.6806530491024286
+  },
+  "prediction_csv": "/data/Multitenanthakes/controller/kmeans/train/result/latency_cost_entrywork_m16_topk1_predictions.csv",
+  "raw_csv": "/data/Multitenanthakes/controller/kmeans/train/result/latency_cost_entrywork_m16_topk1_raw.csv",
+  "report": "/data/Multitenanthakes/controller/kmeans/train/result/latency_cost_entrywork_m16_topk1_report.md",
+  "sample_counts": {
+    "all_rows": 71,
+    "efs_sweep_used": 10,
+    "entry_used": 7,
+    "pure_search_used": 7,
+    "scan_used": 5,
+    "search_used": 49
+  },
+  "settings": {
+    "efs_sweep_n": 100000,
+    "efs_sweep_values": [
+      10,
+      20,
+      40,
+      80,
+      160,
+      320,
+      640,
+      1000,
+      2000,
+      4000
+    ],
+    "entry_work": "continuous_hnsw_entry_work=m*ln(N)/ln(m)",
+    "entry_work_m": 16,
+    "force_hnsw_training": true,
+    "hnsw_ef_construction": 64,
+    "hnsw_m": 16,
+    "hnsw_n_values": [
+      10000,
+      20000,
+      50000,
+      100000,
+      200000,
+      500000,
+      1000000
+    ],
+    "latency_statistic": "median",
+    "query_limit": 10,
+    "repeats": 5,
+    "rho_values": [
+      1.0,
+      0.5,
+      0.2,
+      0.1,
+      0.05,
+      0.02,
+      0.01
+    ],
+    "scan_n_values": [
+      200,
+      500,
+      1000,
+      2000,
+      5000
+    ],
+    "source_table": "documentblocks",
+    "target_recall": 0.99,
+    "topk": 1
+  }
+}

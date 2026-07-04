@@ -1,0 +1,95 @@
+{
+  "cost_latency_quality": {
+    "all_candidate_cost_vs_candidate_latency": {
+      "intercept_ms": -1.6041150938202315,
+      "mae_ms": 5.219703899655708,
+      "pearson": 0.9450399424538645,
+      "r2": 0.8931004928332035,
+      "rmse_ms": 6.777287380773422,
+      "sample_count": 12,
+      "slope_ms_per_cost": 0.004337598885479435,
+      "spearman": 0.9300699300699302
+    },
+    "default_plan_cost_vs_default_latency": {
+      "intercept_ms": 0.7986625125532478,
+      "mae_ms": 0.33155343167415924,
+      "pearson": 0.597644870581719,
+      "r2": 0.35717939133263965,
+      "rmse_ms": 0.46521253544889424,
+      "sample_count": 4,
+      "slope_ms_per_cost": 0.00032767319361288615,
+      "spearman": 0.7999999999999999
+    },
+    "filter_cost_vs_filter_latency": {
+      "intercept_ms": -3.816805803059654,
+      "mae_ms": 4.581256293845542,
+      "pearson": 0.9756661484270702,
+      "r2": 0.9519244331865138,
+      "rmse_ms": 5.445373471821373,
+      "sample_count": 4,
+      "slope_ms_per_cost": 0.00540970497220678,
+      "spearman": 0.7999999999999999
+    },
+    "hnsw_cost_vs_hnsw_latency": {
+      "intercept_ms": -0.4706101834597412,
+      "mae_ms": 0.6960393133004052,
+      "pearson": 0.999046434002814,
+      "r2": 0.9980937772937394,
+      "rmse_ms": 0.8071849842207262,
+      "sample_count": 4,
+      "slope_ms_per_cost": 0.0037781592528732173,
+      "spearman": 1.0
+    },
+    "seq_cost_vs_seq_latency": {
+      "intercept_ms": -0.27747132019883897,
+      "mae_ms": 6.828378475968593,
+      "pearson": 0.8890692658872342,
+      "r2": 0.7904441595452654,
+      "rmse_ms": 8.236151099746325,
+      "sample_count": 4,
+      "slope_ms_per_cost": 0.0039224001448126405,
+      "spearman": 1.0
+    }
+  },
+  "default_actual_best_rate": 0.5,
+  "default_hnsw_rate": 1.0,
+  "hnsw_actual_best_rate": 0.5,
+  "pg_cost_best_actual_best_rate": 1.0,
+  "plan_counts": {
+    "actual_best": {
+      "filter": 2,
+      "hnsw": 2
+    },
+    "default": {
+      "hnsw": 4
+    },
+    "pg_cost_best": {
+      "filter": 2,
+      "hnsw": 2
+    }
+  },
+  "raw_csv": "/data/Multitenanthakes/controller/kmeans/train/result/pg_cost_eval_smoke2_raw.csv",
+  "report": "/data/Multitenanthakes/controller/kmeans/train/result/pg_cost_eval_smoke2_report.md",
+  "sample_count": 4,
+  "settings": {
+    "efs_model_json": "/data/Multitenanthakes/controller/kmeans/train/result/hnsw_only_main_model.json",
+    "ensure_filter_index": true,
+    "hnsw_ef_construction": 64,
+    "hnsw_m": 16,
+    "n_values": [
+      10000,
+      100000
+    ],
+    "query_limit": 2,
+    "repeats": 1,
+    "rho_values": [
+      1.0,
+      0.01
+    ],
+    "source_table": "documentblocks",
+    "table_prefix": "kmeans_train_latency_hnsw",
+    "target_recall": 0.99,
+    "topk": 10,
+    "warmup": true
+  }
+}

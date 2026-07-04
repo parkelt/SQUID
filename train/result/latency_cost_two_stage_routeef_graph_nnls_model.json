@@ -1,0 +1,153 @@
+{
+  "candidate_parameters": {
+    "joint_old_same_form": {
+      "a": 0.10076379689501991,
+      "b": 1.2722085005693529e-05,
+      "c": 2.196741730751975
+    },
+    "joint_old_with_inverse_selectivity": {
+      "a": 0.4673033306351015,
+      "b": 1.117789418635103e-05,
+      "c": -5.576204457574881,
+      "d_inverse_selectivity": 0.10057732990633714
+    },
+    "old_two_stage_effective_work": {
+      "a": 3.218494240399559e-17,
+      "b": 1.2767277153363963e-05,
+      "c": 3.8406508600442497,
+      "c1_entry": 0.29807142857142804,
+      "c2_search": 3.542579431472822
+    },
+    "two_stage_routeef_graph_work": {
+      "a": 3.218494240399559e-17,
+      "b_graph": 0.0008893933934518831,
+      "c": -1.8699870767209845,
+      "c1_entry": 0.29807142857142804,
+      "c2_search": -2.1680585052924126
+    }
+  },
+  "efs_model": {
+    "base_ef": "base_ef=ceil(k * lambda(N) * (R/(1-R))^(1/h)), route_ef=ceil(base_ef/rho), lambda(N)=lambda0+lambda1*log1p(N)",
+    "h": 2.22087246219851,
+    "lambda0": 0.07626788754243294,
+    "lambda1": 0.031809305747412114,
+    "source": "/data/Multitenanthakes/controller/kmeans/train/result/hnsw_only_main_model.json",
+    "target_recall": 0.99
+  },
+  "fit_quality": {
+    "entry": {
+      "mae_ms": 0.08310204081632658,
+      "r2": -8.881784197001252e-16,
+      "rmse_ms": 0.09780133966779972,
+      "sample_count": 7
+    },
+    "joint_old_same_form_on_search_samples": {
+      "mae_ms": 3.475510189755634,
+      "pearson": 0.964104466627839,
+      "r2": 0.9294974225717502,
+      "rmse_ms": 5.708129338762804,
+      "sample_count": 49
+    },
+    "joint_old_with_inverse_selectivity_on_search_samples": {
+      "mae_ms": 2.621643544844671,
+      "pearson": 0.9707237396065235,
+      "r2": 0.9423045786356736,
+      "rmse_ms": 5.163711652035505,
+      "sample_count": 49
+    },
+    "old_two_stage_effective_work_on_search_samples": {
+      "mae_ms": 3.4782311957951286,
+      "pearson": 0.9640537762079497,
+      "r2": 0.9293996834208077,
+      "rmse_ms": 5.712084616070436,
+      "sample_count": 49
+    },
+    "scan": {
+      "mae_ms": 0.35889947201689554,
+      "pearson": 0.7588541260800465,
+      "r2": 0.5758595846687111,
+      "rmse_ms": 0.4190900698048434,
+      "sample_count": 5
+    },
+    "search_residual_effective_work": {
+      "mae_ms": 3.478231195795129,
+      "r2": 0.9293996834208077,
+      "rmse_ms": 5.712084616070436,
+      "sample_count": 49
+    },
+    "search_residual_routeef_graph_work": {
+      "mae_ms": 6.096868529013682,
+      "r2": 0.745868820224477,
+      "rmse_ms": 10.837279751801661,
+      "sample_count": 49
+    },
+    "separated_graph_filter_on_search_samples": {
+      "mae_ms": 5.505362263182829,
+      "pearson": 0.8636369724742432,
+      "r2": 0.7410735343026111,
+      "rmse_ms": 10.93904804202306,
+      "sample_count": 49
+    },
+    "two_stage_routeef_graph_work_on_search_samples": {
+      "mae_ms": 6.096868529013683,
+      "pearson": 0.8636369724742435,
+      "r2": 0.745868820224477,
+      "rmse_ms": 10.837279751801661,
+      "sample_count": 49
+    }
+  },
+  "model": "Cost(N,rho)=min(s1*N+s2, a*log2(1+N)+b*route_ef*log2(1+N)+c)",
+  "parameters": {
+    "a": 3.218494240399559e-17,
+    "b_graph": 0.0008893933934518831,
+    "c": -1.8699870767209845,
+    "d_filter": 0.0,
+    "s1": 0.0002805180834213304,
+    "s2": 0.6370985348468853
+  },
+  "prediction_csv": "/data/Multitenanthakes/controller/kmeans/train/result/latency_cost_two_stage_routeef_graph_nnls_predictions.csv",
+  "raw_csv": "/data/Multitenanthakes/controller/kmeans/train/result/latency_cost_two_stage_routeef_graph_nnls_raw.csv",
+  "report": "/data/Multitenanthakes/controller/kmeans/train/result/latency_cost_two_stage_routeef_graph_nnls_report.md",
+  "sample_counts": {
+    "all_rows": 61,
+    "entry_used": 7,
+    "scan_used": 5,
+    "search_used": 49
+  },
+  "settings": {
+    "force_hnsw_training": true,
+    "hnsw_ef_construction": 64,
+    "hnsw_m": 16,
+    "hnsw_n_values": [
+      10000,
+      20000,
+      50000,
+      100000,
+      200000,
+      500000,
+      1000000
+    ],
+    "latency_statistic": "median",
+    "query_limit": 10,
+    "repeats": 5,
+    "rho_values": [
+      1.0,
+      0.5,
+      0.2,
+      0.1,
+      0.05,
+      0.02,
+      0.01
+    ],
+    "scan_n_values": [
+      200,
+      500,
+      1000,
+      2000,
+      5000
+    ],
+    "source_table": "documentblocks",
+    "target_recall": 0.99,
+    "topk": 10
+  }
+}

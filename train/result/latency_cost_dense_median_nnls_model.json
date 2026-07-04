@@ -1,0 +1,133 @@
+{
+  "candidate_parameters": {
+    "joint_old_same_form": {
+      "a": 0.5519370915858917,
+      "b": 8.726324492711066e-06,
+      "c": -7.07459473600134
+    },
+    "joint_old_with_inverse_selectivity": {
+      "a": 0.5892652731106234,
+      "b": 8.569064961497297e-06,
+      "c": -7.866187237195457,
+      "d_inverse_selectivity": 0.01024273913841688
+    },
+    "old_two_stage_effective_work": {
+      "a": 0.006270308784750255,
+      "b": 8.971053794498769e-06,
+      "c": 1.8276760541010015,
+      "c1_entry": 0.039495039619306144,
+      "c2_search": 1.7881810144816954
+    }
+  },
+  "efs_model": {
+    "h": 2.22087246219851,
+    "lambda0": 0.07626788754243294,
+    "lambda1": 0.031809305747412114,
+    "required_ef": "ef*=ceil(k/rho * lambda(N) * (R/(1-R))^(1/h)), lambda(N)=lambda0+lambda1*log1p(N)",
+    "source": "/data/Multitenanthakes/controller/kmeans/train/result/hnsw_only_main_model.json",
+    "target_recall": 0.99
+  },
+  "fit_quality": {
+    "entry": {
+      "mae_ms": 0.019282094043497684,
+      "r2": 0.28547938040111254,
+      "rmse_ms": 0.022134642853294893,
+      "sample_count": 7
+    },
+    "joint_old_same_form_on_search_samples": {
+      "mae_ms": 2.9557647171041257,
+      "pearson": 0.9233342432393026,
+      "r2": 0.8525461247382957,
+      "rmse_ms": 6.077506756548851,
+      "sample_count": 49
+    },
+    "joint_old_with_inverse_selectivity_on_search_samples": {
+      "mae_ms": 2.951384359386266,
+      "pearson": 0.9234669376056726,
+      "r2": 0.8527911848507992,
+      "rmse_ms": 6.072454417952748,
+      "sample_count": 49
+    },
+    "old_two_stage_effective_work_on_search_samples": {
+      "mae_ms": 2.903422101295283,
+      "pearson": 0.9204661835496539,
+      "r2": 0.847257990699591,
+      "rmse_ms": 6.185525542648545,
+      "sample_count": 49
+    },
+    "scan": {
+      "mae_ms": 0.24202703273495244,
+      "pearson": 0.9797014121744937,
+      "r2": 0.9598148570166971,
+      "rmse_ms": 0.2530234981611395,
+      "sample_count": 5
+    },
+    "search_residual": {
+      "mae_ms": 2.903422101295283,
+      "r2": 0.8471581705351616,
+      "rmse_ms": 6.185525542648546,
+      "sample_count": 49
+    },
+    "separated_graph_filter_on_search_samples": {
+      "mae_ms": 5.065860465520206,
+      "pearson": 0.7759604751942021,
+      "r2": 0.5964255097654068,
+      "rmse_ms": 10.054470595873955,
+      "sample_count": 49
+    }
+  },
+  "model": "Cost(N,rho)=min(s1*N+s2, a*log2(1+N)+b*min(N,ef*)*log2(1+N)+d*(min(N,k/rho)-k)+c)",
+  "parameters": {
+    "a": 3.1029661196009467e-21,
+    "b_graph": 0.0005537045898723041,
+    "c": 1.3567668438687647e-21,
+    "d_filter": 1.6851887013388314e-31,
+    "s1": 0.0007103491288278774,
+    "s2": 0.18119251583949253
+  },
+  "prediction_csv": "/data/Multitenanthakes/controller/kmeans/train/result/latency_cost_dense_median_nnls_predictions.csv",
+  "raw_csv": "/data/Multitenanthakes/controller/kmeans/train/result/latency_cost_dense_median_nnls_raw.csv",
+  "report": "/data/Multitenanthakes/controller/kmeans/train/result/latency_cost_dense_median_nnls_report.md",
+  "sample_counts": {
+    "all_rows": 61,
+    "entry_used": 7,
+    "scan_used": 5,
+    "search_used": 49
+  },
+  "settings": {
+    "force_hnsw_training": true,
+    "hnsw_ef_construction": 64,
+    "hnsw_m": 16,
+    "hnsw_n_values": [
+      10000,
+      20000,
+      50000,
+      100000,
+      200000,
+      500000,
+      1000000
+    ],
+    "latency_statistic": "median",
+    "query_limit": 10,
+    "repeats": 5,
+    "rho_values": [
+      1.0,
+      0.5,
+      0.2,
+      0.1,
+      0.05,
+      0.02,
+      0.01
+    ],
+    "scan_n_values": [
+      200,
+      500,
+      1000,
+      2000,
+      5000
+    ],
+    "source_table": "documentblocks",
+    "target_recall": 0.99,
+    "topk": 10
+  }
+}

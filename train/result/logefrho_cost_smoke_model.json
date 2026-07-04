@@ -1,0 +1,67 @@
+{
+  "fit_method": "ordinary_least_squares",
+  "fit_quality": {
+    "all": {
+      "mae_ms": 0.7428735613810747,
+      "pearson": 0.970493671097899,
+      "r2": 0.8926692838547375,
+      "rmse_ms": 1.083090423670142,
+      "sample_count": 8
+    },
+    "test": {
+      "mae_ms": 2.5029424552429678,
+      "pearson": null,
+      "r2": null,
+      "rmse_ms": 2.5029424552429678,
+      "sample_count": 1
+    },
+    "train": {
+      "mae_ms": 0.49143514797223276,
+      "pearson": 0.925280565049331,
+      "r2": 0.8561441240580091,
+      "rmse_ms": 0.6676138739153737,
+      "sample_count": 7
+    }
+  },
+  "model": "T_ms = a*ln(N) + b*(route_ef*ln(N)) + c, route_ef=ceil(base_ef/rho)",
+  "parameters": {
+    "a": 0.7735344582286611,
+    "b": 0.0014162279055799998,
+    "c": -6.426557544757042
+  },
+  "prediction_csv": "/data/Multitenanthakes/controller/kmeans/train/result/logefrho_cost_smoke_predictions.csv",
+  "raw_csv": "/data/Multitenanthakes/controller/kmeans/train/result/logefrho_cost_smoke_raw.csv",
+  "report": "/data/Multitenanthakes/controller/kmeans/train/result/logefrho_cost_smoke_report.md",
+  "sample_counts": {
+    "all_rows": 8,
+    "fit_rows": 8,
+    "test_rows": 1,
+    "train_rows": 7
+  },
+  "settings": {
+    "base_ef_values": [
+      10,
+      40
+    ],
+    "ensure_filter_index": true,
+    "hnsw_ef_construction": 64,
+    "hnsw_m": 16,
+    "latency_statistic": "median",
+    "max_ef_search": 10000,
+    "n_values": [
+      10000,
+      100000
+    ],
+    "query_limit": 1,
+    "repeats": 1,
+    "rho_values": [
+      1.0,
+      0.1
+    ],
+    "seed": 17,
+    "source_table": "documentblocks",
+    "table_prefix": "kmeans_train_latency_hnsw",
+    "test_fraction": 0.2,
+    "topk": 10
+  }
+}
