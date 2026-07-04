@@ -296,14 +296,17 @@ def _repair_routes_greedy(
     requirements = _tenant_requirements(patterns_by_id)
     partitions_by_id = {str(partition.partition_id): partition for partition in partitions}
     existing_route_list = list(existing_routes)
-    route_map = (
+    existing_route_map = (
         _routes_from_existing_routes(existing_route_list, partitions, patterns_by_id)
         if existing_route_list
-        else _routes_from_partition_metadata(partitions, patterns_by_id)
+        else {}
     )
+    metadata_route_map = _routes_from_partition_metadata(partitions, patterns_by_id)
+    route_map: dict[int, dict[str, set[int]]] = {}
     repaired_count = 0
     fallback_repaired_count = 0
     affected_preserved_count = 0
+    affected_metadata_rerouted_count = 0
 
     def route_cover(by_partition: dict[str, set[int]]) -> set[int]:
         covered: set[int] = set()
@@ -351,20 +354,38 @@ def _repair_routes_greedy(
     for tenant_id, required in sorted(requirements.items()):
         existing = {
             str(partition_id): set(pattern_ids) & set(required)
-            for partition_id, pattern_ids in route_map.get(int(tenant_id), {}).items()
+            for partition_id, pattern_ids in existing_route_map.get(int(tenant_id), {}).items()
+            if str(partition_id) in partitions_by_id and set(pattern_ids) & set(required)
+        }
+        metadata_route = {
+            str(partition_id): set(pattern_ids) & set(required)
+            for partition_id, pattern_ids in metadata_route_map.get(int(tenant_id), {}).items()
             if str(partition_id) in partitions_by_id and set(pattern_ids) & set(required)
         }
         existing_cover = route_cover(existing)
         route_complete = existing_cover == set(required)
-        needs_repair = int(tenant_id) in affected_tenant_ids or not route_complete
-        if not needs_repair or route_complete:
-            if int(tenant_id) in affected_tenant_ids and route_complete:
-                affected_preserved_count += 1
+        metadata_cover = route_cover(metadata_route)
+        metadata_complete = metadata_cover == set(required)
+        affected = int(tenant_id) in affected_tenant_ids
+        if affected:
+            if metadata_complete:
+                if metadata_route == existing:
+                    affected_preserved_count += 1
+                else:
+                    affected_metadata_rerouted_count += 1
+                route_map[int(tenant_id)] = metadata_route
+                continue
+            route_map[int(tenant_id)] = greedy_cover(int(tenant_id), existing=metadata_route)
+            repaired_count += 1
+            continue
+        if route_complete:
             route_map[int(tenant_id)] = existing
             continue
-        if int(tenant_id) not in affected_tenant_ids:
-            fallback_repaired_count += 1
-        route_map[int(tenant_id)] = greedy_cover(int(tenant_id), existing=existing)
+        if metadata_complete:
+            route_map[int(tenant_id)] = metadata_route
+            continue
+        fallback_repaired_count += 1
+        route_map[int(tenant_id)] = greedy_cover(int(tenant_id), existing=existing or metadata_route)
         repaired_count += 1
 
     by_partition: dict[str, dict[int, set[int]]] = defaultdict(dict)
@@ -423,6 +444,7 @@ def _repair_routes_greedy(
         "route_repair_fallback_tenant_count": int(fallback_repaired_count),
         "route_repair_affected_tenant_count": int(len(affected_tenant_ids)),
         "route_repair_affected_preserved_count": int(affected_preserved_count),
+        "route_repair_affected_metadata_rerouted_count": int(affected_metadata_rerouted_count),
         "route_repair_route_count": int(len(routes)),
     }
 
@@ -892,6 +914,7 @@ class _LocalPlanner:
         before_memory = int(left.vector_count) + int(right.vector_count)
         before_actual_memory = before_memory + int(tombstones_by_partition.get(str(left.partition_id), 0)) + int(tombstones_by_partition.get(str(right.partition_id), 0))
         best: Optional[KMeansMaintenanceCandidate] = None
+        best_rank: tuple[float, int, int] | None = None
         op_rank = {"split_overlap": 0, "merge_extract_overlap": 1, "move_left": 2, "move_right": 3, "full": 4}
         operations = tuple(str(value) for value in (allowed_operations or ("full", "move_left", "move_right", "split_overlap", "merge_extract_overlap")))
         for operation in operations:
@@ -910,11 +933,18 @@ class _LocalPlanner:
             if not new_partitions:
                 continue
             after_memory = sum(int(partition.vector_count) for partition in new_partitions)
+            max_partition_size = max(int(partition.vector_count) for partition in new_partitions)
             memory_saved = int(before_actual_memory) - int(after_memory)
             delta_latency = sum(self.cost(partition, patterns_by_id) for partition in new_partitions) - float(before_cost)
             if memory_saved <= 0:
                 continue
-            payload = {"operation": operation, "new_partitions": new_partitions, "op_rank": int(op_rank[operation])}
+            operation_rank = int(op_rank[operation])
+            payload = {
+                "operation": operation,
+                "new_partitions": new_partitions,
+                "op_rank": int(operation_rank),
+                "max_result_partition_size": int(max_partition_size),
+            }
             candidate = KMeansMaintenanceCandidate(
                 op_type=str(operation),
                 partition_ids=(str(left.partition_id), str(right.partition_id)),
@@ -922,9 +952,10 @@ class _LocalPlanner:
                 delta_latency=float(delta_latency),
                 payload=payload,
             )
-            rank = (float(candidate.delta_latency), int(op_rank[operation]))
-            if best is None or rank < (float(best.delta_latency), int(best.payload.get("op_rank", 999))):
+            rank = (float(candidate.delta_latency), int(max_partition_size), int(operation_rank))
+            if best is None or best_rank is None or rank < best_rank:
                 best = candidate
+                best_rank = rank
         return best
 
     def core_star_pair_candidates(
@@ -1885,18 +1916,20 @@ class _CoreStarPairState:
                 )
             return float(total), int(partition_vectors), bool(live_tenant)
 
-        best: tuple[tuple[float, int], str, float, int, list[tuple[set[int], dict[int, set[int]]]]] | None = None
+        best: tuple[tuple[float, int, int], str, float, int, int, list[tuple[set[int], dict[int, set[int]]]]] | None = None
         operations = tuple(str(value) for value in (self.allowed_operations or ("full", "move_left", "move_right", "split_overlap", "merge_extract_overlap")))
         for operation in operations:
             specs = self.planner._operation_specs(left, right, self.patterns_by_id, operation)
             after_cost = 0.0
             after_memory = 0
+            max_partition_size = 0
             live_count = 0
             for pattern_ids, tenant_patterns in specs:
                 spec_cost, spec_memory, live = spec_cost_memory(set(pattern_ids), tenant_patterns)
                 if live:
                     after_cost += float(spec_cost)
                     after_memory += int(spec_memory)
+                    max_partition_size = max(int(max_partition_size), int(spec_memory))
                     live_count += 1
             if live_count <= 0:
                 continue
@@ -1904,12 +1937,12 @@ class _CoreStarPairState:
             if memory_saved <= 0:
                 continue
             delta_latency = float(after_cost) - float(before_cost)
-            rank = (float(delta_latency), int(self.operation_rank.get(operation, 999)))
+            rank = (float(delta_latency), int(max_partition_size), int(self.operation_rank.get(operation, 999)))
             if best is None or rank < best[0]:
-                best = (rank, str(operation), float(delta_latency), int(memory_saved), specs)
+                best = (rank, str(operation), float(delta_latency), int(memory_saved), int(max_partition_size), specs)
         if best is None:
             return None
-        rank, operation, delta_latency, memory_saved, specs = best
+        rank, operation, delta_latency, memory_saved, max_partition_size, specs = best
         new_partitions: list[KMeansPartition] = []
         for index, (pattern_ids, tenant_patterns) in enumerate(specs):
             candidate_partition = _make_partition(
@@ -1923,7 +1956,12 @@ class _CoreStarPairState:
                 new_partitions.append(candidate_partition)
         if not new_partitions:
             return None
-        payload = {"operation": operation, "new_partitions": new_partitions, "op_rank": int(rank[1])}
+        payload = {
+            "operation": operation,
+            "new_partitions": new_partitions,
+            "op_rank": int(rank[2]),
+            "max_result_partition_size": int(max_partition_size),
+        }
         return KMeansMaintenanceCandidate(
             op_type=str(operation),
             partition_ids=(str(left.partition_id), str(right.partition_id)),
@@ -1939,9 +1977,19 @@ class _CoreStarPairState:
         if self.mode == "memory":
             if int(candidate.delta_memory) >= 0:
                 return None
+            if float(candidate.delta_latency) <= 0.0:
+                latency_class = 0
+                heap_score = -float(memory_saved)
+            else:
+                latency_class = 1
+                heap_score = float(candidate.delta_latency) / float(max(1, memory_saved))
             return (
-                float(candidate.delta_latency) / float(max(1, memory_saved)),
+                int(latency_class),
+                float(heap_score),
                 float(candidate.delta_latency),
+                int(candidate.payload.get("max_result_partition_size", 0) or 0),
+                -int(memory_saved),
+                int(op_rank),
                 int(candidate.delta_memory),
                 str(candidate.op_type),
                 ids,
@@ -2677,11 +2725,10 @@ def apply_kmeans_update_batch(
         for tenant_id in patterns_by_id[int(pattern_id)].tenant_ids
     }
     for candidate in accepted:
-        if str(candidate.op_type) == "selectivity_split":
-            if candidate.payload.get("worst_tenant") is not None:
-                affected_tenant_ids.add(int(candidate.payload["worst_tenant"]))
-            for partition in candidate.payload.get("new_partitions", []) or []:
-                affected_tenant_ids.update(int(tenant_id) for tenant_id in partition.tenant_ids)
+        if candidate.payload.get("worst_tenant") is not None:
+            affected_tenant_ids.add(int(candidate.payload["worst_tenant"]))
+        for partition in candidate.payload.get("new_partitions", []) or []:
+            affected_tenant_ids.update(int(tenant_id) for tenant_id in partition.tenant_ids)
     planned_partitions, routes, route_repair_metadata = _repair_routes_greedy(
         planned_partitions,
         patterns_by_id,

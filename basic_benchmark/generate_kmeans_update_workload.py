@@ -17,6 +17,7 @@ if PROJECT_ROOT not in sys.path:
     sys.path.append(PROJECT_ROOT)
 
 from services.config import get_db_connection
+from controller.kmeans.common import PARTITION_TABLE
 
 
 @dataclass(frozen=True, slots=True)
@@ -160,6 +161,29 @@ def _fetch_next_document_id() -> int:
     return int(row[0])
 
 
+def _fetch_kmeans_partition_documents() -> dict[str, tuple[int, ...]]:
+    conn = get_db_connection()
+    try:
+        with conn.cursor() as cur:
+            cur.execute("SELECT to_regclass(%s);", [PARTITION_TABLE])
+            if cur.fetchone()[0] is None:
+                return {}
+            cur.execute(
+                f"""
+                SELECT partition_id, document_ids
+                FROM {PARTITION_TABLE}
+                ORDER BY partition_id;
+                """
+            )
+            rows = cur.fetchall()
+    finally:
+        conn.close()
+    return {
+        str(partition_id): tuple(sorted({int(value) for value in (document_ids or ())}))
+        for partition_id, document_ids in rows
+    }
+
+
 def _choose_doc(
     rng: random.Random,
     docs: dict[int, DocumentState],
@@ -300,24 +324,84 @@ def generate_workload(args: argparse.Namespace) -> tuple[list[dict[str, object]]
     counts: Counter[str] = Counter()
     fallback_counts: Counter[str] = Counter()
     generated_doc_ids: set[int] = set()
+    batch_locality_details: list[dict[str, object]] = []
+    partition_documents = _fetch_kmeans_partition_documents() if int(args.batch_locality_partitions) > 0 else {}
+    partition_ids_by_document: dict[int, set[str]] = defaultdict(set)
+    for partition_id, document_ids in partition_documents.items():
+        for document_id in document_ids:
+            partition_ids_by_document[int(document_id)].add(str(partition_id))
 
-    def vector_source(excluded: set[int]) -> DocumentState | None:
+    def choose_batch_locality(batch_index: int) -> tuple[set[int] | None, dict[str, object] | None]:
+        if int(args.batch_locality_partitions) <= 0:
+            return None, None
+        eligible = [
+            (str(partition_id), [int(doc_id) for doc_id in document_ids if int(doc_id) in active_docs])
+            for partition_id, document_ids in partition_documents.items()
+        ]
+        eligible = [(partition_id, docs) for partition_id, docs in eligible if docs]
+        if not eligible:
+            if bool(args.batch_locality_strict):
+                raise RuntimeError("No active documents found in current kmeans partitions for local workload batching")
+            return None, {
+                "batch_index": int(batch_index),
+                "anchor_partition_ids": [],
+                "anchor_document_count": 0,
+                "fallback_global": True,
+            }
+        selected: list[tuple[str, list[int]]] = []
+        available = list(eligible)
+        for _ in range(min(int(args.batch_locality_partitions), len(available))):
+            total_docs = sum(len(docs) for _partition_id, docs in available)
+            ticket = rng.randrange(max(1, int(total_docs)))
+            cursor = 0
+            selected_index = 0
+            for index, (_partition_id, docs) in enumerate(available):
+                cursor += len(docs)
+                if ticket < cursor:
+                    selected_index = index
+                    break
+            selected.append(available.pop(selected_index))
+        preferred = {int(doc_id) for _partition_id, docs in selected for doc_id in docs}
+        return preferred, {
+            "batch_index": int(batch_index),
+            "anchor_partition_ids": [str(partition_id) for partition_id, _docs in selected],
+            "anchor_document_count": int(len(preferred)),
+            "fallback_global": False,
+        }
+
+    def vector_source(excluded: set[int], preferred_candidates: Iterable[int] | None = None) -> DocumentState | None:
+        if preferred_candidates is not None:
+            candidates = [doc_id for doc_id in preferred_candidates if doc_id in source_docs and doc_id in active_docs]
+            doc = _choose_doc(rng, active_docs, excluded=excluded, candidates=candidates)
+            if doc is not None:
+                return doc
         candidates = [doc_id for doc_id in source_docs if doc_id in active_docs]
         doc = _choose_doc(rng, active_docs, excluded=excluded, candidates=candidates)
         if doc is not None:
             return doc
         return _choose_doc(rng, active_docs, excluded=excluded)
 
-    def acl_source(excluded: set[int]) -> DocumentState | None:
+    def acl_source(excluded: set[int], preferred_candidates: Iterable[int] | None = None) -> DocumentState | None:
+        if preferred_candidates is not None:
+            candidates = [doc_id for doc_id in preferred_candidates if doc_id in source_docs and doc_id in active_docs]
+            doc = _choose_doc(rng, active_docs, excluded=excluded, require_acl=True, candidates=candidates)
+            if doc is not None:
+                return doc
         candidates = [doc_id for doc_id in source_docs if doc_id in active_docs]
         doc = _choose_doc(rng, active_docs, excluded=excluded, require_acl=True, candidates=candidates)
         if doc is not None:
             return doc
         return _choose_doc(rng, active_docs, excluded=excluded, require_acl=True)
 
-    def append_insert(subtype: str, batch_index: int, touched: set[int], protected_sources: set[int]) -> bool:
+    def append_insert(
+        subtype: str,
+        batch_index: int,
+        touched: set[int],
+        protected_sources: set[int],
+        preferred_candidates: Iterable[int] | None,
+    ) -> bool:
         nonlocal next_document_id
-        source = vector_source(excluded=set())
+        source = vector_source(excluded=set(), preferred_candidates=preferred_candidates)
         if source is None:
             return False
         protected_sources.add(int(source.document_id))
@@ -333,7 +417,7 @@ def generate_workload(args: argparse.Namespace) -> tuple[list[dict[str, object]]
             "source_vector_count": int(source.vector_count),
         }
         if subtype == "insert_existing_acl":
-            acl_doc = acl_source(excluded=set()) or source
+            acl_doc = acl_source(excluded=set(), preferred_candidates=preferred_candidates) or source
             if not (acl_doc.role_ids or acl_doc.tenant_ids):
                 return False
             protected_sources.add(int(acl_doc.document_id))
@@ -343,8 +427,11 @@ def generate_workload(args: argparse.Namespace) -> tuple[list[dict[str, object]]
             item["source_acl_document_id"] = int(acl_doc.document_id)
             item["source_tenant_count"] = int(len(tenant_ids))
         elif subtype == "insert_acl_union":
-            left = acl_source(excluded=set())
-            right = acl_source(excluded={int(left.document_id)} if left is not None else set())
+            left = acl_source(excluded=set(), preferred_candidates=preferred_candidates)
+            right = acl_source(
+                excluded={int(left.document_id)} if left is not None else set(),
+                preferred_candidates=preferred_candidates,
+            )
             if left is None or right is None:
                 return False
             protected_sources.update({int(left.document_id), int(right.document_id)})
@@ -397,11 +484,28 @@ def generate_workload(args: argparse.Namespace) -> tuple[list[dict[str, object]]
             known_acl_keys.add(_tenant_key(tenant_ids))
         return True
 
-    def append_update(subtype: str, batch_index: int, touched: set[int], protected_sources: set[int]) -> bool:
+    def append_update(
+        subtype: str,
+        batch_index: int,
+        touched: set[int],
+        protected_sources: set[int],
+        preferred_candidates: Iterable[int] | None,
+    ) -> bool:
         target_excluded = set(touched)
         if subtype == "acl_existing":
-            target = _choose_doc(rng, active_docs, excluded=target_excluded, require_acl=True)
-            donor = acl_source(excluded={int(target.document_id)} if target is not None else set())
+            target = _choose_doc(
+                rng,
+                active_docs,
+                excluded=target_excluded,
+                require_acl=True,
+                candidates=preferred_candidates,
+            )
+            if target is None:
+                target = _choose_doc(rng, active_docs, excluded=target_excluded, require_acl=True)
+            donor = acl_source(
+                excluded={int(target.document_id)} if target is not None else set(),
+                preferred_candidates=preferred_candidates,
+            )
             if target is None or donor is None or not (donor.role_ids or donor.tenant_ids):
                 return False
             protected_sources.add(int(donor.document_id))
@@ -422,8 +526,19 @@ def generate_workload(args: argparse.Namespace) -> tuple[list[dict[str, object]]
                 int(target.vector_count),
             )
         elif subtype == "acl_widen":
-            target = _choose_doc(rng, active_docs, excluded=target_excluded, require_acl=True)
-            donor = acl_source(excluded={int(target.document_id)} if target is not None else set())
+            target = _choose_doc(
+                rng,
+                active_docs,
+                excluded=target_excluded,
+                require_acl=True,
+                candidates=preferred_candidates,
+            )
+            if target is None:
+                target = _choose_doc(rng, active_docs, excluded=target_excluded, require_acl=True)
+            donor = acl_source(
+                excluded={int(target.document_id)} if target is not None else set(),
+                preferred_candidates=preferred_candidates,
+            )
             if target is None or donor is None:
                 return False
             new_tenants = _unique_tenant_set(
@@ -449,7 +564,16 @@ def generate_workload(args: argparse.Namespace) -> tuple[list[dict[str, object]]
             active_docs[int(target.document_id)] = DocumentState(int(target.document_id), (), new_tenants, int(target.vector_count))
             known_acl_keys.add(_tenant_key(new_tenants))
         elif subtype == "acl_narrow":
-            target = _choose_doc(rng, active_docs, excluded=target_excluded, require_acl=True, require_multi_tenant=True)
+            target = _choose_doc(
+                rng,
+                active_docs,
+                excluded=target_excluded,
+                require_acl=True,
+                require_multi_tenant=True,
+                candidates=preferred_candidates,
+            )
+            if target is None:
+                target = _choose_doc(rng, active_docs, excluded=target_excluded, require_acl=True, require_multi_tenant=True)
             if target is None:
                 return False
             new_tenants = _proper_subset(
@@ -472,7 +596,15 @@ def generate_workload(args: argparse.Namespace) -> tuple[list[dict[str, object]]
             active_docs[int(target.document_id)] = DocumentState(int(target.document_id), (), new_tenants, int(target.vector_count))
             known_acl_keys.add(_tenant_key(new_tenants))
         elif subtype == "acl_clear":
-            target = _choose_doc(rng, active_docs, excluded=target_excluded, require_acl=True)
+            target = _choose_doc(
+                rng,
+                active_docs,
+                excluded=target_excluded,
+                require_acl=True,
+                candidates=preferred_candidates,
+            )
+            if target is None:
+                target = _choose_doc(rng, active_docs, excluded=target_excluded, require_acl=True)
             if target is None:
                 return False
             item = {
@@ -485,8 +617,13 @@ def generate_workload(args: argparse.Namespace) -> tuple[list[dict[str, object]]
             }
             active_docs[int(target.document_id)] = DocumentState(int(target.document_id), (), (), int(target.vector_count))
         elif subtype == "vector_update":
-            target = _choose_doc(rng, active_docs, excluded=target_excluded)
-            source = vector_source(excluded={int(target.document_id)} if target is not None else set())
+            target = _choose_doc(rng, active_docs, excluded=target_excluded, candidates=preferred_candidates)
+            if target is None:
+                target = _choose_doc(rng, active_docs, excluded=target_excluded)
+            source = vector_source(
+                excluded={int(target.document_id)} if target is not None else set(),
+                preferred_candidates=preferred_candidates,
+            )
             if target is None or source is None:
                 return False
             protected_sources.add(int(source.document_id))
@@ -518,16 +655,26 @@ def generate_workload(args: argparse.Namespace) -> tuple[list[dict[str, object]]
         touched: set[int],
         protected_sources: set[int],
         prior_generated_doc_ids: set[int],
+        preferred_candidates: Iterable[int] | None,
     ) -> bool:
         excluded = set(touched) | set(protected_sources)
         if subtype == "delete_hot_pattern":
-            target = _choose_doc(rng, active_docs, excluded=excluded, candidates=_hot_pattern_candidates(active_docs))
+            hot_candidates = _hot_pattern_candidates(active_docs)
+            if preferred_candidates is not None:
+                preferred_hot = [doc_id for doc_id in hot_candidates if int(doc_id) in set(map(int, preferred_candidates))]
+                target = _choose_doc(rng, active_docs, excluded=excluded, candidates=preferred_hot)
+            else:
+                target = None
+            if target is None:
+                target = _choose_doc(rng, active_docs, excluded=excluded, candidates=hot_candidates)
         elif subtype == "delete_recent":
             if not bool(args.allow_delete_recent):
                 return False
             target = _choose_doc(rng, active_docs, excluded=excluded, candidates=prior_generated_doc_ids)
         elif subtype == "delete_random":
-            target = _choose_doc(rng, active_docs, excluded=excluded)
+            target = _choose_doc(rng, active_docs, excluded=excluded, candidates=preferred_candidates)
+            if target is None:
+                target = _choose_doc(rng, active_docs, excluded=excluded)
         else:
             raise ValueError(f"unknown delete subtype: {subtype}")
         if target is None:
@@ -546,25 +693,33 @@ def generate_workload(args: argparse.Namespace) -> tuple[list[dict[str, object]]
         counts[("delete", subtype)] += 1
         return True
 
-    def append_with_fallback(kind: str, subtype: str, batch_index: int, touched: set[int], protected_sources: set[int], prior_generated: set[int]) -> None:
+    def append_with_fallback(
+        kind: str,
+        subtype: str,
+        batch_index: int,
+        touched: set[int],
+        protected_sources: set[int],
+        prior_generated: set[int],
+        preferred_candidates: Iterable[int] | None,
+    ) -> None:
         if kind == "insert":
             options = [subtype] + [value for value in INSERT_WEIGHTS if value != subtype]
             for option in options:
-                if append_insert(option, batch_index, touched, protected_sources):
+                if append_insert(option, batch_index, touched, protected_sources, preferred_candidates):
                     if option != subtype:
                         fallback_counts[(subtype, option)] += 1
                     return
         elif kind == "update":
             options = [subtype] + [value for value in UPDATE_WEIGHTS if value != subtype]
             for option in options:
-                if append_update(option, batch_index, touched, protected_sources):
+                if append_update(option, batch_index, touched, protected_sources, preferred_candidates):
                     if option != subtype:
                         fallback_counts[(subtype, option)] += 1
                     return
         elif kind == "delete":
             options = [subtype] + [value for value in DELETE_WEIGHTS if value != subtype]
             for option in options:
-                if append_delete(option, batch_index, touched, protected_sources, prior_generated):
+                if append_delete(option, batch_index, touched, protected_sources, prior_generated, preferred_candidates):
                     if option != subtype:
                         fallback_counts[(subtype, option)] += 1
                     return
@@ -588,18 +743,39 @@ def generate_workload(args: argparse.Namespace) -> tuple[list[dict[str, object]]
         touched: set[int] = set()
         protected_sources: set[int] = set()
         prior_generated = set(generated_doc_ids)
+        preferred_candidates, locality_detail = choose_batch_locality(batch_index)
+        if locality_detail is not None:
+            batch_locality_details.append(locality_detail)
 
         for subtype, count in insert_counts.items():
             for _ in range(int(count)):
-                append_with_fallback("insert", subtype, batch_index, touched, protected_sources, prior_generated)
+                append_with_fallback("insert", subtype, batch_index, touched, protected_sources, prior_generated, preferred_candidates)
         for subtype, count in update_counts.items():
             for _ in range(int(count)):
-                append_with_fallback("update", subtype, batch_index, touched, protected_sources, prior_generated)
+                append_with_fallback("update", subtype, batch_index, touched, protected_sources, prior_generated, preferred_candidates)
         for subtype, count in delete_counts.items():
             for _ in range(int(count)):
-                append_with_fallback("delete", subtype, batch_index, touched, protected_sources, prior_generated)
+                append_with_fallback("delete", subtype, batch_index, touched, protected_sources, prior_generated, preferred_candidates)
 
     op_counts = Counter(str(item["operation"]) for item in workload)
+    estimated_batch_partitions: dict[int, set[str]] = defaultdict(set)
+    for item in workload:
+        related_document_ids = {
+            int(value)
+            for key in ("document_id", "source_document_id", "source_acl_document_id", "left_acl_document_id", "right_acl_document_id", "donor_document_id")
+            if item.get(key) is not None
+            for value in (item.get(key),)
+        }
+        item_partition_ids = sorted(
+            {
+                str(partition_id)
+                for document_id in related_document_ids
+                for partition_id in partition_ids_by_document.get(int(document_id), set())
+            }
+        )
+        if item_partition_ids:
+            item["locality_partition_ids"] = item_partition_ids
+            estimated_batch_partitions[int(item["batch_index"])].update(item_partition_ids)
     subtype_counts = Counter(str(item["subtype"]) for item in workload)
     new_acl_subtypes = {"insert_acl_union", "insert_acl_sample", "acl_widen", "acl_narrow"}
     insert_count = int(op_counts.get("insert", 0))
@@ -635,6 +811,13 @@ def generate_workload(args: argparse.Namespace) -> tuple[list[dict[str, object]]
         "delete_subtypes": dict(DELETE_WEIGHTS),
         "source_document_max_id": None if args.source_document_max_id is None else int(args.source_document_max_id),
         "allow_delete_recent": bool(args.allow_delete_recent),
+        "batch_locality_partitions": int(args.batch_locality_partitions),
+        "batch_locality_strict": bool(args.batch_locality_strict),
+        "batch_locality_details": batch_locality_details,
+        "estimated_batch_partition_counts": {
+            str(batch_index): int(len(partition_ids))
+            for batch_index, partition_ids in sorted(estimated_batch_partitions.items())
+        },
     }
     return workload, summary
 
@@ -655,6 +838,18 @@ def main() -> None:
     parser.add_argument("--min-synthetic-tenants", type=int, default=8)
     parser.add_argument("--max-synthetic-tenants", type=int, default=64)
     parser.add_argument("--allow-delete-recent", type=_str_to_bool, default=True)
+    parser.add_argument(
+        "--batch-locality-partitions",
+        type=int,
+        default=0,
+        help="If positive, each generated batch prefers documents from this many current kmeans partitions.",
+    )
+    parser.add_argument(
+        "--batch-locality-strict",
+        type=_str_to_bool,
+        default=False,
+        help="Fail instead of falling back to global sampling when no local kmeans documents are available.",
+    )
     parser.add_argument("--dry-run", type=_str_to_bool, default=False)
     args = parser.parse_args()
 
